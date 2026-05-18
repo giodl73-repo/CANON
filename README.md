@@ -1,2 +1,70 @@
 # CANON
-Canonical identity and continuity system for portfolio knowledge
+
+Canonical identity and continuity for portfolio knowledge.
+
+CANON is a Knowledge Systems repo. It resolves "same thing under many names" and
+records continuity over time: people, places, works, concepts, institutions,
+events, decisions, aliases, provenance, and source-backed identity claims.
+
+## Product thesis
+
+The portfolio now has several knowledge systems that need stable identity:
+
+- LUCIA needs people, eras, cultural figures, and historical continuity.
+- MAXIM needs canonical concepts across guides and source packs.
+- CERES needs facilities, industries, materials, and economic actors to keep the
+  same identity across catalogs and reports.
+- PORTO needs places, routes, regions, and facility references to stay aligned
+  across maps and downstream game slices.
+- TRACKER needs durable project decisions, repo lineage, and pulse history.
+
+CANON gives these systems a shared way to say: this entity, event, or continuity
+claim is the same thing as that one, here are its aliases, here is the evidence,
+and here is the boundary between canonical identity and product-specific policy.
+
+## First consumers
+
+| Consumer | Use |
+|---|---|
+| LUCIA | Map people, eras, figures, events, and established-story references without replacing chapter prose. |
+| PORTO | Canonicalize place, route, region, and facility-reference identifiers. |
+| CERES | Normalize facilities, industries, materials, and catalog identity across reports. |
+| MAXIM | Resolve concepts and aliases across guides, source packs, and topic maps. |
+| TRACKER | Record durable repo, pulse, decision, and dependency-chain continuity. |
+
+## Initial scope
+
+1. Define product-neutral Rust primitives for canonical entities, aliases,
+   evidence references, continuity events, and validation findings.
+2. Provide a CLI that validates canonical records and continuity records.
+3. Establish the first wave/pulse process and research skill.
+4. Document boundaries with LUCIA, PORTO, CERES, MAXIM, TRACKER, CROP, PEBBLE,
+   FLETCH, PROOF, and RLINE.
+5. Defer extraction into shared RLINE history/context kernels until at least two
+   consumers prove the same primitive needs.
+
+## Non-goals
+
+- CANON does not write LUCIA chapters or decide historical interpretation.
+- CANON does not replace PORTO geography, CERES economics, or MAXIM content.
+- CANON does not become a general graph database in the foundation wave.
+- CANON does not own fetch/cache, context cropping, document rendering, or
+  portable pack distribution; those remain FLETCH, CROP, PROOF, and PEBBLE.
+- CANON does not force downstream repos to link Rust crates before artifact
+  contracts are stable.
+
+## Crates
+
+| Crate | Role |
+|---|---|
+| `canon-core` | Canonical entity, alias, evidence, continuity event, and validation primitives. |
+| `canon-cli` | Validation CLI for canonical entity and continuity fixture records. |
+
+## First validation
+
+```powershell
+cargo fmt --check
+cargo test
+cargo run -p canon-cli -- validate fixtures\seed-canon.json
+git grep -n "CANON" -- README.md PRODUCT_PLAN.md context\waves\PHASES.md
+```
