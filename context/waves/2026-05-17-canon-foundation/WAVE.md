@@ -16,7 +16,7 @@ Systems repo.
 | 2 | Identity schema | Entity, alias, and evidence rules. | Focused Rust tests for alias/evidence validity. |
 | 3 | Continuity schema | Event, participant, consequence, and timeline rules. | Focused Rust tests for participant/reference validity. |
 | 4 | Consumer probes | LUCIA, PORTO, CERES, BANISH, MAXIM, and TRACKER fixture sketches. | `canon validate fixtures\consumers\*.json`. |
-| 5 | Publisher contract | CROP/PEBBLE/FLETCH/PROOF artifact boundary. | Markdown grep plus generated fixture checks. |
+| 5 | Publisher contract | First FLETCH local registry seed for CANON-owned assets; CROP/PEBBLE/PROOF boundaries remain planned. | `fletch registry validate --file .fletch\registries\canon-foundation-assets.json` |
 
 ## Non-goals
 

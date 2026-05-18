@@ -1,0 +1,35 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "CANON foundation assets",
+  "registry_id": "canon-foundation-assets",
+  "fletches": [
+    {
+      "id": "canon.foundation.readme",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "README.md"}],
+      "metadata": {"owner_repo": "CANON", "asset_kind": "product-thesis", "fetch_policy": "local_file", "custody_status": "repo_owned"},
+      "tags": ["canon", "identity", "continuity", "readme", "foundation"]
+    },
+    {
+      "id": "canon.foundation.product-plan",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "PRODUCT_PLAN.md"}],
+      "metadata": {"owner_repo": "CANON", "asset_kind": "product-plan", "fetch_policy": "local_file", "custody_status": "repo_owned"},
+      "tags": ["canon", "identity", "continuity", "product-plan", "foundation"]
+    },
+    {
+      "id": "canon.foundation.seed-canon",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "fixtures/seed-canon.json"}],
+      "metadata": {"owner_repo": "CANON", "asset_kind": "seed-fixture", "fetch_policy": "local_file", "custody_status": "repo_owned"},
+      "tags": ["canon", "identity", "continuity", "fixture", "seed"]
+    },
+    {
+      "id": "canon.consumer.banish-ten-gamepack",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "fixtures/consumers/banish-ten-gamepack.json"}],
+      "metadata": {"owner_repo": "CANON", "asset_kind": "consumer-probe", "fetch_policy": "local_file", "custody_status": "repo_owned"},
+      "tags": ["canon", "banish", "consumer-probe", "gamepack", "identity"]
+    }
+  ]
+}
