@@ -1,0 +1,97 @@
+{
+  "document_id": "banish-ten-gamepack-canon-probe",
+  "entities": [
+    {
+      "canon_id": "scenario:banish:last-road-before-winter",
+      "kind": "project",
+      "label": "Last Road Before Winter",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "last-road-before-winter" }],
+      "notes": ["Ash Vale forge and winter-route pressure scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:lantern-census-of-the-floodplain",
+      "kind": "project",
+      "label": "Lantern Census of the Floodplain",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "lantern-census-of-the-floodplain" }],
+      "notes": ["Flood warning and household visibility scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:orchard-oath",
+      "kind": "project",
+      "label": "Orchard Oath",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "orchard-oath" }],
+      "notes": ["Living law, orchard memory, and blight scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:blacksoil-compact",
+      "kind": "project",
+      "label": "Blacksoil Compact",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "blacksoil-compact" }],
+      "notes": ["Mining prosperity and inherited soil-repair debt scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:salt-year",
+      "kind": "project",
+      "label": "Salt Year",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "salt-year" }],
+      "notes": ["Coastal storm fertility and delayed field debt scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:hearthline-pass",
+      "kind": "project",
+      "label": "Hearthline Pass",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "hearthline-pass" }],
+      "notes": ["Connected warmth and winter path survival scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:rootwater-commons",
+      "kind": "project",
+      "label": "Rootwater Commons",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "rootwater-commons" }],
+      "notes": ["Living infrastructure across water, farms, roads, and homes scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:last-market-bell",
+      "kind": "project",
+      "label": "Last Market Bell",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "last-market-bell" }],
+      "notes": ["Market cadence, rumor, hidden shortage, and legitimacy scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:common-granary-of-riverford",
+      "kind": "project",
+      "label": "Common Granary of Riverford",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "common-granary-of-riverford" }],
+      "notes": ["Shared storage, audit legitimacy, spoilage, and free-riding scenario."]
+    },
+    {
+      "canon_id": "scenario:banish:pilgrim-ledger",
+      "kind": "project",
+      "label": "Pilgrim Ledger",
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "data/knowledge-system-gamepack.json", "anchor": "pilgrim-ledger" }],
+      "notes": ["Migration identity through packed, anchored, salvaged, and abandoned things."]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "event:banish:ten-gamepack-adopted",
+      "title": "BANISH ten-game knowledge-system pack adopted",
+      "event_kind": "project_decision",
+      "time_label": "2026-05-17",
+      "participants": [
+        "scenario:banish:last-road-before-winter",
+        "scenario:banish:lantern-census-of-the-floodplain",
+        "scenario:banish:orchard-oath",
+        "scenario:banish:blacksoil-compact",
+        "scenario:banish:salt-year",
+        "scenario:banish:hearthline-pass",
+        "scenario:banish:rootwater-commons",
+        "scenario:banish:last-market-bell",
+        "scenario:banish:common-granary-of-riverford",
+        "scenario:banish:pilgrim-ledger"
+      ],
+      "evidence_refs": [{ "source_id": "banish-gamepack", "path": "docs/knowledge-system-gamepack.md", "anchor": "ten-game-seeds" }],
+      "consequence": "BANISH can compare ten scenario identities while each uses LUCIA, MAXIM, CERES, PORTO, and CANON."
+    }
+  ]
+}
