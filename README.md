@@ -31,6 +31,7 @@ and here is the boundary between canonical identity and product-specific policy.
 | CERES | Normalize facilities, industries, materials, and catalog identity across reports. |
 | MAXIM | Resolve concepts and aliases across guides, source packs, and topic maps. |
 | TRACKER | Record durable repo, pulse, decision, and dependency-chain continuity. |
+| BANISH | Preserve stable scenario, place, facility, and design-concept ids across playable iterations. |
 
 ## Initial scope
 

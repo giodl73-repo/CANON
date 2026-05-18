@@ -42,8 +42,8 @@ Pulses:
 2. **Identity schema** - harden entity, alias, evidence, and validation rules.
 3. **Continuity schema** - harden event, participant, consequence, and timeline
    rules.
-4. **Consumer probes** - test one fixture each for LUCIA, PORTO, CERES, and
-   TRACKER.
+4. **Consumer probes** - test one fixture each for LUCIA, PORTO, CERES, BANISH,
+   and TRACKER.
 5. **Publisher contract** - define CROP/PEBBLE/FLETCH/PROOF output boundaries.
 
 ### Foundation acceptance checks
@@ -53,7 +53,7 @@ Pulses:
 | 1 | Rust workspace builds, seed fixture validates, and TRACKER records CANON as a Knowledge Systems submodule. |
 | 2 | Entity and alias rules distinguish exact aliases from related-but-distinct names. |
 | 3 | Continuity events validate participant references, evidence, and consequences. |
-| 4 | Consumer probes do not move LUCIA prose, PORTO geography, CERES economics, or TRACKER policy into CANON. |
+| 4 | Consumer probes do not move LUCIA prose, PORTO geography, CERES economics, BANISH mechanics, or TRACKER policy into CANON. |
 | 5 | Publisher contract names generated artifacts and keeps fetch/cache/crop/render ownership outside CANON. |
 
 ## Dependency placement

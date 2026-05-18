@@ -1,0 +1,168 @@
+{
+  "document_id": "banish-ash-vale-canon-probe",
+  "entities": [
+    {
+      "canon_id": "scenario:banish:ash-vale-last-road-before-winter",
+      "kind": "project",
+      "label": "Ash Vale: Last Road Before Winter",
+      "aliases": [
+        {
+          "value": "Ash Vale winter-route pressure slice",
+          "scope": "exact",
+          "evidence_refs": [
+            {
+              "source_id": "banish-scenario",
+              "path": "docs/canon-ash-vale-scenario.md",
+              "anchor": "canonical-scenario-identity"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "banish-scenario",
+          "path": "docs/canon-ash-vale-scenario.md",
+          "anchor": "goal"
+        }
+      ],
+      "notes": [
+        "BANISH owns mechanics and player-facing outcomes for this scenario."
+      ]
+    },
+    {
+      "canon_id": "place:porto:ash-vale:riverford",
+      "kind": "place",
+      "label": "Riverford",
+      "aliases": [
+        {
+          "value": "market town / regional access anchor",
+          "scope": "exact",
+          "evidence_refs": [
+            {
+              "source_id": "banish-map-project",
+              "path": "docs/porto-ceres-map-project.md",
+              "anchor": "first-map-ash-vale"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "porto-ash-vale",
+          "path": "regions/ash-vale/places.md",
+          "anchor": "riverford"
+        }
+      ],
+      "notes": [
+        "PORTO owns Riverford place and access evidence."
+      ]
+    },
+    {
+      "canon_id": "place:porto:ash-vale:hillkiln",
+      "kind": "place",
+      "label": "Hillkiln",
+      "aliases": [
+        {
+          "value": "upland village / fragile industry site",
+          "scope": "exact",
+          "evidence_refs": [
+            {
+              "source_id": "banish-map-project",
+              "path": "docs/porto-ceres-map-project.md",
+              "anchor": "first-map-ash-vale"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "porto-ash-vale",
+          "path": "regions/ash-vale/places.md",
+          "anchor": "hillkiln"
+        }
+      ],
+      "notes": [
+        "PORTO owns Hillkiln place and access evidence."
+      ]
+    },
+    {
+      "canon_id": "facility:ceres:shared-forge",
+      "kind": "facility",
+      "label": "Shared forge",
+      "aliases": [
+        {
+          "value": "small shared forge",
+          "scope": "exact",
+          "evidence_refs": [
+            {
+              "source_id": "banish-map-project",
+              "path": "docs/porto-ceres-map-project.md",
+              "anchor": "facility-alignment"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "ceres-rfacility-adapter",
+          "path": "README.md",
+          "anchor": "rline-facilityspec-projection"
+        }
+      ],
+      "notes": [
+        "CERES owns forge economics; RLINE owns product-neutral facility shape."
+      ]
+    },
+    {
+      "canon_id": "concept:banish:legible-loss",
+      "kind": "concept",
+      "label": "Legible loss",
+      "aliases": [
+        {
+          "value": "crises should teach what was packed, shared, revealed, wasted, or remembered",
+          "scope": "exact",
+          "evidence_refs": [
+            {
+              "source_id": "banish-readme",
+              "path": "README.md",
+              "anchor": "prototype-thesis"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "banish-readme",
+          "path": "README.md",
+          "anchor": "prototype-thesis"
+        }
+      ],
+      "notes": [
+        "BANISH owns game-design interpretation of this concept."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "event:banish:ash-vale-forge-winter-choice",
+      "title": "Ash Vale forge winter choice",
+      "event_kind": "project_decision",
+      "time_label": "first winter",
+      "participants": [
+        "scenario:banish:ash-vale-last-road-before-winter",
+        "place:porto:ash-vale:hillkiln",
+        "place:porto:ash-vale:riverford",
+        "facility:ceres:shared-forge",
+        "concept:banish:legible-loss"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "banish-scenario",
+          "path": "docs/canon-ash-vale-scenario.md",
+          "anchor": "continuity-event"
+        }
+      ],
+      "consequence": "BANISH can iterate mechanics while preserving a stable identity for the winter forge location decision."
+    }
+  ]
+}
