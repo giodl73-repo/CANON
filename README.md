@@ -33,21 +33,15 @@ and here is the boundary between canonical identity and product-specific policy.
 | TRACKER | Record durable repo, pulse, decision, and dependency-chain continuity. |
 | BANISH | Preserve stable scenario, place, facility, and design-concept ids across playable iterations. |
 
-## BANISH ten-game pack
+## BANISH gamepack probes
 
 CANON validates BANISH's ten-game knowledge-system pack through
-`fixtures\consumers\banish-ten-gamepack.json`. The fixture is a continuity gate:
-each game seed must have a stable `scenario:banish:*` id, evidence reference, and
-participation in a gamepack adoption event before BANISH treats it as comparable
-across prototypes.
-
-## BANISH ten-game pack
-
-CANON now validates BANISH's ten-game knowledge-system pack through
-`fixtures\consumers\banish-ten-gamepack.json`. The fixture is a continuity gate:
-each game seed must have a stable `scenario:banish:*` id, evidence reference, and
-participation in a gamepack adoption event before BANISH treats it as comparable
-across prototypes.
+`fixtures\consumers\banish-ten-gamepack.json` and the Design Labs-derived
+panel-loop pack through
+`fixtures\consumers\banish-panel-loop-gamepack.json`. These fixtures are
+continuity gates: each game seed must have a stable `scenario:banish:*` id,
+evidence reference, and participation in a gamepack adoption event before BANISH
+treats it as comparable across prototypes.
 
 ## Initial scope
 

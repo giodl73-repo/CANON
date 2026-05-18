@@ -1,0 +1,37 @@
+{
+  "document_id": "banish-panel-loop-gamepack-canon-probe",
+  "entities": [
+    { "canon_id": "scenario:banish:ice-bridge-tithe", "kind": "project", "label": "Ice Bridge Tithe", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "ice-bridge-tithe" }], "notes": ["Seasonal route, tithe, seals, reeds, and legitimacy scenario."] },
+    { "canon_id": "scenario:banish:miller-crows-appeal", "kind": "project", "label": "Miller Crows' Appeal", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "miller-crows-appeal" }], "notes": ["Crow learning, mill grain, appeal, and tax measurement scenario."] },
+    { "canon_id": "scenario:banish:bone-ash-orchard", "kind": "project", "label": "Bone Ash Orchard", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "bone-ash-orchard" }], "notes": ["Orchard renewal, protected material, fox den, and ancestor consent scenario."] },
+    { "canon_id": "scenario:banish:salt-road-lambing", "kind": "project", "label": "Salt Road Lambing", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "salt-road-lambing" }], "notes": ["Salt caravan, lambing week, thaw route, browse, and first-milk vow scenario."] },
+    { "canon_id": "scenario:banish:bell-mine-lichen", "kind": "project", "label": "Bell Mine Lichen", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "bell-mine-lichen" }], "notes": ["Mine reopening, warning growth, goats, fuel, and bell oath scenario."] },
+    { "canon_id": "scenario:banish:feast-of-empty-nets", "kind": "project", "label": "Feast of Empty Nets", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "feast-of-empty-nets" }], "notes": ["Otter raids, clogged weirs, public feast, and ration trust scenario."] },
+    { "canon_id": "scenario:banish:widow-hill-firebreak", "kind": "project", "label": "Widow Hill Firebreak", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "widow-hill-firebreak" }], "notes": ["Firebreak urgency, widow allotment, nesting hares, and grave grass scenario."] },
+    { "canon_id": "scenario:banish:turnip-saint-quarantine", "kind": "project", "label": "Turnip Saint Quarantine", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "turnip-saint-quarantine" }], "notes": ["Livestock fever, turnip fodder, quarantine gate, market, and saint-day rite scenario."] },
+    { "canon_id": "scenario:banish:charcoal-bee-bargain", "kind": "project", "label": "Charcoal Bee Bargain", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "charcoal-bee-bargain" }], "notes": ["Coppice, bees, charcoal, honey, and winter bargain scenario."] },
+    { "canon_id": "scenario:banish:flooded-ink-house", "kind": "project", "label": "Flooded Ink House", "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "data/panel-loop-gamepack.json", "anchor": "flooded-ink-house" }], "notes": ["Flooded records, beaver channel, alder bank, and witness naming scenario."] }
+  ],
+  "events": [
+    {
+      "event_id": "event:banish:panel-loop-gamepack-adopted",
+      "title": "BANISH panel-loop gamepack adopted",
+      "event_kind": "project_decision",
+      "time_label": "2026-05-17",
+      "participants": [
+        "scenario:banish:ice-bridge-tithe",
+        "scenario:banish:miller-crows-appeal",
+        "scenario:banish:bone-ash-orchard",
+        "scenario:banish:salt-road-lambing",
+        "scenario:banish:bell-mine-lichen",
+        "scenario:banish:feast-of-empty-nets",
+        "scenario:banish:widow-hill-firebreak",
+        "scenario:banish:turnip-saint-quarantine",
+        "scenario:banish:charcoal-bee-bargain",
+        "scenario:banish:flooded-ink-house"
+      ],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "docs/panel-loop-gamepack.md", "anchor": "ten-game-seeds" }],
+      "consequence": "BANISH can compare ten panel-reviewed scenario identities while each uses all current Knowledge Systems."
+    }
+  ]
+}
