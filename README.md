@@ -60,6 +60,13 @@ across prototypes.
 5. Defer extraction into shared RLINE history/context kernels until at least two
    consumers prove the same primitive needs.
 
+## Agent expansion
+
+The first agent-driven capability expansion run is recorded in
+[`docs\capability-expansion.md`](docs\capability-expansion.md). It proposes 60
+identity, continuity, consumer-probe, artifact, and governance capabilities plus
+rubric-gap candidates.
+
 ## Non-goals
 
 - CANON does not write LUCIA chapters or decide historical interpretation.
