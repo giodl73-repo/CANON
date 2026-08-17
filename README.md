@@ -84,5 +84,9 @@ rubric-gap candidates.
 cargo fmt --check
 cargo test
 cargo run -p canon-cli -- validate fixtures\seed-canon.json
+cargo run -p canon-cli -- validate fixtures\fail-unknown-participant.json
 git grep -n "CANON" -- README.md PRODUCT_PLAN.md context\waves\PHASES.md
 ```
+
+The seed fixture exits 0 with no findings. The failure fixture exits 1 with an
+`unknown_event_participant` finding for `dangling-event`.

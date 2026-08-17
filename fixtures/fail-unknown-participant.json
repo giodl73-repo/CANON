@@ -1,0 +1,36 @@
+{
+  "document_id": "canon-failure-seed",
+  "entities": [
+    {
+      "canon_id": "repo:canon",
+      "kind": "repo",
+      "label": "CANON",
+      "aliases": [],
+      "evidence_refs": [
+        {
+          "source_id": "tracker-roadmap",
+          "path": "TRACKER.md",
+          "anchor": "canon-candidate"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "events": [
+    {
+      "event_id": "dangling-event",
+      "title": "Dangling event",
+      "event_kind": "project_decision",
+      "time_label": null,
+      "participants": ["repo:missing"],
+      "evidence_refs": [
+        {
+          "source_id": "tracker-roadmap",
+          "path": "TRACKER.md",
+          "anchor": "knowledge-systems-candidates"
+        }
+      ],
+      "consequence": "Should fail validation."
+    }
+  ]
+}
