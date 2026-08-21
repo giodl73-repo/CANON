@@ -9,11 +9,24 @@ CERES economics, RITE legitimacy, or BANISH mechanics.
 
 | ID | Role | Lens |
 |---|---|---|
-| C-1 | Identity Steward | Stable ids, aliases, namespaces, and collision avoidance |
-| C-2 | Continuity Keeper | Event continuity, consequence records, and version transitions |
-| C-3 | Evidence Custodian | Source refs, anchors, provenance, and custody readiness |
-| C-4 | Consumer Boundary Skeptic | Keeps sibling repo semantics out of CANON |
-| C-5 | Validation Editor | Repeatable fixture and CLI acceptance gates |
+| C-1 | [Identity Steward](parliament/identity-steward.md) | Stable ids, aliases, namespaces, and collision avoidance |
+| C-2 | [Continuity Keeper](parliament/continuity-keeper.md) | Event continuity, consequence records, and version transitions |
+| C-3 | [Evidence Custodian](stakeholders/evidence-custodian.md) | Source refs, anchors, provenance, and custody readiness |
+| C-4 | [Consumer Boundary Skeptic](parliament/consumer-boundary-skeptic.md) | Keeps sibling repo semantics out of CANON |
+| C-5 | [Validation Editor](editorial/validation-editor.md) | Repeatable fixture and CLI acceptance gates |
+
+## Productive tensions
+
+| Pulls | Against | Because |
+|---|---|---|
+| Identity Steward | Continuity Keeper | Stable identity can conflict with legitimate splits, merges, and versioned transitions. |
+| Evidence Custodian | Identity Steward | Alias consolidation can exceed what provenance supports. |
+| Consumer Boundary Skeptic | Continuity Keeper | Rich continuity consequences can absorb interpretation or policy owned by consumers. |
+| Validation Editor | Evidence Custodian | Deterministic fixtures can oversimplify uncertain or contested identity claims. |
+
+Unsupported identity equivalence and namespace collisions block first. Boundary violations block
+next. Represent unresolved identity as explicit claims and continuity events; use accepted and
+failure fixtures without erasing uncertainty to make validation deterministic.
 
 ## Review order
 
