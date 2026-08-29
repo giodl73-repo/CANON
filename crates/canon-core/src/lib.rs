@@ -248,6 +248,8 @@ mod tests {
 
     #[test]
     fn valid_document_has_no_errors() {
+        // CANON-PF-01/CANON-PF-02: exact aliases and continuity events remain
+        // evidence-backed records, not overmerged identities or interpretations.
         let document = CanonDocument {
             document_id: "seed".to_string(),
             entities: vec![CanonEntity {
@@ -278,6 +280,8 @@ mod tests {
 
     #[test]
     fn event_participants_must_reference_entities() {
+        // CANON-PF-02: continuity events must stay tied to canonical entities
+        // before downstream repos interpret the event.
         let document = CanonDocument {
             document_id: "seed".to_string(),
             entities: Vec::new(),

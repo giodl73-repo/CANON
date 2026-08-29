@@ -42,6 +42,8 @@ mod tests {
 
     #[test]
     fn cli_validation_reports_accepted_seed_fixture() {
+        // CANON-PF-03: a fixture can prove a bounded consumer/probe shape,
+        // but it is not a downstream adoption contract.
         let text = fs::read_to_string(fixture_path("seed-canon.json")).unwrap();
         let document = serde_json::from_str::<CanonDocument>(&text).unwrap();
         let findings = validate_document(&document);
