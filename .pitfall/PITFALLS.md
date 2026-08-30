@@ -10,6 +10,23 @@ alias is treated as exact canonical identity.
 **Domain:** Entity records, alias scopes, consumer probes, historical identity,
 and concept crosswalks.
 
+**Actor:** Identity maintainer, source-corpus editor, downstream consumer,
+historical researcher, or future agent cleaning duplicate records.
+
+**Task:** Add or use aliases while preserving whether the evidence supports
+exact identity, relatedness, translation, nickname, dispute, split, or merge.
+
+**Surface:** Entity fixtures, alias scopes, validation output, capability
+expansion notes, consumer probes, and source-custody review.
+
+**Likely mistake:** Treat a searchable or familiar alias as exact canonical
+identity because it makes a record easier to find or deduplicate.
+
+**Consequence:** Downstream repos can lose contested identity distinctions and
+inherit an unsupported merge as if CANON had proven equivalence.
+
+**Owner:** CANON identity steward and evidence custodian.
+
 **Detection difficulty:** Aliases make records easier to find, so overmerging
 looks like helpful deduplication until a consumer needs the distinction.
 
@@ -32,6 +49,23 @@ legitimacy, BANISH mechanics, or TRACKER policy.
 
 **Domain:** Continuity events, consumer probes, adoption events, and publication
 records.
+
+**Actor:** Continuity editor, consumer fixture author, publication author,
+downstream repo, or portfolio maintainer.
+
+**Task:** Record continuity consequences without deciding meaning, kinship,
+map, economy, legitimacy, gameplay, or portfolio policy.
+
+**Surface:** Continuity-event fixtures, consumer probes, adoption records,
+publication records, product plan, and role reviews.
+
+**Likely mistake:** Write consequence text so rich that descriptive continuity
+quietly becomes a consumer-owned judgment or product decision.
+
+**Consequence:** LUCIA, GENES, PORTO, CERES, RITE, BANISH, or TRACKER can
+inherit policy from CANON instead of owning its interpretation lane.
+
+**Owner:** CANON continuity keeper and consumer-boundary skeptic.
 
 **Detection difficulty:** Consequences are necessary for continuity, but they
 can quietly turn descriptive identity history into consumer-owned judgment.
@@ -58,6 +92,25 @@ covered.
 **Domain:** LUCIA, PORTO, CERES, MAXIM, TRACKER, BANISH, and future consumer
 fixtures.
 
+**Actor:** Consumer integrator, release reviewer, portfolio maintainer, fixture
+author, or future dependency adopter.
+
+**Task:** Validate a bounded consumer fixture without treating it as full
+consumer adoption, coverage, or compatibility.
+
+**Surface:** Consumer fixtures, README probe docs, CLI validation, product plan,
+capability expansion notes, and future compatibility matrices.
+
+**Likely mistake:** Read a passing probe as proof that a consumer has adopted
+CANON as a stable dependency or that every relevant workflow is covered.
+
+**Consequence:** Portfolio or release status can claim adoption before the
+consumer owns import records, change-impact review, compatibility, and release
+notes.
+
+**Owner:** CANON validation editor, consumer-boundary skeptic, and affected
+consumer repo owner.
+
 **Detection difficulty:** Passing fixtures are concrete and useful, but they
 represent bounded probes rather than a complete migration contract.
 
@@ -82,6 +135,27 @@ readiness, or downstream approval.
 **Domain:** Publishing, generated artifacts, source custody, and user-mode
 configuration.
 
+**Actor:** Publisher, registry maintainer, downstream consumer, public reader,
+or future agent configuring generated artifact paths.
+
+**Task:** Publish or consume FLETCH, PEBBLE, CROP, PROOF, or registry artifacts
+without treating generated availability as identity truth, source
+certification, customer readiness, or adoption approval.
+
+**Surface:** FLETCH registry, publisher pulse, product plan, README non-goals,
+capability expansion artifact list, and future generated packs/reports.
+
+**Likely mistake:** Treat a local-file registry row, generated pack, crop view,
+or proof report as proof that CANON identity claims are authoritative or
+consumer-approved.
+
+**Consequence:** Provisional identity or bounded consumer-probe artifacts can
+look like source-certified canon truth, weakening custody and downstream
+release gates.
+
+**Owner:** CANON evidence custodian, validation editor, and publisher/export
+owner.
+
 **Detection difficulty:** Registered and generated artifacts look official even
 when the underlying identity evidence is provisional, partial, or merely a
 consumer probe.
@@ -93,6 +167,8 @@ boundary.
 **Evidence:** `.fletch/registries/canon-foundation-assets.json`,
 `context/waves/2026-05-17-canon-foundation/pulses/pulse-05.md`, and
 `PRODUCT_PLAN.md`.
+
+**Test:** `cargo test -p canon-cli --test pitfall_policy`.
 
 ## CANON-PF-05: RLINE Extraction Starts Before Repeated Need
 
