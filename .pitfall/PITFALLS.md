@@ -126,7 +126,7 @@ the accepted seed fixture as a bounded probe, not an adoption contract.
 
 ## CANON-PF-04: Publisher Registry Looks Like Canon Authority
 
-**Status:** OPEN
+**Status:** MITIGATED
 
 **Pattern:** A FLETCH registry row, future PEBBLE pack, CROP neighborhood, or
 PROOF report is mistaken for identity truth, source certification, customer
@@ -161,10 +161,11 @@ when the underlying identity evidence is provisional, partial, or merely a
 consumer probe.
 
 **Structural solution:** Generated and published artifacts must repeat owner
-repo, asset kind, evidence status, source truth, and downstream adoption
-boundary.
+repo, asset kind, evidence status, source truth, artifact authority, and
+downstream adoption boundary.
 
 **Evidence:** `.fletch/registries/canon-foundation-assets.json`,
+`crates/canon-cli/tests/pitfall_policy.rs`,
 `context/waves/2026-05-17-canon-foundation/pulses/pulse-05.md`, and
 `PRODUCT_PLAN.md`.
 

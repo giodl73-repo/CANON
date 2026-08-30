@@ -25,6 +25,18 @@ fn publisher_registry_does_not_become_canon_authority() {
     assert_contains(REGISTRY, "\"fetch_policy\": \"local_file\"");
     assert_contains(REGISTRY, "\"asset_kind\": \"consumer-probe\"");
     assert_contains(
+        REGISTRY,
+        "\"authority_boundary\": \"registry row is generated availability, not identity truth\"",
+    );
+    assert_contains(
+        REGISTRY,
+        "\"source_truth\": \"CANON source file remains authoritative\"",
+    );
+    assert_contains(
+        REGISTRY,
+        "\"adoption_boundary\": \"no downstream consumer adoption approval\"",
+    );
+    assert_contains(
         PUBLISHER_PULSE,
         "without\nMUNDUS becoming the owner of CANON outputs",
     );
