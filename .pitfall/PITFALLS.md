@@ -2,7 +2,7 @@
 
 ## CANON-PF-01: Alias Evidence Becomes Identity Merge
 
-**Status:** OPEN
+**Status:** MITIGATED
 
 **Pattern:** A related, historical, translated, nickname, or weakly evidenced
 alias is treated as exact canonical identity.
@@ -33,15 +33,16 @@ looks like helpful deduplication until a consumer needs the distinction.
 **Structural solution:** Keep alias-scope ladders, dispute records, confidence
 levels, and split/merge events before strengthening equivalence claims.
 
-**Test:** `crates/canon-core/src/lib.rs` cites `CANON-PF-01` while checking
-that valid documents keep exact aliases evidence-backed.
+**Test:** `cargo test -p canon-cli --test pitfall_policy` verifies the
+machine-readable alias-scope boundary and blocked overmerge claims.
 
-**Evidence:** `docs/capability-expansion.md`, `.roles/parliament/identity-steward.md`,
-and `.roles/stakeholders/evidence-custodian.md`.
+**Evidence:** `docs/pitfall-boundaries.v1.json`,
+`docs/capability-expansion.md`, `.roles/parliament/identity-steward.md`, and
+`.roles/stakeholders/evidence-custodian.md`.
 
 ## CANON-PF-02: Continuity Event Becomes Downstream Interpretation
 
-**Status:** OPEN
+**Status:** MITIGATED
 
 **Pattern:** A CANON continuity event describes consequences so richly that it
 starts deciding LUCIA meaning, GENES kinship, PORTO maps, CERES economics, RITE
@@ -74,16 +75,15 @@ can quietly turn descriptive identity history into consumer-owned judgment.
 interpretation, kinship, map, economy, legitimacy, game, and portfolio policy
 back to the owning repo.
 
-**Test:** `crates/canon-core/src/lib.rs` cites `CANON-PF-02` while checking
-valid evidence-backed continuity events and rejecting dangling event
-participants.
+**Test:** `cargo test -p canon-cli --test pitfall_policy` verifies the
+machine-readable continuity consequence boundary and consumer-owned lanes.
 
-**Evidence:** `.roles/ROLE.md`,
+**Evidence:** `docs/pitfall-boundaries.v1.json`, `.roles/ROLE.md`,
 `.roles/parliament/consumer-boundary-skeptic.md`, and `PRODUCT_PLAN.md`.
 
 ## CANON-PF-03: Consumer Probe Becomes Adoption Contract
 
-**Status:** OPEN
+**Status:** MITIGATED
 
 **Pattern:** A validating consumer fixture is treated as proof that the consumer
 has adopted CANON as a stable dependency or that every consumer workflow is
@@ -118,11 +118,11 @@ represent bounded probes rather than a complete migration contract.
 matrices, import records, change-impact previews, owner approval, and release
 notes.
 
-**Test:** `crates/canon-cli/src/main.rs` cites `CANON-PF-03` while validating
-the accepted seed fixture as a bounded probe, not an adoption contract.
+**Test:** `cargo test -p canon-cli --test pitfall_policy` verifies the
+machine-readable consumer-probe boundary and non-contract adoption gates.
 
-**Evidence:** `README.md`, `PRODUCT_PLAN.md`, `fixtures/consumers`, and
-`docs/capability-expansion.md`.
+**Evidence:** `docs/pitfall-boundaries.v1.json`, `README.md`,
+`PRODUCT_PLAN.md`, `fixtures/consumers`, and `docs/capability-expansion.md`.
 
 ## CANON-PF-04: Publisher Registry Looks Like Canon Authority
 

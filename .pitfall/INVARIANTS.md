@@ -77,3 +77,20 @@ authority or downstream readiness by accident.
 `context/waves/2026-05-17-canon-foundation/pulses/pulse-05.md`.
 
 **Test:** `fletch registry validate --file .fletch\registries\canon-foundation-assets.json`.
+
+## CANON-I-06: Pitfall Boundaries Stay Machine-Readable
+
+**Status:** VERIFIED
+
+**Invariant:** Alias scope, continuity consequence ownership, and consumer probe
+limits are recorded in `docs/pitfall-boundaries.v1.json` with CANON as owner and
+downstream repositories as owners of interpretation and adoption approval.
+
+**Why it matters:** Identity evidence, descriptive continuity, and passing
+consumer fixtures are useful only while reviewers can distinguish them from
+unsupported merges, downstream policy, or dependency adoption contracts.
+
+**Evidence:** `docs/pitfall-boundaries.v1.json` and
+`crates/canon-cli/tests/pitfall_policy.rs`.
+
+**Test:** `cargo test -p canon-cli --test pitfall_policy`.

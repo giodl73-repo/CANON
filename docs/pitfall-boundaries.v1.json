@@ -1,0 +1,63 @@
+{
+  "schema": "canon.pitfall-boundaries.v1",
+  "owner_repo": "CANON",
+  "authority": {
+    "identity_truth": "evidence-scoped CANON records",
+    "continuity_truth": "descriptive CANON continuity events",
+    "consumer_interpretation": "owning downstream repositories",
+    "adoption_approval": "owning downstream repositories"
+  },
+  "boundaries": [
+    {
+      "pitfall_id": "CANON-PF-01",
+      "boundary": "alias_scope",
+      "rule": "aliases must retain exact, related, historical, translated, nickname, disputed, split, or merge scope instead of implying identity",
+      "required_evidence": [
+        "scope",
+        "evidence_refs",
+        "confidence_or_dispute_status"
+      ],
+      "blocked_claims": [
+        "searchable alias proves exact identity",
+        "weak alias evidence authorizes merge",
+        "consumer convenience authorizes deduplication"
+      ]
+    },
+    {
+      "pitfall_id": "CANON-PF-02",
+      "boundary": "continuity_consequence",
+      "rule": "continuity events may describe identity history and consequences but must not decide consumer-owned meaning or policy",
+      "owned_elsewhere": [
+        "LUCIA meaning",
+        "GENES kinship",
+        "PORTO maps",
+        "CERES economics",
+        "RITE legitimacy",
+        "BANISH mechanics",
+        "TRACKER policy"
+      ],
+      "blocked_claims": [
+        "continuity consequence decides downstream interpretation",
+        "descriptive event text creates product policy",
+        "CANON event becomes portfolio adoption decision"
+      ]
+    },
+    {
+      "pitfall_id": "CANON-PF-03",
+      "boundary": "consumer_probe",
+      "rule": "passing consumer fixtures prove bounded probe compatibility only",
+      "not_adoption_contract_without": [
+        "consumer-owned import record",
+        "change-impact review",
+        "compatibility matrix",
+        "owner approval",
+        "release notes"
+      ],
+      "blocked_claims": [
+        "passing probe proves stable dependency adoption",
+        "one fixture covers all consumer workflows",
+        "CANON can approve downstream release readiness"
+      ]
+    }
+  ]
+}
