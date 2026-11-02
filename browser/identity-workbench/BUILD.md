@@ -1,9 +1,10 @@
 # Private identity workbench
 
-Status: native/WASM core and local browser preview qualified. Complete
-demo/source/notices packaging, extracted-source rebuild and authenticated
-artifact delivery qualification remain open. This is not a public Pages release
-or a closed publication exception.
+Status: native/WASM/browser, exact source/notices packaging and outside-Git
+source replay gates are implemented. Admit a specific private artifact only
+after its successful workflow, source replay and authenticated download/hash
+checks; inspect its build.json and inventory.json. This is not a public Pages
+release or permission to disclose private source/content.
 
 Use Rust 1.95.0 with the `wasm32-unknown-unknown` target, Python 3.11+, Node.js 22+
 and `wasm-bindgen-cli` exactly 0.2.127. From the repository root:

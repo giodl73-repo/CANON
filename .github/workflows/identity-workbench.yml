@@ -19,6 +19,8 @@ jobs:
           REPO_PRIVATE: ${{ github.event.repository.private }}
         run: test "$REPO_PRIVATE" = true
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: dtolnay/rust-toolchain@1.95.0
         with:
           targets: wasm32-unknown-unknown

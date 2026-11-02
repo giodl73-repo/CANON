@@ -16,3 +16,26 @@ final-package browser checks; preview diagnostics remain separately available.
 Status at this implementation checkpoint: final packaging/replay/authenticated
 artifact qualification is pending actual execution. No merge, TRACKER pointer,
 public deployment, visibility or publication-exception closure follows yet.
+
+At implementation commit e066cca, Windows packaging and Linux hosted run
+41535440225 passed. The 72-file complete source rebuilt outside Git with all
+six original tests, eight adapter tests, 35 frozen CLI controls, 35 native/WASM
+reports, seven refusals and 26 browser checks. The local final package passed
+26 additional browser checks and all 77 served-file hashes. Original Git LICENSE
+bytes and source modes/hashes were checked; repeat source packaging produced
+identical archive bytes. Notices comprise 23 dependency groups and 12 Rust files.
+
+The first hosted artifact recorded GitHub's synthetic PR merge commit rather
+than the branch head. Checkout is now explicitly pinned to the PR head (or push
+SHA) so the delivered provenance identifies the durable reviewed source commit.
+Final exact-head hosted artifact/download qualification remains required after
+this correction; no rerun is treated as proof until its actual results pass.
+
+Manual role review: Identity Steward — no alias merging/equivalence decisions;
+Continuity Keeper — original participant/event findings remain unchanged;
+Evidence Custodian — strict original/current byte custody and inert references,
+without content authentication; Consumer Boundary Skeptic — no adoption,
+publication or downstream interpretation authority; Validation Editor — frozen
+native stdout/stderr/exit, full Rust/WASM responses, complete source replay and
+actual artifact gates. This is the implementation author's review under all five
+repo lenses, not independent reviewer or consumer certification.
