@@ -1,0 +1,76 @@
+{
+  "baseline": "020a1339d9040252ef659584afe6e407430fb115",
+  "files": [
+    {
+      "path": "Cargo.lock",
+      "sha256": "99b4510b440165445d4e2bbcdd7e8182f4e0c96fb4f345eb3411062099914da9",
+      "git_sha256": "99b4510b440165445d4e2bbcdd7e8182f4e0c96fb4f345eb3411062099914da9"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "07011b0ad6d973fc099bc9ce19cc4218421426a9838dcf989879168f9b84f2cc",
+      "git_sha256": "07011b0ad6d973fc099bc9ce19cc4218421426a9838dcf989879168f9b84f2cc"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "49c3575ce3d95c8b46c33620f26a14fca30ea5fa816b451a392d8e2f475aad2e",
+      "git_sha256": "d2e0f1da148b017f6d9c1f84393287c0a48b7c5fc0ad9f1188bde4e5914c9e1d"
+    },
+    {
+      "path": "crates/canon-cli/Cargo.toml",
+      "sha256": "a2c95085747f36eccbe577fbf42e21508a30fe19149a09b67c88fbf85fc02aa1",
+      "git_sha256": "a2c95085747f36eccbe577fbf42e21508a30fe19149a09b67c88fbf85fc02aa1"
+    },
+    {
+      "path": "crates/canon-cli/src/main.rs",
+      "sha256": "e1db087f3a8c38e845a9d190732ea21f2fc04ab90d5f7e085772af16fcb872cf",
+      "git_sha256": "e1db087f3a8c38e845a9d190732ea21f2fc04ab90d5f7e085772af16fcb872cf"
+    },
+    {
+      "path": "crates/canon-cli/tests/pitfall_policy.rs",
+      "sha256": "3ed1426e21eaf06eeabf8ad4b1c61391d216f02c2b1901257da70d2123a8c5ba",
+      "git_sha256": "3ed1426e21eaf06eeabf8ad4b1c61391d216f02c2b1901257da70d2123a8c5ba"
+    },
+    {
+      "path": "crates/canon-core/Cargo.toml",
+      "sha256": "ee383e0c809a3ea7d8a25c4e28cbfeca218a6d43510ceb23e49c276c436ec2ab",
+      "git_sha256": "ee383e0c809a3ea7d8a25c4e28cbfeca218a6d43510ceb23e49c276c436ec2ab"
+    },
+    {
+      "path": "crates/canon-core/src/lib.rs",
+      "sha256": "164df2bba4c49f6ee0f38451db70f1d75b585b0f1fdb283fc1c6d46f113d9576",
+      "git_sha256": "164df2bba4c49f6ee0f38451db70f1d75b585b0f1fdb283fc1c6d46f113d9576"
+    },
+    {
+      "path": "docs/pitfall-boundaries.v1.json",
+      "sha256": "b565b4211494bd54847dc589365f4fa7074973fd55f97441440cd9083ed695fc",
+      "git_sha256": "b565b4211494bd54847dc589365f4fa7074973fd55f97441440cd9083ed695fc"
+    },
+    {
+      "path": "fixtures/consumers/banish-ash-vale.json",
+      "sha256": "fef0171f22aa8ead4163dccc83e20f04d3d9b44fb7f4b88590d30848d685d151",
+      "git_sha256": "fef0171f22aa8ead4163dccc83e20f04d3d9b44fb7f4b88590d30848d685d151"
+    },
+    {
+      "path": "fixtures/consumers/banish-panel-loop-gamepack.json",
+      "sha256": "189d640c440987eadd21f0db9c7786167c317fb7345363a8c370b6f0d810f532",
+      "git_sha256": "189d640c440987eadd21f0db9c7786167c317fb7345363a8c370b6f0d810f532"
+    },
+    {
+      "path": "fixtures/consumers/banish-ten-gamepack.json",
+      "sha256": "38d0a2eef3bb5368749a3627a3e0d1e7cf26c94b4d587e7f3d9ce377900a6428",
+      "git_sha256": "38d0a2eef3bb5368749a3627a3e0d1e7cf26c94b4d587e7f3d9ce377900a6428"
+    },
+    {
+      "path": "fixtures/fail-unknown-participant.json",
+      "sha256": "b3f1e07b030679d8f178c7e762b84286d4f4b34f8bd244a1fe5459eaed0f23d4",
+      "git_sha256": "b3f1e07b030679d8f178c7e762b84286d4f4b34f8bd244a1fe5459eaed0f23d4"
+    },
+    {
+      "path": "fixtures/seed-canon.json",
+      "sha256": "1650a0ff5984507647f31b7b7e6ff738b426b87db7ceff34f503eb9c44184113",
+      "git_sha256": "1650a0ff5984507647f31b7b7e6ff738b426b87db7ceff34f503eb9c44184113"
+    }
+  ],
+  "frozen_cli_sha256": "68eab2d31b4ba254549e07787a98b8026a811be8ef353e4a8789fa0d0eef7db2"
+}
