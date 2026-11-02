@@ -1,4 +1,4 @@
-name: Private identity workbench preview qualification
+name: Private identity workbench artifact qualification
 on:
   push:
     branches: [main]
@@ -55,6 +55,22 @@ jobs:
       - name: Real worker, input custody and recovery
         working-directory: browser/identity-workbench
         run: npm run test:browser
+      - name: Package exact committed source and original notices
+        run: |
+          python browser/identity-workbench/package-private.py
+          python browser/identity-workbench/verify-package.py
+      - name: Rebuild delivered source outside Git
+        run: python browser/identity-workbench/verify-source.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Browser checks against final private package
+        working-directory: browser/identity-workbench
+        env:
+          CANON_SITE_DIR: ../../target/identity-release
+        run: npm run test:browser
+      - uses: actions/upload-artifact@v7
+        with:
+          name: identity-workbench-private-demo
+          path: target/identity-release/
+          if-no-files-found: error
       - uses: actions/upload-artifact@v7
         if: always() && github.event.repository.private
         with:

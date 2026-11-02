@@ -2,18 +2,19 @@
 import argparse,hashlib,json,os,subprocess
 from pathlib import Path
 
-p=argparse.ArgumentParser();p.add_argument('--bindgen',required=True,type=Path);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--bindgen',required=True,type=Path);p.add_argument('--native-profile',default='dev',choices=['dev','canon-replay']);a=p.parse_args()
 B=Path(__file__).resolve().parent;R=B.parents[1];C=B/'.cache';C.mkdir(exist_ok=True)
 env=os.environ.copy();target=Path(env.get('CARGO_TARGET_DIR',R/'target/cargo')).resolve();env['CARGO_TARGET_DIR']=str(target)
 env['CARGO_TARGET_WASM32_UNKNOWN_UNKNOWN_RUSTFLAGS']='-C link-arg=--max-memory=67108864'
 def run(argv):subprocess.run(list(map(str,argv)),cwd=R,env=env,check=True)
 assert subprocess.check_output([str(a.bindgen.resolve()),'--version']).decode().strip()=='wasm-bindgen 0.2.127'
 run(['python',B/'verify-foundation.py'])
-run(['cargo','+1.95.0','build','-p','canon-cli','--locked'])
+native_profile=[] if a.native_profile=='dev' else ['--config','profile.canon-replay.inherits="dev"','--profile','canon-replay']
+run(['cargo','+1.95.0','build','-p','canon-cli','--locked',*native_profile])
 for extra in [[],['--lib','--target','wasm32-unknown-unknown']]:run(['cargo','+1.95.0','build','--manifest-path',B/'Cargo.toml','--release','--locked',*extra])
 suffix='.exe' if os.name=='nt' else ''
 binary=target/'release'/('canon-workbench-control'+suffix)
-run(['python',B/'qualify-native.py','--binary',binary,'--original',target/'debug'/('canon'+suffix)])
+run(['python',B/'qualify-native.py','--binary',binary,'--original',target/('debug' if a.native_profile=='dev' else a.native_profile)/('canon'+suffix)])
 run(['python',B/'qualify-admission.py',binary])
 for binding,out in [('nodejs',C/'node'),('web',C/'web')]:
     run([a.bindgen.resolve(),target/'wasm32-unknown-unknown/release/canon_identity_workbench.wasm','--target',binding,'--out-dir',out])

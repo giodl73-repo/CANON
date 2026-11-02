@@ -74,3 +74,40 @@ public-upload permissions. Its current qualification artifact contains the
 preview and checks; it is not the final source/notices-qualified release bundle.
 Keep original split licenses and source access boundaries; see the wave plan
 for the remaining private delivery gates.
+
+## Final private artifact qualification
+
+After committing all source changes and building the preview from a clean tree:
+
+```sh
+python browser/identity-workbench/package-private.py
+python browser/identity-workbench/verify-package.py
+python browser/identity-workbench/verify-source.py --bindgen /path/to/wasm-bindgen
+```
+
+The packager emits `target/identity-release/CANON/`, exact committed Git blobs
+and original split-license bytes, a fixed-entry-time source ZIP, dependency and
+Rust runtime notices, provenance and a complete SHA-256 inventory. It refuses a
+dirty checkout or preview from another commit. See `SOURCE-SCOPE.md`.
+The replay extracts into the system temporary directory, proves it is outside
+Git, checks every original source hash, recompiles first-party tests under a
+separate Cargo profile and rechecks six original tests, eight adapter tests,
+35 original CLI controls, 35 complete native/WASM reports, seven admission
+responses and all 26 browser behaviors. Cached test binaries from another
+checkout cannot stand in for the extracted first-party test build.
+
+The private workflow uploads `identity-workbench-private-demo` only after
+package, source replay and final-package browser gates pass. Qualification logs
+remain a separate preview-qualification artifact, including on failure. For an
+actual successful run, authenticate with an account that can read private CANON:
+
+```sh
+gh run download RUN_ID --repo giodl73-repo/CANON --name identity-workbench-private-demo --dir /path/to/private-canon-artifact
+python browser/identity-workbench/verify-package.py --site /path/to/private-canon-artifact/CANON
+python -m http.server 8776 --directory /path/to/private-canon-artifact --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8776/CANON/`. Keep the extracted source private. To compare
+every served byte as well, run `verify-package.py` with the downloaded `--site`
+and `--base-url http://127.0.0.1:8776/CANON/`. Authenticated delivery and actual
+artifact verification are evidence gates, not implied by these instructions.
