@@ -45,3 +45,12 @@ GitHub metadata immediately before either artifact upload, including failure
 paths. Event-time private metadata alone is not treated as a current access
 check. Final-demo upload still requires all gates to succeed; diagnostic upload
 requires the live guard even when earlier qualification fails.
+
+Run 41536502450 passed on reviewed head 519f324, including the live private guard.
+Its authenticated final artifact 13183878124 passes all 77 inventory/served-file
+checks and every one of 72 source blobs/modes independently compared to that
+local Git head. Anonymous artifact access returns HTTP 401. All 26 browser cases
+pass against the actual downloaded Linux WASM artifact, not the local Windows
+build. The repository README now routes readers to the task, authenticated
+workflow, native fallback and verification instructions; this last documentation
+change must receive a fresh complete workflow before merge.

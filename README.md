@@ -78,6 +78,29 @@ rubric-gap candidates.
 | `canon-core` | Canonical entity, alias, evidence, continuity event, and validation primitives. |
 | `canon-cli` | Validation CLI for canonical entity and continuity fixture records. |
 
+## Rust-powered browser workbench
+
+The private [identity and continuity workbench](browser/identity-workbench/BUILD.md)
+runs the same `canon-core` Rust validator compiled to WebAssembly. Open/edit your
+CANON JSON ledger, inspect every native error/warning and ignored metadata, and
+download exact findings plus independent original/current source. References
+remain inert; a clean structural report does not establish identity equivalence,
+historical truth, evidence authenticity, consumer adoption or publishing approval.
+
+With CANON repository access, open the
+[private qualification workflow](https://github.com/giodl73-repo/CANON/actions/workflows/identity-workbench.yml)
+and download `identity-workbench-private-demo` from a successful run for your
+chosen source commit. Extract the artifact, serve its parent folder only on
+`127.0.0.1`, and open `/CANON/`. The [build/delivery guide](browser/identity-workbench/BUILD.md)
+contains exact commands, original native CLI routes and artifact verification.
+The UI provides source ZIP, compiled WASM, provenance and original notices even
+when the engine cannot start. Expired artifacts can be rebuilt with the private
+workflow dispatch; qualify the new run before relying on it.
+
+All source/content remains private; no public Pages or visibility change is
+part of this delivery. See [source/access scope](browser/identity-workbench/SOURCE-SCOPE.md)
+and the [wave evidence](context/waves/2026-11-02-private-wasm-workbench/).
+
 ## First validation
 
 ```powershell
