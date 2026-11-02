@@ -1,4 +1,4 @@
-name: Private identity workbench core qualification
+name: Private identity workbench preview qualification
 on:
   push:
     branches: [main]
@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
+          cache: npm
+          cache-dependency-path: browser/identity-workbench/package-lock.json
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -43,11 +45,22 @@ jobs:
           cargo clippy --manifest-path browser/identity-workbench/Cargo.toml --all-targets --locked --no-deps -- -D warnings
       - name: Install pinned WASM tool
         run: cargo install wasm-bindgen-cli --version 0.2.127 --locked
-      - name: Compare complete native and actual WASM outcomes
-        run: python browser/identity-workbench/build-core.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Build private preview and compare native/WASM outcomes
+        run: python browser/identity-workbench/build-preview.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Install browser tools
+        working-directory: browser/identity-workbench
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Real worker, input custody and recovery
+        working-directory: browser/identity-workbench
+        run: npm run test:browser
       - uses: actions/upload-artifact@v7
         if: always() && github.event.repository.private
         with:
-          name: identity-workbench-core-qualification
+          name: identity-workbench-preview-qualification
           include-hidden-files: true
-          path: browser/identity-workbench/.cache/
+          path: |
+            browser/identity-workbench/.cache/
+            browser/identity-workbench/test-results/
+            target/identity-prototype/CANON/
