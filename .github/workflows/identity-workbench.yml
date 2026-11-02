@@ -1,0 +1,53 @@
+name: Private identity workbench core qualification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target/cargo
+    steps:
+      - name: Require private repository boundary
+        env:
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$REPO_PRIVATE" = true
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target/cargo
+            browser/identity-workbench -> ../../target/cargo
+      - name: Original native and adapter gates
+        run: |
+          cargo fmt --all --check
+          cargo test --workspace --locked
+          cargo fmt --manifest-path browser/identity-workbench/Cargo.toml -- --check
+          cargo test --manifest-path browser/identity-workbench/Cargo.toml --all-targets --locked
+          cargo clippy --manifest-path browser/identity-workbench/Cargo.toml --all-targets --locked --no-deps -- -D warnings
+      - name: Install pinned WASM tool
+        run: cargo install wasm-bindgen-cli --version 0.2.127 --locked
+      - name: Compare complete native and actual WASM outcomes
+        run: python browser/identity-workbench/build-core.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - uses: actions/upload-artifact@v7
+        if: always() && github.event.repository.private
+        with:
+          name: identity-workbench-core-qualification
+          include-hidden-files: true
+          path: browser/identity-workbench/.cache/

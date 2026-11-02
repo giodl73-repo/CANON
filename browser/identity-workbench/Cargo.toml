@@ -1,0 +1,28 @@
+[package]
+name = "canon-identity-workbench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "canon-workbench-control"
+path = "src/main.rs"
+
+[dependencies]
+canon-core = { path = "../../crates/canon-core" }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.149"
+serde_ignored = "=0.1.14"
+wasm-bindgen = "=0.2.127"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

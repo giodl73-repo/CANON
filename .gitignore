@@ -4,3 +4,8 @@ Thumbs.db
 *.swp
 *.swo
 *~
+browser/identity-workbench/.cache/
+browser/identity-workbench/__pycache__/
+browser/identity-workbench/node_modules/
+browser/identity-workbench/test-results/
+browser/identity-workbench/playwright-report/
