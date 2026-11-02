@@ -39,3 +39,9 @@ publication or downstream interpretation authority; Validation Editor — frozen
 native stdout/stderr/exit, full Rust/WASM responses, complete source replay and
 actual artifact gates. This is the implementation author's review under all five
 repo lenses, not independent reviewer or consumer certification.
+
+Upload custody also rechecks the live repository privacy through authenticated
+GitHub metadata immediately before either artifact upload, including failure
+paths. Event-time private metadata alone is not treated as a current access
+check. Final-demo upload still requires all gates to succeed; diagnostic upload
+requires the live guard even when earlier qualification fails.
