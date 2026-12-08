@@ -1,0 +1,7 @@
+target/
+
+browser/animal-workbench/.cache/
+browser/animal-workbench/__pycache__/
+browser/animal-workbench/node_modules/
+browser/animal-workbench/test-results/
+browser/animal-workbench/playwright-report/

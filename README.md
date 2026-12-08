@@ -1,6 +1,10 @@
 # CANON
 
-Canonical identity and continuity for portfolio knowledge.
+Canonical identity and domain records for portfolio knowledge.
+
+Start with the [project catalog](projects/README.md) for FAUNA, FLORA, GENES, PORTO, RITE, and STORM. CANON owns identity and continuity at the root. Each domain project owns its records, fixtures, and validation.
+
+[Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE)
 
 CANON is a Knowledge Systems repo. It resolves "same thing under many names" and
 records continuity over time: people, places, works, concepts, institutions,

@@ -1,0 +1,38 @@
+{
+  "document_id": "flora:proof-depth:accepted",
+  "plants": [
+    {
+      "plant_id": "plant:river-willow",
+      "label": "River willow",
+      "role": "tree",
+      "habitats": [
+        {
+          "habitat_id": "habitat:wet-bank",
+          "label": "Wet riverbank",
+          "constraint": "Needs seasonal water access and tolerates periodic flooding."
+        }
+      ],
+      "cycles": [
+        {
+          "cycle_id": "cycle:coppice-regrowth",
+          "kind": "coppice",
+          "description": "Cut poles regrow on a multi-year cycle if stools survive flood scouring."
+        }
+      ],
+      "uses_or_threats": [
+        {
+          "use_id": "use:basketry-fuel",
+          "category": "fuel",
+          "downstream_effect": "Coppice timing affects baskets, fences, tool handles, and emergency fuel."
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "seed",
+          "path": "fixtures\\seed-flora.json",
+          "anchor": "plant:river-willow"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "storm.claim-boundaries.v1",
+  "owner": "STORM maintainers",
+  "purpose": "Machine-readable boundaries for weather pressure, hazard handoffs, preparedness profiles, recovery windows, and publication claims.",
+  "authority": {
+    "weather_pressure_records": "STORM",
+    "hazard_exposure_and_warning_signals": "STORM",
+    "emergency_advice_forecasts_climate_predictions_and_safety_instructions": "real-world public-safety and weather authorities",
+    "map_route_place_and_access_effects": "PORTO",
+    "economic_cost_storage_labor_and_production_effects": "CERES",
+    "animal_displacement_disease_vector_and_livestock_effects": "FAUNA",
+    "plant_damage_regrowth_blight_and_soil_recovery_effects": "FLORA",
+    "public_obligation_legitimacy_mourning_and_restitution_effects": "RITE",
+    "game_rules_pacing_damage_and_player_mechanics": "BANISH",
+    "identity_continuity_and_stable_id_governance": "CANON",
+    "interpretation_and_narrative_meaning": "LUCIA",
+    "portfolio_policy_and_dependency_adoption": "TRACKER"
+  },
+  "pitfall_boundaries": [
+    {
+      "pitfall": "STORM-PF-01",
+      "required_owner": "Evidence Custodian",
+      "source_layer": "scenario weather and hazard record",
+      "may_support": [
+        "scenario pressure",
+        "warning-signal inventory",
+        "exposure description",
+        "preparedness tradeoff framing",
+        "recovery-window framing",
+        "downstream handoff candidate"
+      ],
+      "blocked_claims": [
+        "real-world emergency guidance",
+        "forecast certainty",
+        "climate prediction",
+        "safety instruction",
+        "customer-ready emergency advice",
+        "public-safety authority"
+      ],
+      "required_publication_fields": [
+        "owner_repo",
+        "evidence_posture",
+        "validation_state",
+        "downstream_adoption_boundary",
+        "emergency_advice_boundary"
+      ]
+    },
+    {
+      "pitfall": "STORM-PF-02",
+      "required_owner": "Consumer Boundary Skeptic",
+      "source_layer": "hazard handoff",
+      "may_support": [
+        "bounded pressure label",
+        "affected-system owner hint",
+        "consumer probe seed",
+        "scenario expansion row"
+      ],
+      "blocked_claims": [
+        "PORTO map effect",
+        "CERES economic model",
+        "FAUNA animal model",
+        "FLORA ecology simulation",
+        "RITE legitimacy adjudication",
+        "BANISH game mechanic",
+        "CANON identity governance",
+        "LUCIA interpretation",
+        "TRACKER policy"
+      ],
+      "required_handoff_fields": [
+        "repo",
+        "handoff"
+      ]
+    },
+    {
+      "pitfall": "STORM-PF-03",
+      "required_owner": "Preparedness/Recovery Reviewer",
+      "source_layer": "preparedness profile or recovery window",
+      "may_support": [
+        "scenario-specific tradeoff",
+        "target-hazard preparation",
+        "bounded recovery timing",
+        "downstream decision hook",
+        "game-needs scoring input"
+      ],
+      "blocked_claims": [
+        "universal best practice",
+        "imperative real-world action guidance",
+        "emergency playbook",
+        "operational safety instruction",
+        "downstream scheduling policy",
+        "customer-ready preparedness advice"
+      ],
+      "required_profile_fields": [
+        "target_hazard",
+        "preparation",
+        "tradeoff"
+      ],
+      "required_window_fields": [
+        "hazard_event",
+        "timing",
+        "recovery_action",
+        "downstream_decision"
+      ]
+    }
+  ],
+  "validation": [
+    "cargo fmt --check",
+    "cargo test",
+    "cargo test -p storm-core --test pitfall_policy",
+    "cargo run -p storm-cli -- validate fixtures/seed-storm.json",
+    "cargo run -p storm-cli -- validate fixtures/fail-unknown-weather-system.json",
+    "pitfall-cli validate",
+    "check_pitfall.py",
+    "git diff --check"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "document_id": "genes:seed:ash-house",
+  "subjects": [
+    {
+      "subject_id": "person:mara",
+      "label": "Mara",
+      "kind": "person",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "person:mara" }],
+      "notes": ["Householder whose adoption act creates a non-biological inheritance path."]
+    },
+    {
+      "subject_id": "person:toma",
+      "label": "Toma",
+      "kind": "person",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "person:toma" }],
+      "notes": ["Contested biological parent whose claim does not automatically control succession."]
+    },
+    {
+      "subject_id": "person:ilan",
+      "label": "Ilan",
+      "kind": "person",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "person:ilan" }],
+      "notes": ["Successor whose status is recognized under house adoption."]
+    },
+    {
+      "subject_id": "house:ash",
+      "label": "House Ash",
+      "kind": "house",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "house:ash" }],
+      "notes": ["Household institution with obligations and property continuity."]
+    }
+  ],
+  "inheritance_systems": [
+    {
+      "system_id": "system:bloodline",
+      "label": "Bloodline claims",
+      "kind": "bloodline",
+      "rules": [{ "rule_id": "rule:bloodline-parentage", "description": "Biological parentage can create a claim but does not override adopted house membership in this seed.", "precedence": 2 }],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "system:bloodline" }]
+    },
+    {
+      "system_id": "system:house-adoption",
+      "label": "House adoption",
+      "kind": "adoption",
+      "rules": [{ "rule_id": "rule:adoption-house-membership", "description": "Public adoption into the house creates recognized succession for house duties and property.", "precedence": 1 }],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "system:house-adoption" }]
+    },
+    {
+      "system_id": "system:ritual-kinship",
+      "label": "Ritual kinship",
+      "kind": "ritual",
+      "rules": [{ "rule_id": "rule:vow-kin-support", "description": "Vow kin may create care obligations without creating property succession.", "precedence": 3 }],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "system:ritual-kinship" }]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "relationship:adoptive-parent:mara-ilan",
+      "from_subject": "person:mara",
+      "to_subject": "person:ilan",
+      "kind": "adoptive_parent",
+      "active_under": ["system:house-adoption"],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "relationship:adoptive-parent:mara-ilan" }],
+      "notes": ["Adoption relationship controls House Ash succession in this seed."]
+    },
+    {
+      "relationship_id": "relationship:contested-parent:toma-ilan",
+      "from_subject": "person:toma",
+      "to_subject": "person:ilan",
+      "kind": "contested_parentage",
+      "active_under": ["system:bloodline"],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "relationship:contested-parent:toma-ilan" }],
+      "notes": ["Contested biological parentage is tracked without automatically deciding inheritance."]
+    },
+    {
+      "relationship_id": "relationship:house-member:ilan-ash",
+      "from_subject": "person:ilan",
+      "to_subject": "house:ash",
+      "kind": "house_membership",
+      "active_under": ["system:house-adoption"],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "relationship:house-member:ilan-ash" }]
+    },
+    {
+      "relationship_id": "relationship:ritual-kin:mara-toma",
+      "from_subject": "person:mara",
+      "to_subject": "person:toma",
+      "kind": "ritual_kin",
+      "active_under": ["system:ritual-kinship"],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "relationship:ritual-kin:mara-toma" }],
+      "notes": ["Ritual kinship creates support obligations but not house succession."]
+    }
+  ],
+  "succession_claims": [
+    {
+      "claim_id": "claim:ilan-house-ash",
+      "claimant_subject": "person:ilan",
+      "target_subject": "house:ash",
+      "system_id": "system:house-adoption",
+      "status": "recognized",
+      "basis_relationships": ["relationship:adoptive-parent:mara-ilan", "relationship:house-member:ilan-ash"],
+      "consequence": "Ilan inherits House Ash obligations and property through adoption, while contested bloodline status remains recorded separately.",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\seed-genes.json", "anchor": "claim:ilan-house-ash" }]
+    }
+  ]
+}

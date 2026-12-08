@@ -1,0 +1,28 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "GENES foundation assets",
+  "registry_id": "genes-foundation-assets",
+  "fletches": [
+    {
+      "id": "genes.foundation.seed-genes",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "fixtures/seed-genes.json"}],
+      "metadata": {"owner_repo": "GENES", "asset_kind": "seed-fixture", "fetch_policy": "local_file", "custody_status": "repo_owned", "validation_state": "local_fixture_validation_only", "authority_boundary": "not real-world genealogy or kinship certification", "adoption_boundary": "does not approve downstream consumer adoption"},
+      "tags": ["genes", "kinship", "inheritance", "fixture", "seed"]
+    },
+    {
+      "id": "genes.foundation.quality-rubric",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "QUALITY_RUBRIC.md"}],
+      "metadata": {"owner_repo": "GENES", "asset_kind": "quality-rubric", "fetch_policy": "local_file", "custody_status": "repo_owned", "validation_state": "rubric_guidance_only", "authority_boundary": "not real-world genealogy or kinship certification", "adoption_boundary": "does not approve downstream consumer adoption"},
+      "tags": ["genes", "rubric", "evidence", "inheritance", "quality"]
+    },
+    {
+      "id": "genes.foundation.community-lineage-expansion",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "docs/community-lineage-expansion.md"}],
+      "metadata": {"owner_repo": "GENES", "asset_kind": "capability-map", "fetch_policy": "local_file", "custody_status": "repo_owned", "validation_state": "planning_map_only", "authority_boundary": "not real-world genealogy or kinship certification", "adoption_boundary": "does not approve downstream consumer adoption"},
+      "tags": ["genes", "capabilities", "lineage", "community", "planning"]
+    }
+  ]
+}

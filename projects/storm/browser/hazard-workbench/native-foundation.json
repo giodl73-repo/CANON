@@ -1,0 +1,176 @@
+{
+  "baseline": "1787672c6cd12f0eae93265bfaf95a38bd8783f3",
+  "files": [
+    {
+      "path": ".claude/skills/storm-pulse/SKILL.md",
+      "sha256": "afb8dd39205400701bfff17798a03e329a736c56d8e42e26aca17c304fd745fb",
+      "git_sha256": "afb8dd39205400701bfff17798a03e329a736c56d8e42e26aca17c304fd745fb"
+    },
+    {
+      "path": ".claude/skills/storm-research/SKILL.md",
+      "sha256": "574b7d01f764340c784e8b83fee2825f5e4e1d9fc984e40957d546f6550d3a28",
+      "git_sha256": "574b7d01f764340c784e8b83fee2825f5e4e1d9fc984e40957d546f6550d3a28"
+    },
+    {
+      "path": ".claude/skills/storm-wave/SKILL.md",
+      "sha256": "44850ab962f41b7c4d3c868522b3419196372da227858b8d42743f6221b701f6",
+      "git_sha256": "44850ab962f41b7c4d3c868522b3419196372da227858b8d42743f6221b701f6"
+    },
+    {
+      "path": ".fletch/registries/storm-foundation-assets.json",
+      "sha256": "8323472b137ff645ce9bd23fc166934098ce082e2765415b7141688def34be07",
+      "git_sha256": "8323472b137ff645ce9bd23fc166934098ce082e2765415b7141688def34be07"
+    },
+    {
+      "path": ".pitfall/INVARIANTS.md",
+      "sha256": "15e59fcd8cf82d905128a86be870cde96fb487a274d83dcfdc5e2aaafb18d49b",
+      "git_sha256": "15e59fcd8cf82d905128a86be870cde96fb487a274d83dcfdc5e2aaafb18d49b"
+    },
+    {
+      "path": ".pitfall/PITFALL.md",
+      "sha256": "156abdd3622c105f32351261c0006c577c8757bd547163f879462c47ebff77d1",
+      "git_sha256": "156abdd3622c105f32351261c0006c577c8757bd547163f879462c47ebff77d1"
+    },
+    {
+      "path": ".pitfall/PITFALLS.md",
+      "sha256": "edcaf057112707fabdcdae86deebef94a0b8489082b7dc4be551840c7b502cee",
+      "git_sha256": "edcaf057112707fabdcdae86deebef94a0b8489082b7dc4be551840c7b502cee"
+    },
+    {
+      "path": ".pitfall/PRINCIPLES.md",
+      "sha256": "512a9eeb418cf292b1f3c8f3b5224b750adcd949228787242781ff062c482882",
+      "git_sha256": "512a9eeb418cf292b1f3c8f3b5224b750adcd949228787242781ff062c482882"
+    },
+    {
+      "path": ".roles/ROLE.md",
+      "sha256": "6576f72bf73566f7e4da51d5e48e16e9f8164fd74cc04a9dda8d17656f1a4695",
+      "git_sha256": "6576f72bf73566f7e4da51d5e48e16e9f8164fd74cc04a9dda8d17656f1a4695"
+    },
+    {
+      "path": ".roles/parliament/consumer-boundary-skeptic.md",
+      "sha256": "1ba75f16ed9545ffbb4cf8e16224d6e0b5ae10cec0f6fee0c2cf4a07a0e062b4",
+      "git_sha256": "1ba75f16ed9545ffbb4cf8e16224d6e0b5ae10cec0f6fee0c2cf4a07a0e062b4"
+    },
+    {
+      "path": ".roles/parliament/hazard-exposure-analyst.md",
+      "sha256": "b76ad1dade675117e3f0668b849d52a71b7da6be6c74edccc6ea43ee9e889827",
+      "git_sha256": "b76ad1dade675117e3f0668b849d52a71b7da6be6c74edccc6ea43ee9e889827"
+    },
+    {
+      "path": ".roles/parliament/preparedness-recovery-reviewer.md",
+      "sha256": "6ad1c85dd2ea2a2228047503d22c939ae2152fbb6556ef1f570184d099ed1134",
+      "git_sha256": "6ad1c85dd2ea2a2228047503d22c939ae2152fbb6556ef1f570184d099ed1134"
+    },
+    {
+      "path": ".roles/parliament/weather-systems-steward.md",
+      "sha256": "87fe8a0d3e745acdc90edc7d53a0d0d5a8501aa48ca471f3c839f10839963192",
+      "git_sha256": "87fe8a0d3e745acdc90edc7d53a0d0d5a8501aa48ca471f3c839f10839963192"
+    },
+    {
+      "path": ".roles/stakeholders/evidence-custodian.md",
+      "sha256": "d138fa7e0caa5bac45d02141aa88528a0e5e1fe4f4570c5a0fed8697c8411c53",
+      "git_sha256": "d138fa7e0caa5bac45d02141aa88528a0e5e1fe4f4570c5a0fed8697c8411c53"
+    },
+    {
+      "path": "Cargo.lock",
+      "sha256": "834033200061227aa13750f0bbc82fb3c60b5479f4fc4efbac17c9ac1330370e",
+      "git_sha256": "834033200061227aa13750f0bbc82fb3c60b5479f4fc4efbac17c9ac1330370e"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "21703195a28c397656c9c8e0ca227e4d6bd34f546b077a2cd2a5be07f01e481c",
+      "git_sha256": "21703195a28c397656c9c8e0ca227e4d6bd34f546b077a2cd2a5be07f01e481c"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "73aaaafc7e88aeb9456e9113546c5740e3e3776171256a630a84e6552d1cd205",
+      "git_sha256": "b0fb728396544f19a0ba3ebe796086237a2c2814e1dcd7e8a133632362f534dd"
+    },
+    {
+      "path": "PRODUCT_PLAN.md",
+      "sha256": "3b4070693041615f483bf5e7f1f0baafccebe8c7fe9445ad687863ae29977960",
+      "git_sha256": "3b4070693041615f483bf5e7f1f0baafccebe8c7fe9445ad687863ae29977960"
+    },
+    {
+      "path": "QUALITY_RUBRIC.md",
+      "sha256": "824e8246f95b883fb20ccbef39fd392b09b9a800055f78ebc83417a19e2de9bd",
+      "git_sha256": "824e8246f95b883fb20ccbef39fd392b09b9a800055f78ebc83417a19e2de9bd"
+    },
+    {
+      "path": "context/waves/2026-05-17-storm-foundation/WAVE.md",
+      "sha256": "37e4b87e232afcc47e85b3680143670388dde1a1af45ea5f9f22dd45e5d669a1",
+      "git_sha256": "37e4b87e232afcc47e85b3680143670388dde1a1af45ea5f9f22dd45e5d669a1"
+    },
+    {
+      "path": "context/waves/2026-05-17-storm-foundation/pulses/pulse-01.md",
+      "sha256": "8b2bad4562eb02827eaed03bfe02a82722b2fbc02a48136ed4f9b84d0d28f56b",
+      "git_sha256": "8b2bad4562eb02827eaed03bfe02a82722b2fbc02a48136ed4f9b84d0d28f56b"
+    },
+    {
+      "path": "context/waves/2026-05-17-storm-foundation/pulses/pulse-04.md",
+      "sha256": "1519d278e5bb301c1bf84fa5056387267bd53c7132c50bc9206d36a0c0b61dce",
+      "git_sha256": "1519d278e5bb301c1bf84fa5056387267bd53c7132c50bc9206d36a0c0b61dce"
+    },
+    {
+      "path": "context/waves/2026-05-17-storm-foundation/pulses/pulse-05.md",
+      "sha256": "92aaf5b451687ddf1fa7219f5307ce2be6a3bc47962076561fb45388d09ba96b",
+      "git_sha256": "92aaf5b451687ddf1fa7219f5307ce2be6a3bc47962076561fb45388d09ba96b"
+    },
+    {
+      "path": "context/waves/PHASES.md",
+      "sha256": "6950e7933a71f15ad11282ee53c35715e5bf7d9a650ec5fecc94f08b9babd390",
+      "git_sha256": "6950e7933a71f15ad11282ee53c35715e5bf7d9a650ec5fecc94f08b9babd390"
+    },
+    {
+      "path": "crates/storm-cli/Cargo.toml",
+      "sha256": "ba8cb99945a5094c612ac8178a09accca03281a4d6fb5bce728e7f321b8aee0b",
+      "git_sha256": "ba8cb99945a5094c612ac8178a09accca03281a4d6fb5bce728e7f321b8aee0b"
+    },
+    {
+      "path": "crates/storm-cli/src/main.rs",
+      "sha256": "9acf4abd68cf6ef882a1965c67938e5173a2126e06eec9303a0587c554246b14",
+      "git_sha256": "9acf4abd68cf6ef882a1965c67938e5173a2126e06eec9303a0587c554246b14"
+    },
+    {
+      "path": "crates/storm-core/Cargo.toml",
+      "sha256": "37b16b405fc7b3eb9c72534118a7024c6f0faa4d7de288a7a3aa48e2be096ad8",
+      "git_sha256": "37b16b405fc7b3eb9c72534118a7024c6f0faa4d7de288a7a3aa48e2be096ad8"
+    },
+    {
+      "path": "crates/storm-core/src/lib.rs",
+      "sha256": "021bd92028f242cf027f7f88d6fbf9f848b600fa6b212fd4aa08d1ce06fd2266",
+      "git_sha256": "021bd92028f242cf027f7f88d6fbf9f848b600fa6b212fd4aa08d1ce06fd2266"
+    },
+    {
+      "path": "crates/storm-core/tests/pitfall_policy.rs",
+      "sha256": "82ad3f2c26bba0225efaa99c1031886b19a53975960512921d7f358dca84720e",
+      "git_sha256": "82ad3f2c26bba0225efaa99c1031886b19a53975960512921d7f358dca84720e"
+    },
+    {
+      "path": "docs/game-needs-rubric.md",
+      "sha256": "91c7719c9a81f407bd02544e4700b168f4b2a296554b1b939646d5b7478bfd7f",
+      "git_sha256": "91c7719c9a81f407bd02544e4700b168f4b2a296554b1b939646d5b7478bfd7f"
+    },
+    {
+      "path": "docs/scenario-expansion.md",
+      "sha256": "6e7f1ac8809d7e138c4c02afae342d08949f762093c562f08876135210163949",
+      "git_sha256": "6e7f1ac8809d7e138c4c02afae342d08949f762093c562f08876135210163949"
+    },
+    {
+      "path": "docs/storm-claim-boundaries.v1.json",
+      "sha256": "696454b1b4aba9b8e7c807b9abb03fe6ca129b2bb6108d88c4fbce9c0375dc74",
+      "git_sha256": "696454b1b4aba9b8e7c807b9abb03fe6ca129b2bb6108d88c4fbce9c0375dc74"
+    },
+    {
+      "path": "fixtures/fail-unknown-weather-system.json",
+      "sha256": "1cce93e01bb130776a5fdf716516931ce9b7eff58cebfd8f5fbc7c3919db8dc9",
+      "git_sha256": "1cce93e01bb130776a5fdf716516931ce9b7eff58cebfd8f5fbc7c3919db8dc9"
+    },
+    {
+      "path": "fixtures/seed-storm.json",
+      "sha256": "50011ac69c634c82b710bff6dbc8c1f00c5a3325920fc8b75e00a6c2be6ddff7",
+      "git_sha256": "50011ac69c634c82b710bff6dbc8c1f00c5a3325920fc8b75e00a6c2be6ddff7"
+    }
+  ],
+  "frozen_cli_sha256": "2c8e239bbc82f1870a8372cd1f00dcc5cf419eb5cbef154bc351ab40cbf56991"
+}

@@ -1,0 +1,7 @@
+target/
+
+browser/plant-workbench/.cache/
+browser/plant-workbench/__pycache__/
+browser/plant-workbench/node_modules/
+browser/plant-workbench/test-results/
+browser/plant-workbench/playwright-report/

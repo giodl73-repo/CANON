@@ -1,0 +1,176 @@
+{
+  "baseline": "445c16fdfee3b58a8a63d89d78c7418211bff1dc",
+  "files": [
+    {
+      "path": ".claude/skills/fauna-pulse/SKILL.md",
+      "sha256": "3871df1bde68a89141f3afce6d35938ee4c57589244fb8545fe67ac9194a861c",
+      "git_sha256": "3871df1bde68a89141f3afce6d35938ee4c57589244fb8545fe67ac9194a861c"
+    },
+    {
+      "path": ".claude/skills/fauna-research/SKILL.md",
+      "sha256": "b05a9325f345374b1d4f34a80561e0551e9a99f08b236dcd5096ca2ed7cc2e92",
+      "git_sha256": "b05a9325f345374b1d4f34a80561e0551e9a99f08b236dcd5096ca2ed7cc2e92"
+    },
+    {
+      "path": ".claude/skills/fauna-wave/SKILL.md",
+      "sha256": "4a594e2d2c2bbd8b09470a4c63935c80566f232bd9c6a901dfc59c0d06507ab5",
+      "git_sha256": "4a594e2d2c2bbd8b09470a4c63935c80566f232bd9c6a901dfc59c0d06507ab5"
+    },
+    {
+      "path": ".fletch/registries/fauna-foundation-assets.json",
+      "sha256": "5a2a837206f09fd6d8b004975bdd975d86d24c43f7c6309577c327c7bc8671f7",
+      "git_sha256": "5a2a837206f09fd6d8b004975bdd975d86d24c43f7c6309577c327c7bc8671f7"
+    },
+    {
+      "path": ".pitfall/PITFALL.md",
+      "sha256": "9093c012eea430b719fc883167b4ae5b3d3d54dd560f747835f6c293222d4a0a",
+      "git_sha256": "9093c012eea430b719fc883167b4ae5b3d3d54dd560f747835f6c293222d4a0a"
+    },
+    {
+      "path": ".pitfall/fauna-invariants.md",
+      "sha256": "3c396ba57f39c6f880c2fcb273c1411083702ad6cd2e43b2219d13e4cad8c4be",
+      "git_sha256": "3c396ba57f39c6f880c2fcb273c1411083702ad6cd2e43b2219d13e4cad8c4be"
+    },
+    {
+      "path": ".pitfall/fauna-pitfalls.md",
+      "sha256": "aecfb4a965c4ed56ef18e987013180b2b6f2681c355a5285d85a23e391dce289",
+      "git_sha256": "aecfb4a965c4ed56ef18e987013180b2b6f2681c355a5285d85a23e391dce289"
+    },
+    {
+      "path": ".pitfall/fauna-principles.md",
+      "sha256": "9b4371b612bef72bab4ed3af9d777f6934f1e1698406832b4654923adbd0fb05",
+      "git_sha256": "9b4371b612bef72bab4ed3af9d777f6934f1e1698406832b4654923adbd0fb05"
+    },
+    {
+      "path": ".roles/ROLE.md",
+      "sha256": "e4dbb0d8bcd534893529f555be22fecaa1636bb4888875fb1ded1ad005323edd",
+      "git_sha256": "e4dbb0d8bcd534893529f555be22fecaa1636bb4888875fb1ded1ad005323edd"
+    },
+    {
+      "path": "Cargo.lock",
+      "sha256": "4dfc88996a158261a504cc1a243f084883e7b43f35197d2cb0d63f351330b962",
+      "git_sha256": "4dfc88996a158261a504cc1a243f084883e7b43f35197d2cb0d63f351330b962"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "fb289df7d9c4a4b88aa7df31c21d6fd88709f3a8aa182f4c59fa2beb106e4831",
+      "git_sha256": "fb289df7d9c4a4b88aa7df31c21d6fd88709f3a8aa182f4c59fa2beb106e4831"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "db0e9ff3a8c4667a10b9d427630a43ae3950c7f6f9fe4e6b47f007b63c487d0d",
+      "git_sha256": "9b17839574336b50f1c86d4ca3073b205b3d9828d238cb04bdab75e38485edef"
+    },
+    {
+      "path": "PRODUCT_PLAN.md",
+      "sha256": "315a6d9758675767ed8606485288fe67799a7574d3e12e975e2a00ea1e7ac473",
+      "git_sha256": "315a6d9758675767ed8606485288fe67799a7574d3e12e975e2a00ea1e7ac473"
+    },
+    {
+      "path": "QUALITY_RUBRIC.md",
+      "sha256": "5a25afeac20fdc853d177a941e4e161672a3cfb19854bc9fb01067e500628928",
+      "git_sha256": "5a25afeac20fdc853d177a941e4e161672a3cfb19854bc9fb01067e500628928"
+    },
+    {
+      "path": "context/waves/2026-05-17-fauna-foundation/WAVE.md",
+      "sha256": "1dbd4a2b2b06407fb8f51f8c7a67a0213dec7293d416bf5ad6d698bb3410b8c8",
+      "git_sha256": "1dbd4a2b2b06407fb8f51f8c7a67a0213dec7293d416bf5ad6d698bb3410b8c8"
+    },
+    {
+      "path": "context/waves/2026-05-17-fauna-foundation/pulses/pulse-01.md",
+      "sha256": "84a910359d9519769b29b22e0ad530b326921af42044b7d036a0bf53150a3a80",
+      "git_sha256": "84a910359d9519769b29b22e0ad530b326921af42044b7d036a0bf53150a3a80"
+    },
+    {
+      "path": "context/waves/2026-05-17-fauna-foundation/pulses/pulse-05.md",
+      "sha256": "728f34dfca4016dc11bcf65903a7867a37c5c0622bcc194655dbe3b3ed22cd81",
+      "git_sha256": "728f34dfca4016dc11bcf65903a7867a37c5c0622bcc194655dbe3b3ed22cd81"
+    },
+    {
+      "path": "context/waves/2026-05-17-fauna-foundation/pulses/pulse-06.md",
+      "sha256": "be00aa9e30ede432c5600e92b101acce77c125c5d948b36540f766290b145f17",
+      "git_sha256": "be00aa9e30ede432c5600e92b101acce77c125c5d948b36540f766290b145f17"
+    },
+    {
+      "path": "context/waves/PHASES.md",
+      "sha256": "659ae4c645e272f50e6f9167af658963ae53f1fa6c71698d55b911b33c2809a7",
+      "git_sha256": "659ae4c645e272f50e6f9167af658963ae53f1fa6c71698d55b911b33c2809a7"
+    },
+    {
+      "path": "crates/fauna-cli/Cargo.toml",
+      "sha256": "837e69f3e5f6e2b8c5fa4172c348b56f1cd23d7df029c88e680865e4d406b254",
+      "git_sha256": "837e69f3e5f6e2b8c5fa4172c348b56f1cd23d7df029c88e680865e4d406b254"
+    },
+    {
+      "path": "crates/fauna-cli/src/main.rs",
+      "sha256": "c0677b2f52614c7303344baffd3de20e2023c2efc57343787c652175d8dfe89e",
+      "git_sha256": "c0677b2f52614c7303344baffd3de20e2023c2efc57343787c652175d8dfe89e"
+    },
+    {
+      "path": "crates/fauna-core/Cargo.toml",
+      "sha256": "16fafe19a9f1c0d6d6f9220ca245476558e623bf0de6da7b9e8b85cd1ce4283f",
+      "git_sha256": "16fafe19a9f1c0d6d6f9220ca245476558e623bf0de6da7b9e8b85cd1ce4283f"
+    },
+    {
+      "path": "crates/fauna-core/src/lib.rs",
+      "sha256": "871448494834f0532ec842b2c30adf615c2e7a17e81d27759cde5e4ca4342e76",
+      "git_sha256": "871448494834f0532ec842b2c30adf615c2e7a17e81d27759cde5e4ca4342e76"
+    },
+    {
+      "path": "crates/fauna-core/tests/pitfall_policy.rs",
+      "sha256": "c6e88fd8e46b44bff1e93b24ced9e78809704b7c7de9e5423c7a9f6622e1be05",
+      "git_sha256": "c6e88fd8e46b44bff1e93b24ced9e78809704b7c7de9e5423c7a9f6622e1be05"
+    },
+    {
+      "path": "docs/agent-expansion-experiment.md",
+      "sha256": "3ad1bb34b89fc6aa225b962924af6a2af4e3cc3dda457dc4a876fe6b07fc9fdc",
+      "git_sha256": "3ad1bb34b89fc6aa225b962924af6a2af4e3cc3dda457dc4a876fe6b07fc9fdc"
+    },
+    {
+      "path": "docs/capability-expansion.md",
+      "sha256": "9f0f20e4a55f6cd10d3853d4c9ff2c6b762f67ef169dbbde82802101dfb00f5b",
+      "git_sha256": "9f0f20e4a55f6cd10d3853d4c9ff2c6b762f67ef169dbbde82802101dfb00f5b"
+    },
+    {
+      "path": "docs/pitfall-boundaries.v1.json",
+      "sha256": "7d0fb0dc9763afc491545067fafe59b0f2de9a406c3cc1784147b2bae43cd06e",
+      "git_sha256": "7d0fb0dc9763afc491545067fafe59b0f2de9a406c3cc1784147b2bae43cd06e"
+    },
+    {
+      "path": "docs/proof-depth.md",
+      "sha256": "252dcbbf3988df1159b3b1cbfaa1fd60eaad93c7f9014bffc28ba2c40b17cb8a",
+      "git_sha256": "252dcbbf3988df1159b3b1cbfaa1fd60eaad93c7f9014bffc28ba2c40b17cb8a"
+    },
+    {
+      "path": "fixtures/consumers/banish-nature-rite-gamepack.json",
+      "sha256": "55081f67b8652d6b776251335ed1f15ff873fcea72aa0330f5d4aece54e7b29b",
+      "git_sha256": "55081f67b8652d6b776251335ed1f15ff873fcea72aa0330f5d4aece54e7b29b"
+    },
+    {
+      "path": "fixtures/consumers/banish-panel-loop-gamepack.json",
+      "sha256": "915717e53ca6010f682e10d8da6423ca4f52cb61ed080f26285ebdf3b475af36",
+      "git_sha256": "915717e53ca6010f682e10d8da6423ca4f52cb61ed080f26285ebdf3b475af36"
+    },
+    {
+      "path": "fixtures/proof/proof-depth-fauna-invalid.json",
+      "sha256": "77d1a86f601d076d2060ea1150ca9852096def9446ff99b428333859ae309509",
+      "git_sha256": "77d1a86f601d076d2060ea1150ca9852096def9446ff99b428333859ae309509"
+    },
+    {
+      "path": "fixtures/proof/proof-depth-fauna.json",
+      "sha256": "fc9f6b61824a7258b8d538c6a1da106724f699172cefa62b9d29607590f9a89f",
+      "git_sha256": "fc9f6b61824a7258b8d538c6a1da106724f699172cefa62b9d29607590f9a89f"
+    },
+    {
+      "path": "fixtures/seed-fauna.json",
+      "sha256": "bf377fd0705ca7f23ec9cea4777d71d0892594fc1dda083325713abe798cd373",
+      "git_sha256": "bf377fd0705ca7f23ec9cea4777d71d0892594fc1dda083325713abe798cd373"
+    },
+    {
+      "path": "tools/check-fauna-proof.ps1",
+      "sha256": "df1425b4c1422e32be476e02eb260ef8b5931f50c8091c7cb2122d221988bcd1",
+      "git_sha256": "df1425b4c1422e32be476e02eb260ef8b5931f50c8091c7cb2122d221988bcd1"
+    }
+  ],
+  "frozen_cli_sha256": "82ae83222e721da0ebd9d413c91d48767f72725d505b766e2db99309adaefc1e"
+}

@@ -1,0 +1,43 @@
+{
+  "document_id": "rite:proof-depth:duplicate",
+  "rites": [
+    {
+      "rite_id": "rite:duplicate-oath",
+      "label": "Duplicate oath A",
+      "kind": "oath",
+      "obligations": [
+        {
+          "obligation_id": "obligation:duplicate-a",
+          "category": "required_action",
+          "description": "The first record establishes the duplicated identity."
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "proof-depth",
+          "path": "fixtures\\fail-duplicate-rite.json",
+          "anchor": "rite:duplicate-oath-a"
+        }
+      ]
+    },
+    {
+      "rite_id": "rite:duplicate-oath",
+      "label": "Duplicate oath B",
+      "kind": "oath",
+      "obligations": [
+        {
+          "obligation_id": "obligation:duplicate-b",
+          "category": "required_action",
+          "description": "The second record deliberately reuses the rite identity."
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "proof-depth",
+          "path": "fixtures\\fail-duplicate-rite.json",
+          "anchor": "rite:duplicate-oath-b"
+        }
+      ]
+    }
+  ]
+}

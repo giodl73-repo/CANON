@@ -1,0 +1,71 @@
+{
+  "document_id": "flora:proof-depth:failure",
+  "plants": [
+    {
+      "plant_id": "plant:dup-willow",
+      "label": "Duplicate willow A",
+      "role": "tree",
+      "habitats": [
+        {
+          "habitat_id": "habitat:wet-bank",
+          "label": "Wet riverbank",
+          "constraint": "Needs seasonal water access and tolerates periodic flooding."
+        }
+      ],
+      "cycles": [
+        {
+          "cycle_id": "cycle:coppice-regrowth-a",
+          "kind": "coppice",
+          "description": "Cut poles regrow on a multi-year cycle if stools survive flood scouring."
+        }
+      ],
+      "uses_or_threats": [
+        {
+          "use_id": "use:basketry-fuel-a",
+          "category": "fuel",
+          "downstream_effect": "Coppice timing affects baskets, fences, tool handles, and emergency fuel."
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "proof-depth",
+          "path": "fixtures\\proof-depth\\failure-flora.json",
+          "anchor": "plant:dup-willow-a"
+        }
+      ]
+    },
+    {
+      "plant_id": "plant:dup-willow",
+      "label": "Duplicate willow B",
+      "role": "tree",
+      "habitats": [
+        {
+          "habitat_id": "habitat:wet-bank",
+          "label": "Wet riverbank",
+          "constraint": "Needs seasonal water access and tolerates periodic flooding."
+        }
+      ],
+      "cycles": [
+        {
+          "cycle_id": "cycle:coppice-regrowth-b",
+          "kind": "coppice",
+          "description": "Cut poles regrow on a multi-year cycle if stools survive flood scouring."
+        }
+      ],
+      "uses_or_threats": [
+        {
+          "use_id": "use:basketry-fuel-b",
+          "category": "fuel",
+          "downstream_effect": "Coppice timing affects baskets, fences, tool handles, and emergency fuel."
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "proof-depth",
+          "path": "fixtures\\proof-depth\\failure-flora.json",
+          "anchor": "plant:dup-willow-b"
+        }
+      ]
+    }
+  ]
+}

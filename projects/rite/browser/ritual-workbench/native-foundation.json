@@ -1,0 +1,161 @@
+{
+  "baseline": "060459ba8c0752fe54fa23db18d4c2cc847ae2fc",
+  "files": [
+    {
+      "path": ".claude/skills/rite-pulse/SKILL.md",
+      "sha256": "b00576f3a6d9f40f99c173611eed54673a99927cc513b4a38db6b57796a53f80",
+      "git_sha256": "b00576f3a6d9f40f99c173611eed54673a99927cc513b4a38db6b57796a53f80"
+    },
+    {
+      "path": ".claude/skills/rite-research/SKILL.md",
+      "sha256": "5f29d7d33ca7682fe077b373750c8b2704a313ad8b6bbc750c7892eb7e396790",
+      "git_sha256": "5f29d7d33ca7682fe077b373750c8b2704a313ad8b6bbc750c7892eb7e396790"
+    },
+    {
+      "path": ".claude/skills/rite-wave/SKILL.md",
+      "sha256": "53dcf9ca5a420789c25826dbc210fb285eaf1770a9f8429541066d6043640f19",
+      "git_sha256": "53dcf9ca5a420789c25826dbc210fb285eaf1770a9f8429541066d6043640f19"
+    },
+    {
+      "path": ".fletch/registries/rite-foundation-assets.json",
+      "sha256": "401cd97107903c0588cc10cb6062fc8ecf4e186c4b7c78c8b98643d116198b0d",
+      "git_sha256": "401cd97107903c0588cc10cb6062fc8ecf4e186c4b7c78c8b98643d116198b0d"
+    },
+    {
+      "path": ".pitfall/PITFALL.md",
+      "sha256": "64ba530cd171a0170be64f8f65bb62e786e8ea9390a981afce74fc742b56a561",
+      "git_sha256": "64ba530cd171a0170be64f8f65bb62e786e8ea9390a981afce74fc742b56a561"
+    },
+    {
+      "path": ".pitfall/rite-invariants.md",
+      "sha256": "99dd0aeffd7d26e599b4e3a3f52542c25127e44ad4d9da46f173ae21978ac49c",
+      "git_sha256": "99dd0aeffd7d26e599b4e3a3f52542c25127e44ad4d9da46f173ae21978ac49c"
+    },
+    {
+      "path": ".pitfall/rite-pitfalls.md",
+      "sha256": "020759751a65a8b3e0c7d50be0186c9357e900359bc015dda1300dccd213e856",
+      "git_sha256": "020759751a65a8b3e0c7d50be0186c9357e900359bc015dda1300dccd213e856"
+    },
+    {
+      "path": ".pitfall/rite-principles.md",
+      "sha256": "5bde7fb67dea3935a9a99b17d018560ec4f2b0791c5f52db81619e46185849dc",
+      "git_sha256": "5bde7fb67dea3935a9a99b17d018560ec4f2b0791c5f52db81619e46185849dc"
+    },
+    {
+      "path": ".roles/ROLE.md",
+      "sha256": "eb1906a485dd44b3adc8727c86b3ed7ae0633a77ffece1c60592b3b633f35e0b",
+      "git_sha256": "eb1906a485dd44b3adc8727c86b3ed7ae0633a77ffece1c60592b3b633f35e0b"
+    },
+    {
+      "path": "Cargo.lock",
+      "sha256": "9866f35c02e0f35380ce21b7a4563202ded0b459d7200cf8662b54389f5a5ea6",
+      "git_sha256": "9866f35c02e0f35380ce21b7a4563202ded0b459d7200cf8662b54389f5a5ea6"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "4583edfd69e5b48f9c5b049df6e3d21451ad85861fdfb55a0dec32ee1b510bab",
+      "git_sha256": "4583edfd69e5b48f9c5b049df6e3d21451ad85861fdfb55a0dec32ee1b510bab"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e57e5768f38f4e6aa934c7cac14dfd3639ce42c1f3c8d13c8fde7b94c57124af",
+      "git_sha256": "158a14aada9edba4164ca104dd8dc7026305e33cc0dba9c4becc894e72fcb4a7"
+    },
+    {
+      "path": "PRODUCT_PLAN.md",
+      "sha256": "5148523580c76709eaffb3eea21def79927a90714301fe03146d219310f9e102",
+      "git_sha256": "5148523580c76709eaffb3eea21def79927a90714301fe03146d219310f9e102"
+    },
+    {
+      "path": "QUALITY_RUBRIC.md",
+      "sha256": "f38236e83c7317517dd686985185885c84c083da7f668746c2a00a838962cc1b",
+      "git_sha256": "f38236e83c7317517dd686985185885c84c083da7f668746c2a00a838962cc1b"
+    },
+    {
+      "path": "context/waves/2026-05-17-rite-foundation/WAVE.md",
+      "sha256": "c9e03570a67996fbc0e2b3da6e2ddaba9f89e01b156fb4aced1b8ce4098c12be",
+      "git_sha256": "c9e03570a67996fbc0e2b3da6e2ddaba9f89e01b156fb4aced1b8ce4098c12be"
+    },
+    {
+      "path": "context/waves/2026-05-17-rite-foundation/pulses/pulse-01.md",
+      "sha256": "332038143fe7a58e57dc31b6e4c09a08a5c1f962a12c9e5f9497acbf26d1ebd6",
+      "git_sha256": "332038143fe7a58e57dc31b6e4c09a08a5c1f962a12c9e5f9497acbf26d1ebd6"
+    },
+    {
+      "path": "context/waves/2026-05-17-rite-foundation/pulses/pulse-05.md",
+      "sha256": "82366e79af465fced6c91e11aea1d883da1382a104df9f1db764f76a5131ecc0",
+      "git_sha256": "82366e79af465fced6c91e11aea1d883da1382a104df9f1db764f76a5131ecc0"
+    },
+    {
+      "path": "context/waves/PHASES.md",
+      "sha256": "d58256af502efccad58a726b356571f70510919ded506ac37949117f9118ad24",
+      "git_sha256": "d58256af502efccad58a726b356571f70510919ded506ac37949117f9118ad24"
+    },
+    {
+      "path": "crates/rite-cli/Cargo.toml",
+      "sha256": "3ec880dab1a4f484b30b5bffc5b4ab6567ae38156972018c6adbb59479515ca0",
+      "git_sha256": "3ec880dab1a4f484b30b5bffc5b4ab6567ae38156972018c6adbb59479515ca0"
+    },
+    {
+      "path": "crates/rite-cli/src/main.rs",
+      "sha256": "80ac40ab632900a6b712422b51d3ebeef89644699c38303fd8d9b64b99683eac",
+      "git_sha256": "80ac40ab632900a6b712422b51d3ebeef89644699c38303fd8d9b64b99683eac"
+    },
+    {
+      "path": "crates/rite-core/Cargo.toml",
+      "sha256": "423b282e4240374d80ff94d1359e64488657bb87a67c85678d99b9d63e60be87",
+      "git_sha256": "423b282e4240374d80ff94d1359e64488657bb87a67c85678d99b9d63e60be87"
+    },
+    {
+      "path": "crates/rite-core/src/lib.rs",
+      "sha256": "2819bcb1f98131fb0d6ab85fa184f6d230d6942fd09a6ca28176af4f3231e70b",
+      "git_sha256": "2819bcb1f98131fb0d6ab85fa184f6d230d6942fd09a6ca28176af4f3231e70b"
+    },
+    {
+      "path": "crates/rite-core/tests/pitfall_policy.rs",
+      "sha256": "a7a2a8090da887a18d6fbf5f9f6ae1ae641f9861784586682ff072c4cd2f444d",
+      "git_sha256": "a7a2a8090da887a18d6fbf5f9f6ae1ae641f9861784586682ff072c4cd2f444d"
+    },
+    {
+      "path": "docs/agent-expansion-experiment.md",
+      "sha256": "7013b558b1f0494cb53c9225485b2b9e0bfd842a8a454e9a430f494326e07b03",
+      "git_sha256": "7013b558b1f0494cb53c9225485b2b9e0bfd842a8a454e9a430f494326e07b03"
+    },
+    {
+      "path": "docs/authority-boundaries.v1.json",
+      "sha256": "438382530df037329dbbef7af1278c84876aa856db304fe11da787e2cb0a4c1f",
+      "git_sha256": "438382530df037329dbbef7af1278c84876aa856db304fe11da787e2cb0a4c1f"
+    },
+    {
+      "path": "docs/capability-expansion.md",
+      "sha256": "aaa933538000a7c8ac5384bf41ee5c19c6ef9797a39cc4e8ca0612f9e119dcb1",
+      "git_sha256": "aaa933538000a7c8ac5384bf41ee5c19c6ef9797a39cc4e8ca0612f9e119dcb1"
+    },
+    {
+      "path": "fixtures/consumers/banish-nature-rite-gamepack.json",
+      "sha256": "9d9ae90dc3e0be1d84b4371dc1d99423de3f857c114fcca39d8c7f0ce4f736d4",
+      "git_sha256": "9d9ae90dc3e0be1d84b4371dc1d99423de3f857c114fcca39d8c7f0ce4f736d4"
+    },
+    {
+      "path": "fixtures/consumers/banish-panel-loop-gamepack.json",
+      "sha256": "75c1c86f96d0b26c699c4e78d87514bdb75e9c673eed9d16f3131b828f2dce98",
+      "git_sha256": "75c1c86f96d0b26c699c4e78d87514bdb75e9c673eed9d16f3131b828f2dce98"
+    },
+    {
+      "path": "fixtures/fail-duplicate-rite.json",
+      "sha256": "1cdabc2b40a84b800fcc868c5aee4b087e649461d0688a14b6b220352415761a",
+      "git_sha256": "1cdabc2b40a84b800fcc868c5aee4b087e649461d0688a14b6b220352415761a"
+    },
+    {
+      "path": "fixtures/seed-rite.json",
+      "sha256": "b82e551735eebc63fa13f747156e090552b5e5365c290f08c616584f09739317",
+      "git_sha256": "b82e551735eebc63fa13f747156e090552b5e5365c290f08c616584f09739317"
+    },
+    {
+      "path": "tools/check-rite-proof.ps1",
+      "sha256": "e12961b549b5d19513a7729cc9c02c564b861ce73630a6feb974ba4be7692fae",
+      "git_sha256": "e12961b549b5d19513a7729cc9c02c564b861ce73630a6feb974ba4be7692fae"
+    }
+  ],
+  "frozen_cli_sha256": "d01f4efb4e4c7fe68659e653602fc07e9d9a05d752aa908b6e87bd6bc0b282c7"
+}

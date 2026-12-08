@@ -1,0 +1,201 @@
+{
+  "baseline": "77c27dbf4481d0f22a57be16ef43f5663a5d3c4e",
+  "files": [
+    {
+      "path": ".claude/skills/flora-pulse/SKILL.md",
+      "sha256": "3c48c6c16eb851e4f68458176054b0e1d2539a5cad475100b05a70ee7c1bc3b9",
+      "git_sha256": "3c48c6c16eb851e4f68458176054b0e1d2539a5cad475100b05a70ee7c1bc3b9"
+    },
+    {
+      "path": ".claude/skills/flora-research/SKILL.md",
+      "sha256": "a49727a1b8c48e34c8b8b491b4d1aaa4541095faf6faf93b26d771b2124e7527",
+      "git_sha256": "a49727a1b8c48e34c8b8b491b4d1aaa4541095faf6faf93b26d771b2124e7527"
+    },
+    {
+      "path": ".claude/skills/flora-wave/SKILL.md",
+      "sha256": "3cf21a38f4d7e8d9032676d3ee05544be87b97d5dce73ec3a99dca3e46a12ce3",
+      "git_sha256": "3cf21a38f4d7e8d9032676d3ee05544be87b97d5dce73ec3a99dca3e46a12ce3"
+    },
+    {
+      "path": ".fletch/registries/flora-foundation-assets.json",
+      "sha256": "b71d6380e4730a2591c880e9662433e65ebc32bb73c83bdb6f1c7c9af496bc1a",
+      "git_sha256": "b71d6380e4730a2591c880e9662433e65ebc32bb73c83bdb6f1c7c9af496bc1a"
+    },
+    {
+      "path": ".pitfall/INVARIANTS.md",
+      "sha256": "36a10a325fe10e9d3f8b5a696c703477ab1193de51b5e8f2ea5f1d5e858e56f0",
+      "git_sha256": "36a10a325fe10e9d3f8b5a696c703477ab1193de51b5e8f2ea5f1d5e858e56f0"
+    },
+    {
+      "path": ".pitfall/PITFALL.md",
+      "sha256": "237cc4105d53425dcad92a7e0d19bfe8ccc8818d2cca3431704b5d8e3cf42762",
+      "git_sha256": "237cc4105d53425dcad92a7e0d19bfe8ccc8818d2cca3431704b5d8e3cf42762"
+    },
+    {
+      "path": ".pitfall/PITFALLS.md",
+      "sha256": "e986d790caa46d5ee3b76a8b7e5480b39bc592af1f73b1972d3bb45afe4ab20e",
+      "git_sha256": "e986d790caa46d5ee3b76a8b7e5480b39bc592af1f73b1972d3bb45afe4ab20e"
+    },
+    {
+      "path": ".pitfall/PRINCIPLES.md",
+      "sha256": "fa0ab0b0d024367ae760163a974cc833aa233e5c6ea6c36ca4de6a2ccb6263bd",
+      "git_sha256": "fa0ab0b0d024367ae760163a974cc833aa233e5c6ea6c36ca4de6a2ccb6263bd"
+    },
+    {
+      "path": ".roles/ROLE.md",
+      "sha256": "2459b9c49f42703bdc457bfcee7743a444d9cff926e8735dc41051b8f05a9275",
+      "git_sha256": "2459b9c49f42703bdc457bfcee7743a444d9cff926e8735dc41051b8f05a9275"
+    },
+    {
+      "path": ".roles/parliament/boundary-skeptic.md",
+      "sha256": "d79301fc3a62f28cbdea33fc58d87b99d25b01c652e7d74ee02db31b6af62e46",
+      "git_sha256": "d79301fc3a62f28cbdea33fc58d87b99d25b01c652e7d74ee02db31b6af62e46"
+    },
+    {
+      "path": ".roles/parliament/plant-steward.md",
+      "sha256": "7434bdd4b149c149f19d055fe18495cc39a83df0bf81a757aae79b8a21ae9332",
+      "git_sha256": "7434bdd4b149c149f19d055fe18495cc39a83df0bf81a757aae79b8a21ae9332"
+    },
+    {
+      "path": ".roles/parliament/succession-ecologist.md",
+      "sha256": "8acb71bceed89203f14471fab39565d9e9ad8cee5a6c8a22534f0a8942babd81",
+      "git_sha256": "8acb71bceed89203f14471fab39565d9e9ad8cee5a6c8a22534f0a8942babd81"
+    },
+    {
+      "path": ".roles/stakeholders/consumer-adapter.md",
+      "sha256": "1fa1f0506993b9d51e36dba4bfa060bceba719c73e45b66c2809f6f1b633aab8",
+      "git_sha256": "1fa1f0506993b9d51e36dba4bfa060bceba719c73e45b66c2809f6f1b633aab8"
+    },
+    {
+      "path": ".roles/stakeholders/evidence-custodian.md",
+      "sha256": "1a2e81bda3176b99fa86ec4a3676e6788bba6adad8739843ddfc418e1e5713fc",
+      "git_sha256": "1a2e81bda3176b99fa86ec4a3676e6788bba6adad8739843ddfc418e1e5713fc"
+    },
+    {
+      "path": "Cargo.lock",
+      "sha256": "051715d3af08274c3c4e4285439bdaa33bbe043418ca0fab8cfc0530103514e3",
+      "git_sha256": "051715d3af08274c3c4e4285439bdaa33bbe043418ca0fab8cfc0530103514e3"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "507e39e1bebe3b248b1d16e8b573f129c057522fda5e87a82664b201813b1e19",
+      "git_sha256": "507e39e1bebe3b248b1d16e8b573f129c057522fda5e87a82664b201813b1e19"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "31c57d113aba3a0559e43f4ade519daba8eccb89bb15dfa3569824fd39f67549",
+      "git_sha256": "32a0e43cd911e5ffb9ae03b7732385c058aa8121349bc73783cb310a7dade008"
+    },
+    {
+      "path": "PRODUCT_PLAN.md",
+      "sha256": "9b3ce63b67bcfdf63f80465612df69cb1d11acef6348a3c603469912af205a30",
+      "git_sha256": "9b3ce63b67bcfdf63f80465612df69cb1d11acef6348a3c603469912af205a30"
+    },
+    {
+      "path": "QUALITY_RUBRIC.md",
+      "sha256": "4035c2c3710bf58f22e9b1445d118251f281ff49c4da7c5e8a8149a377e8fd6b",
+      "git_sha256": "4035c2c3710bf58f22e9b1445d118251f281ff49c4da7c5e8a8149a377e8fd6b"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/WAVE.md",
+      "sha256": "c2f650e2157e74b05760564f18027db8715a020b487f5415296a86cb4de57f4d",
+      "git_sha256": "c2f650e2157e74b05760564f18027db8715a020b487f5415296a86cb4de57f4d"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/pulses/pulse-01.md",
+      "sha256": "2103bf8e281323f485fc3824acc350cb3212860f568d9f48940fd0d79705c401",
+      "git_sha256": "2103bf8e281323f485fc3824acc350cb3212860f568d9f48940fd0d79705c401"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/pulses/pulse-05.md",
+      "sha256": "4ec324ae12f3614f27f255c061143cfe3c6bc4b07c304b2d34c04d9312d7b6ac",
+      "git_sha256": "4ec324ae12f3614f27f255c061143cfe3c6bc4b07c304b2d34c04d9312d7b6ac"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/pulses/pulse-06.md",
+      "sha256": "b520ca511d88e1e9a3a293038e0cb5125372d1a5c6a032a238ecdba73955ae90",
+      "git_sha256": "b520ca511d88e1e9a3a293038e0cb5125372d1a5c6a032a238ecdba73955ae90"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/pulses/pulse-07.md",
+      "sha256": "f133e6127e7e6e04a27fa0d8e5037c44306eb54a430ba01219eaa59433465fbd",
+      "git_sha256": "f133e6127e7e6e04a27fa0d8e5037c44306eb54a430ba01219eaa59433465fbd"
+    },
+    {
+      "path": "context/waves/2026-05-17-flora-foundation/pulses/pulse-08.md",
+      "sha256": "deb7b8f34edc7d0e72147687cefdb0f4583dc0bd995527f6d6dab38d8f57cede",
+      "git_sha256": "deb7b8f34edc7d0e72147687cefdb0f4583dc0bd995527f6d6dab38d8f57cede"
+    },
+    {
+      "path": "context/waves/PHASES.md",
+      "sha256": "bda7740ccfe1b499fdd7f076cf0bdc22d3e937ea1fa92d408143df8db30f7755",
+      "git_sha256": "bda7740ccfe1b499fdd7f076cf0bdc22d3e937ea1fa92d408143df8db30f7755"
+    },
+    {
+      "path": "crates/flora-cli/Cargo.toml",
+      "sha256": "a5cd649cb401c4da38a0970fc8fdefee937ec3f58b1af77f0b265c70e67e7050",
+      "git_sha256": "a5cd649cb401c4da38a0970fc8fdefee937ec3f58b1af77f0b265c70e67e7050"
+    },
+    {
+      "path": "crates/flora-cli/src/main.rs",
+      "sha256": "2f87d5bedd200e44461645b315f97b059d5bf9e4fda460c4655eb48408bf3cf6",
+      "git_sha256": "2f87d5bedd200e44461645b315f97b059d5bf9e4fda460c4655eb48408bf3cf6"
+    },
+    {
+      "path": "crates/flora-cli/tests/pitfall_policy.rs",
+      "sha256": "18e238785abdce3c94a6dccf3164f6c722f27c65b06120c1c42ac52d60e39d09",
+      "git_sha256": "18e238785abdce3c94a6dccf3164f6c722f27c65b06120c1c42ac52d60e39d09"
+    },
+    {
+      "path": "crates/flora-core/Cargo.toml",
+      "sha256": "b540b7fed98aaba7ab42fa6c3e11c70c9a1e8b5f443ee3e5c1d997404ae85a66",
+      "git_sha256": "b540b7fed98aaba7ab42fa6c3e11c70c9a1e8b5f443ee3e5c1d997404ae85a66"
+    },
+    {
+      "path": "crates/flora-core/src/lib.rs",
+      "sha256": "609ea4786d9f55c3c02c9f6a2fd5f92222e4bfb9e0463c7c5b11845c42cb24b5",
+      "git_sha256": "609ea4786d9f55c3c02c9f6a2fd5f92222e4bfb9e0463c7c5b11845c42cb24b5"
+    },
+    {
+      "path": "docs/agent-expansion-experiment.md",
+      "sha256": "236cec2ed319da26747945b24da7737d9e2536b70b2d76c809953fe1a2913963",
+      "git_sha256": "236cec2ed319da26747945b24da7737d9e2536b70b2d76c809953fe1a2913963"
+    },
+    {
+      "path": "docs/capability-expansion.md",
+      "sha256": "8955a3b99de16068d4cea63f29a9cf348626674b029cd3491df336785b02f45b",
+      "git_sha256": "8955a3b99de16068d4cea63f29a9cf348626674b029cd3491df336785b02f45b"
+    },
+    {
+      "path": "docs/pitfall-boundaries.v1.json",
+      "sha256": "0c3454583639dd21a8b61e27418186358c877a5e3ea031e9560043ab951e7c2d",
+      "git_sha256": "0c3454583639dd21a8b61e27418186358c877a5e3ea031e9560043ab951e7c2d"
+    },
+    {
+      "path": "fixtures/consumers/banish-nature-rite-gamepack.json",
+      "sha256": "702590d136a602e6c23ec55100e8cccbcdb50df062bb774e9bbbea2661faa572",
+      "git_sha256": "702590d136a602e6c23ec55100e8cccbcdb50df062bb774e9bbbea2661faa572"
+    },
+    {
+      "path": "fixtures/consumers/banish-panel-loop-gamepack.json",
+      "sha256": "da2045d5cc2c93c04647d9ce1b2b297357aba916ce648ee14270994866b8bd2f",
+      "git_sha256": "da2045d5cc2c93c04647d9ce1b2b297357aba916ce648ee14270994866b8bd2f"
+    },
+    {
+      "path": "fixtures/proof-depth/accepted-flora.json",
+      "sha256": "514401cdcd86b5dc4e85993a9f29f2b9982f81f7498e7912b5d158a71382a7a9",
+      "git_sha256": "514401cdcd86b5dc4e85993a9f29f2b9982f81f7498e7912b5d158a71382a7a9"
+    },
+    {
+      "path": "fixtures/proof-depth/failure-flora.json",
+      "sha256": "6f9715522d415de262b0c1e951c2f7c2a8a6fae95180cac8d3c317cccd5bfbfa",
+      "git_sha256": "6f9715522d415de262b0c1e951c2f7c2a8a6fae95180cac8d3c317cccd5bfbfa"
+    },
+    {
+      "path": "fixtures/seed-flora.json",
+      "sha256": "f32d1cfb8deb2cc253c904f92dde975fe18f48b151b18918d81499a0fd567b1b",
+      "git_sha256": "f32d1cfb8deb2cc253c904f92dde975fe18f48b151b18918d81499a0fd567b1b"
+    }
+  ],
+  "frozen_cli_sha256": "1f131953e36cd33004cc2bd67c21fa6ba39bab524c09415b16061412bd9cb849"
+}

@@ -1,0 +1,572 @@
+{
+  "scope": "Original unmodified rite-cli executable controls, captured before adapter implementation. Exit1 can be native findings or parse error; stdout/stderr retained independently.",
+  "controls": [
+    {
+      "name": "fixture:fixtures/consumers/banish-nature-rite-gamepack.json",
+      "document": "{\n  \"document_id\": \"rite:consumer:banish-nature-rite-gamepack\",\n  \"rites\": [\n    {\n      \"rite_id\": \"rite:orchard-wake\",\n      \"label\": \"Orchard wake\",\n      \"kind\": \"funeral\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:keep-wake-path\", \"category\": \"mourning_duty\", \"description\": \"Mourners must use the orchard path until the wake closes.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:cutting-wake-short\", \"boundary\": \"Abandoning the wake path marks the dead as uncarried.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:wake-orchard\", \"label\": \"Wake orchard\", \"access_note\": \"Open to mourners but unsafe at dusk.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:mourning-week\", \"timing\": \"mourning week\", \"activates\": \"Wake obligations override ordinary harvest routes.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"wolf-orchard-wake\" }]\n    },\n    {\n      \"rite_id\": \"rite:ridge-oath-opening\",\n      \"label\": \"Ridge oath opening\",\n      \"kind\": \"oath\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:restitution-planting\", \"category\": \"costly_offering\", \"description\": \"Opening sacred pasture requires later restitution planting.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:private-ridge-grazing\", \"boundary\": \"Using oath land without public vow breaks common legitimacy.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:sacred-ridge\", \"label\": \"Sacred ridge\", \"access_note\": \"Closed except through public oath.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:drought-council\", \"timing\": \"drought council\", \"activates\": \"The community may open oath pasture.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"goats-of-the-sacred-ridge\" }]\n    },\n    {\n      \"rite_id\": \"rite:famine-seal\",\n      \"label\": \"Famine seal\",\n      \"kind\": \"protection\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:witness-store-opening\", \"category\": \"access_rule\", \"description\": \"Sealed stores may open only with witnesses.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:hidden-granary-opening\", \"boundary\": \"Private inspection destroys trust even when rats are suspected.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:sealed-granary\", \"label\": \"Sealed granary\", \"access_note\": \"Inspection requires public witness.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:rat-year\", \"timing\": \"rat year\", \"activates\": \"Pest signs challenge the famine seal.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"rat-year-granary-rite\" }]\n    },\n    {\n      \"rite_id\": \"rite:harvest-procession\",\n      \"label\": \"Harvest procession\",\n      \"kind\": \"harvest\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:walk-harvest-line\", \"category\": \"required_action\", \"description\": \"The procession legitimizes winter rationing.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:unwalked-ration\", \"boundary\": \"Rations set without procession are treated as selfish accounting.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:flower-strip\", \"label\": \"Flower strip\", \"access_note\": \"Procession uses the same warm week as hive care.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:last-warm-week\", \"timing\": \"last warm week\", \"activates\": \"Procession, hive care, and medicine harvest collide.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"bees-before-the-frost\" }]\n    },\n    {\n      \"rite_id\": \"rite:blackthorn-land-oath\",\n      \"label\": \"Blackthorn land oath\",\n      \"kind\": \"protection\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:keep-living-boundary\", \"category\": \"forbidden_action\", \"description\": \"The hedge must not be cut except under public rescue vow.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:cut-boundary-alone\", \"boundary\": \"Private cutting breaks the field boundary oath.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:blackthorn-boundary\", \"label\": \"Blackthorn boundary\", \"access_note\": \"Protective but obstructive during storms.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:storm-rescue\", \"timing\": \"storm season rescue\", \"activates\": \"Rescue urgency can override boundary protection.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"blackthorn-boundary\" }]\n    },\n    {\n      \"rite_id\": \"rite:marsh-boundary-procession\",\n      \"label\": \"Marsh boundary procession\",\n      \"kind\": \"pilgrimage\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:walk-boundary\", \"category\": \"required_action\", \"description\": \"Walking the marsh edge renews land legitimacy.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:unwalked-border\", \"boundary\": \"Skipping the boundary makes land claims suspect.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:marsh-edge\", \"label\": \"Marsh edge\", \"access_note\": \"Legitimate route but fever-prone.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:boundary-day\", \"timing\": \"annual boundary day\", \"activates\": \"Legitimacy duty collides with fever risk.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"fever-marsh-procession\" }]\n    },\n    {\n      \"rite_id\": \"rite:cloth-fast\",\n      \"label\": \"Cloth fast\",\n      \"kind\": \"protection\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:protect-ritual-cloth\", \"category\": \"forbidden_action\", \"description\": \"Ritual cloth cannot become emergency blankets until the fast breaks.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:warmth-from-vow-cloth\", \"boundary\": \"Using protected cloth for warmth saves bodies but breaks trust.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:cloth-store\", \"label\": \"Cloth store\", \"access_note\": \"Protected through winter fast.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:winter-fast\", \"timing\": \"winter fast\", \"activates\": \"Cloth protection overrides ordinary material use.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"moth-year-cloth-fast\" }]\n    },\n    {\n      \"rite_id\": \"rite:elk-road-marker\",\n      \"label\": \"Elk road marker\",\n      \"kind\": \"pilgrimage\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:arrive-by-marker\", \"category\": \"required_action\", \"description\": \"Pilgrims must reach the marker by the appointed day.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:forced-herd-crossing\", \"boundary\": \"Forcing passage through the herd disrespects the road sign.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:pilgrim-road\", \"label\": \"Pilgrim road\", \"access_note\": \"Blocked by migration during marker week.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:marker-week\", \"timing\": \"marker week\", \"activates\": \"Sacred arrival timing collides with herd passage.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"elk-road-pilgrimage\" }]\n    },\n    {\n      \"rite_id\": \"rite:ash-grove-vow\",\n      \"label\": \"Ash grove vow\",\n      \"kind\": \"oath\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:replant-after-firebreak\", \"category\": \"costly_offering\", \"description\": \"Cutting the grove requires public replanting and memory vows.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:forget-cut-grove\", \"boundary\": \"A grove cut without vow becomes civic desecration.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:ash-grove\", \"label\": \"Ash grove\", \"access_note\": \"Protected unless firebreak vow is made.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:dry-fire-season\", \"timing\": \"dry fire season\", \"activates\": \"Firebreak urgency tests grove protection.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"ash-grove-fire-vow\" }]\n    },\n    {\n      \"rite_id\": \"rite:salmon-bell-funeral\",\n      \"label\": \"Salmon bell funeral\",\n      \"kind\": \"funeral\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:answer-funeral-bell\", \"category\": \"mourning_duty\", \"description\": \"The settlement must attend the funeral bell even during the river food window.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:unanswered-bell\", \"boundary\": \"Ignoring the bell for fish marks the dead as traded away.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:bell-river\", \"label\": \"Bell river\", \"access_note\": \"Funeral and weir labor compete at the river.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:salmon-run-funeral\", \"timing\": \"salmon run funeral day\", \"activates\": \"Food abundance and mourning duty share one weather window.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-nature-rite-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\nature-rite-gamepack.json\", \"anchor\": \"salmon-bell-funeral\" }]\n    }\n  ]\n}\n",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "fixture:fixtures/consumers/banish-panel-loop-gamepack.json",
+      "document": "{\n  \"document_id\": \"rite:consumer:banish-panel-loop-gamepack\",\n  \"rites\": [\n    {\n      \"rite_id\": \"rite:ice-bridge-tithe\",\n      \"label\": \"Ice bridge tithe\",\n      \"kind\": \"oath\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:pay-river-shrine-first\", \"category\": \"costly_offering\", \"description\": \"Store crossing before shrine tithe is treated as illegitimate winter-taking.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:untithed-crossing\", \"boundary\": \"Crossing with stores before public offering damages trust.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:river-shrine\", \"label\": \"River shrine\", \"access_note\": \"Reached through the same ice window as the store crossing.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:ice-bridge-window\", \"timing\": \"freeze-thaw crossing window\", \"activates\": \"Tithe and hauling compete for the same safe ice.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"ice-bridge-tithe\" }]\n    },\n    {\n      \"rite_id\": \"rite:miller-crows-appeal\",\n      \"label\": \"Miller crows' appeal\",\n      \"kind\": \"legitimacy\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:public-grain-appeal\", \"category\": \"required_action\", \"description\": \"Tax grain disputes must be appealed before measurement closes.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:hidden-grain-delay\", \"boundary\": \"Using appeal delay to hide grain marks the miller as false.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:mill-measure\", \"label\": \"Mill measure\", \"access_note\": \"Public hearing point beside the mill.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:tax-measure-day\", \"timing\": \"tax grain measurement\", \"activates\": \"Appeal can suspend grain measurement while crows still feed.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"miller-crows-appeal\" }]\n    },\n    {\n      \"rite_id\": \"rite:bone-ash-consent\",\n      \"label\": \"Bone ash consent\",\n      \"kind\": \"funeral\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:public-ancestor-consent\", \"category\": \"access_rule\", \"description\": \"Protected burial material may be used only after public consent.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:private-bone-ash\", \"boundary\": \"Private use of ancestor ash makes orchard recovery a desecration.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:ancestor-kiln\", \"label\": \"Ancestor kiln\", \"access_note\": \"Material source for proposed orchard renewal.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:orchard-renewal-council\", \"timing\": \"orchard renewal council\", \"activates\": \"Food recovery and protected material handling are decided together.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"bone-ash-orchard\" }]\n    },\n    {\n      \"rite_id\": \"rite:first-milk-vow\",\n      \"label\": \"First-milk vow\",\n      \"kind\": \"harvest\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:offer-first-milk\", \"category\": \"costly_offering\", \"description\": \"First milk must be offered before sale, slaughter, or trade substitution.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:sell-before-offering\", \"boundary\": \"Trading first milk for salt before offering breaks herd legitimacy.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:lambing-pen-threshold\", \"label\": \"Lambing pen threshold\", \"access_note\": \"Where offering and herd care meet.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:lambing-week\", \"timing\": \"lambing week\", \"activates\": \"Salt caravan and first-milk obligation collide.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"salt-road-lambing\" }]\n    },\n    {\n      \"rite_id\": \"rite:bell-mine-oath\",\n      \"label\": \"Bell mine oath\",\n      \"kind\": \"protection\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:stop-when-bell-rings\", \"category\": \"required_action\", \"description\": \"Mine work stops when warning signs are rung at the bell post.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:work-through-warning\", \"boundary\": \"Ignoring the bell repeats the old collapse betrayal.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:mine-bell-post\", \"label\": \"Mine bell post\", \"access_note\": \"Warning point at the shallow ore pit.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:mine-reopening\", \"timing\": \"pit reopening\", \"activates\": \"Oath stoppage competes with ore and fuel needs.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"bell-mine-lichen\" }]\n    },\n    {\n      \"rite_id\": \"rite:empty-net-feast\",\n      \"label\": \"Empty-net feast\",\n      \"kind\": \"festival\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:public-feast-ration\", \"category\": \"required_action\", \"description\": \"The fish feast must be public even when nets are short.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:hidden-feast-rationing\", \"boundary\": \"Hidden rationing preserves food but violates feast trust.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:feast-hall-weir\", \"label\": \"Feast hall weir\", \"access_note\": \"Fish source and public meal site are socially linked.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:fish-feast\", \"timing\": \"required fish feast\", \"activates\": \"Weir repair and public distribution collide.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"feast-of-empty-nets\" }]\n    },\n    {\n      \"rite_id\": \"rite:grave-grass-exception\",\n      \"label\": \"Grave grass exception\",\n      \"kind\": \"protection\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:name-firebreak-restitution\", \"category\": \"costly_offering\", \"description\": \"Emergency cutting of grave grass requires public restitution.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:cut-grave-grass-alone\", \"boundary\": \"Private cutting is treated as grave neglect even if fire is near.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:widow-hill-graves\", \"label\": \"Widow Hill graves\", \"access_note\": \"Protected grass lies on the fastest firebreak line.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:dry-firebreak-window\", \"timing\": \"dry firebreak window\", \"activates\": \"Emergency exception and grave protection are judged together.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"widow-hill-firebreak\" }]\n    },\n    {\n      \"rite_id\": \"rite:saint-day-substitution\",\n      \"label\": \"Saint-day substitution\",\n      \"kind\": \"pilgrimage\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:explain-market-closure\", \"category\": \"status_change\", \"description\": \"Canceling saint-day travel requires public explanation and substitute rite.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:silent-quarantine\", \"boundary\": \"Closing the gate without substitute rite looks like selfish market control.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:saint-day-market-gate\", \"label\": \"Saint-day market gate\", \"access_note\": \"Pilgrims, trade, fodder, and quarantine all meet here.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:saint-day-market\", \"timing\": \"saint-day market\", \"activates\": \"Quarantine tests pilgrimage expectation.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"turnip-saint-quarantine\" }]\n    },\n    {\n      \"rite_id\": \"rite:charcoal-bee-bargain\",\n      \"label\": \"Charcoal bee bargain\",\n      \"kind\": \"oath\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:dual-winter-contribution\", \"category\": \"costly_offering\", \"description\": \"Burners and beekeepers must both contribute to winter peace.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:one-sided-grove-taking\", \"boundary\": \"Taking fuel or honey without visible reciprocal contribution breaks the bargain.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:coppice-bargain-grove\", \"label\": \"Coppice bargain grove\", \"access_note\": \"Fuel cutting and bee forage overlap.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:winter-bargain\", \"timing\": \"winter bargain\", \"activates\": \"Coppice, charcoal, honey, and social peace are settled together.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"charcoal-bee-bargain\" }]\n    },\n    {\n      \"rite_id\": \"rite:ledger-witness-naming\",\n      \"label\": \"Ledger witness naming\",\n      \"kind\": \"legitimacy\",\n      \"obligations\": [{ \"obligation_id\": \"obligation:witness-ledger-move\", \"category\": \"access_rule\", \"description\": \"Ledgers may be moved or copied only with witnesses.\" }],\n      \"taboos\": [{ \"taboo_id\": \"taboo:unwitnessed-ledger-salvage\", \"boundary\": \"Quick salvage without witnesses preserves records but makes claims suspect.\" }],\n      \"sacred_places\": [{ \"place_id\": \"place:flooded-record-house\", \"label\": \"Flooded record house\", \"access_note\": \"Records, witnesses, and flood routes collide.\" }],\n      \"calendar_events\": [{ \"event_id\": \"calendar:flood-record-salvage\", \"timing\": \"flood record salvage\", \"activates\": \"Witness legitimacy competes with water timing.\" }],\n      \"evidence_refs\": [{ \"source_id\": \"banish-panel-loop-gamepack\", \"path\": \"..\\\\..\\\\..\\\\games-design\\\\banish\\\\data\\\\panel-loop-gamepack.json\", \"anchor\": \"flooded-ink-house\" }]\n    }\n  ]\n}\n",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "fixture:fixtures/fail-duplicate-rite.json",
+      "document": "{\n  \"document_id\": \"rite:proof-depth:duplicate\",\n  \"rites\": [\n    {\n      \"rite_id\": \"rite:duplicate-oath\",\n      \"label\": \"Duplicate oath A\",\n      \"kind\": \"oath\",\n      \"obligations\": [\n        {\n          \"obligation_id\": \"obligation:duplicate-a\",\n          \"category\": \"required_action\",\n          \"description\": \"The first record establishes the duplicated identity.\"\n        }\n      ],\n      \"evidence_refs\": [\n        {\n          \"source_id\": \"proof-depth\",\n          \"path\": \"fixtures\\\\fail-duplicate-rite.json\",\n          \"anchor\": \"rite:duplicate-oath-a\"\n        }\n      ]\n    },\n    {\n      \"rite_id\": \"rite:duplicate-oath\",\n      \"label\": \"Duplicate oath B\",\n      \"kind\": \"oath\",\n      \"obligations\": [\n        {\n          \"obligation_id\": \"obligation:duplicate-b\",\n          \"category\": \"required_action\",\n          \"description\": \"The second record deliberately reuses the rite identity.\"\n        }\n      ],\n      \"evidence_refs\": [\n        {\n          \"source_id\": \"proof-depth\",\n          \"path\": \"fixtures\\\\fail-duplicate-rite.json\",\n          \"anchor\": \"rite:duplicate-oath-b\"\n        }\n      ]\n    }\n  ]\n}\n",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"duplicate_rite_id\",\n    \"location\": \"rite:duplicate-oath\",\n    \"message\": \"rite id appears more than once\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "fixture:fixtures/seed-rite.json",
+      "document": "{\n  \"document_id\": \"rite:seed\",\n  \"rites\": [\n    {\n      \"rite_id\": \"rite:winter-hearth-oath\",\n      \"label\": \"Winter hearth oath\",\n      \"kind\": \"oath\",\n      \"obligations\": [\n        {\n          \"obligation_id\": \"obligation:share-last-fuel\",\n          \"category\": \"required_action\",\n          \"description\": \"Households must pool emergency fuel before the first hard freeze.\"\n        }\n      ],\n      \"taboos\": [\n        {\n          \"taboo_id\": \"taboo:cold-hearth\",\n          \"boundary\": \"Letting a neighbor's hearth die during oath week marks a household as oath-broken.\"\n        }\n      ],\n      \"sacred_places\": [\n        {\n          \"place_id\": \"place:common-hearth\",\n          \"label\": \"Common hearth\",\n          \"access_note\": \"Open during oath week, even to rivals.\"\n        }\n      ],\n      \"calendar_events\": [\n        {\n          \"event_id\": \"calendar:first-hard-freeze\",\n          \"timing\": \"first hard freeze\",\n          \"activates\": \"Emergency fuel obligations begin.\"\n        }\n      ],\n      \"evidence_refs\": [\n        {\n          \"source_id\": \"seed\",\n          \"path\": \"fixtures\\\\seed-rite.json\",\n          \"anchor\": \"rite:winter-hearth-oath\"\n        }\n      ]\n    },\n    {\n      \"rite_id\": \"rite:flood-name-mourning\",\n      \"label\": \"Flood-name mourning\",\n      \"kind\": \"mourning\",\n      \"obligations\": [\n        {\n          \"obligation_id\": \"obligation:carry-lost-names\",\n          \"category\": \"mourning_duty\",\n          \"description\": \"Survivors recite the names of flood dead before reopening the market road.\"\n        }\n      ],\n      \"taboos\": [\n        {\n          \"taboo_id\": \"taboo:unnamed-crossing\",\n          \"boundary\": \"Crossing the repaired flood bridge before the names are spoken is treated as civic contempt.\"\n        }\n      ],\n      \"sacred_places\": [\n        {\n          \"place_id\": \"place:flood-bridge\",\n          \"label\": \"Flood bridge\",\n          \"access_note\": \"Closed until the mourning rite is completed.\"\n        }\n      ],\n      \"calendar_events\": [\n        {\n          \"event_id\": \"calendar:first-market-after-flood\",\n          \"timing\": \"first market after floodwaters fall\",\n          \"activates\": \"Names must be recited before trade resumes.\"\n        }\n      ],\n      \"evidence_refs\": [\n        {\n          \"source_id\": \"seed\",\n          \"path\": \"fixtures\\\\seed-rite.json\",\n          \"anchor\": \"rite:flood-name-mourning\"\n        }\n      ]\n    }\n  ]\n}\n",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "complete-synthetic",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty-rites",
+      "document": "{\"document_id\":\"empty\",\"rites\":[]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default-rites",
+      "document": "{\"document_id\":\"defaults\"}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:funeral",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"funeral\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:festival",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"festival\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:oath",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:pilgrimage",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"pilgrimage\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:mourning",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"mourning\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:harvest",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"harvest\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:legitimacy",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"legitimacy\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "kind:protection",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"protection\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:required_action",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:forbidden_action",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"forbidden_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:costly_offering",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"costly_offering\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:mourning_duty",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"mourning_duty\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:access_rule",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"access_rule\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "category:status_change",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"status_change\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:document_id",
+      "document": "{\"document_id\":\" \\t\\n\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"document_id\",\n    \"location\": \"document.document_id\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.rite_id",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\" \\t\\n\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"rite_id\",\n    \"location\": \"rite.rite_id\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.label",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\" \\t\\n\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"rite_label\",\n    \"location\": \"rite:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.obligations.0.obligation_id",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\" \\t\\n\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"obligation_id\",\n    \"location\": \"rite:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.obligations.0.description",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\" \\t\\n\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"obligation_description\",\n    \"location\": \"obligation:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.taboos.0.taboo_id",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\" \\t\\n\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"taboo_id\",\n    \"location\": \"rite:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.taboos.0.boundary",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\" \\t\\n\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"taboo_boundary\",\n    \"location\": \"taboo:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.sacred_places.0.place_id",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\" \\t\\n\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"place_id\",\n    \"location\": \"rite:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.sacred_places.0.label",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\" \\t\\n\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"place_label\",\n    \"location\": \"place:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.calendar_events.0.event_id",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\" \\t\\n\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"calendar_event_id\",\n    \"location\": \"rite:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.calendar_events.0.timing",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\" \\t\\n\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"calendar_timing\",\n    \"location\": \"calendar:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "required:rites.0.calendar_events.0.activates",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\" \\t\\n\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"calendar_activates\",\n    \"location\": \"calendar:example\",\n    \"message\": \"required field is empty\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "duplicate-rite",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]},{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "[\n  {\n    \"severity\": \"error\",\n    \"code\": \"duplicate_rite_id\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite id appears more than once\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty:obligations",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_obligation\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no obligation\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default:obligations",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_obligation\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no obligation\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "native-unchecked-duplicate:obligations",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"},{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty:taboos",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default:taboos",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "native-unchecked-duplicate:taboos",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"},{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty:sacred_places",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default:sacred_places",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "native-unchecked-duplicate:sacred_places",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"},{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty:calendar_events",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default:calendar_events",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "native-unchecked-duplicate:calendar_events",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"},{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "empty:evidence_refs",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[]}]}",
+      "exit": 0,
+      "stdout": "[\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_evidence\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no evidence reference\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default:evidence_refs",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}]}]}",
+      "exit": 0,
+      "stdout": "[\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_evidence\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no evidence reference\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "warning-only",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[]}]}",
+      "exit": 0,
+      "stdout": "[\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_obligation\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no obligation\"\n  },\n  {\n    \"severity\": \"warning\",\n    \"code\": \"rite_without_evidence\",\n    \"location\": \"rite:example\",\n    \"message\": \"rite has no evidence reference\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "name": "access:None",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":null}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "access:",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "access: supplied ",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\" supplied \"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default-access",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "unchecked-empty-reference-fields",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"\",\"path\":\"\",\"anchor\":\"\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "default-evidence-anchor",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "null-evidence-anchor",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":null}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "unicode-and-inert-text",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"\u5100\u5f0f \ud83c\udf3f\\r\\n\\\"<script>\\\"\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "unchecked-calendar-semantics",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"not a date\",\"activates\":\"missing:target\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignored-metadata",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\",\"mechanic\":1}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}],\"approved\":true}],\"truth_verified\":true}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "ignored-huge-integer",
+      "document": "{\"document_id\":\"extra\",\"unknown\":9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    },
+    {
+      "name": "parse:empty",
+      "document": "",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"EOF while parsing a value\", line: 1, column: 0)\n"
+    },
+    {
+      "name": "parse:object",
+      "document": "{}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `document_id`\", line: 1, column: 2)\n"
+    },
+    {
+      "name": "parse:null",
+      "document": "null",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: null, expected struct RiteDocument\", line: 1, column: 4)\n"
+    },
+    {
+      "name": "parse:array",
+      "document": "[]",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid length 0, expected struct RiteDocument with 2 elements\", line: 1, column: 2)\n"
+    },
+    {
+      "name": "parse:number",
+      "document": "1",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: integer `1`, expected struct RiteDocument\", line: 1, column: 1)\n"
+    },
+    {
+      "name": "parse:boolean",
+      "document": "true",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: boolean `true`, expected struct RiteDocument\", line: 1, column: 4)\n"
+    },
+    {
+      "name": "parse:string",
+      "document": "\"x\"",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: string \\\"x\\\", expected struct RiteDocument\", line: 1, column: 3)\n"
+    },
+    {
+      "name": "parse:truncated",
+      "document": "{\"document_id\":",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"EOF while parsing a value\", line: 1, column: 15)\n"
+    },
+    {
+      "name": "parse:trailing",
+      "document": "{\"document_id\":\"x\"} false",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"trailing characters\", line: 1, column: 21)\n"
+    },
+    {
+      "name": "parse:bom",
+      "document": "\ufeff{\"document_id\":\"x\"}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"expected value\", line: 1, column: 1)\n"
+    },
+    {
+      "name": "parse:bad-kind",
+      "document": "{\"document_id\":\"x\",\"rites\":[{\"rite_id\":\"r\",\"label\":\"x\",\"kind\":\"unknown\"}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"unknown variant `unknown`, expected one of `funeral`, `festival`, `oath`, `pilgrimage`, `mourning`, `harvest`, `legitimacy`, `protection`\", line: 1, column: 71)\n"
+    },
+    {
+      "name": "parse:null-rites",
+      "document": "{\"document_id\":\"x\",\"rites\":null}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: null, expected a sequence\", line: 1, column: 31)\n"
+    },
+    {
+      "name": "parse:duplicate-document-field",
+      "document": "{\"document_id\":\"a\",\"document_id\":\"b\"}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"duplicate field `document_id`\", line: 1, column: 32)\n"
+    },
+    {
+      "name": "parse:wrong-document-id",
+      "document": "{\"document_id\":1}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"invalid type: integer `1`, expected a string\", line: 1, column: 16)\n"
+    },
+    {
+      "name": "parse:missing-kind",
+      "document": "{\"document_id\":\"x\",\"rites\":[{\"rite_id\":\"r\",\"label\":\"x\"}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `kind`\", line: 1, column: 55)\n"
+    },
+    {
+      "name": "missing-nested-fields:obligations",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `obligation_id`\", line: 1, column: 144)\n"
+    },
+    {
+      "name": "missing-nested-fields:taboos",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `taboo_id`\", line: 1, column: 286)\n"
+    },
+    {
+      "name": "missing-nested-fields:sacred_places",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `place_id`\", line: 1, column: 378)\n"
+    },
+    {
+      "name": "missing-nested-fields:calendar_events",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{}],\"evidence_refs\":[{\"source_id\":\"synthetic:register\",\"path\":\"illustration-only.txt\",\"anchor\":\"example\"}]}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `event_id`\", line: 1, column: 512)\n"
+    },
+    {
+      "name": "missing-nested-fields:evidence_refs",
+      "document": "{\"document_id\":\"demo:ritual-records\",\"rites\":[{\"rite_id\":\"rite:example\",\"label\":\"Illustrative obligation record\",\"kind\":\"oath\",\"obligations\":[{\"obligation_id\":\"obligation:example\",\"category\":\"required_action\",\"description\":\"Illustrative supplied action; no prescription.\"}],\"taboos\":[{\"taboo_id\":\"taboo:example\",\"boundary\":\"Illustrative supplied boundary.\"}],\"sacred_places\":[{\"place_id\":\"place:example\",\"label\":\"Illustrative place\",\"access_note\":\"Supplied access note; not a route rule.\"}],\"calendar_events\":[{\"event_id\":\"calendar:example\",\"timing\":\"Supplied timing, not a parsed date\",\"activates\":\"Supplied description; no runtime effect.\"}],\"evidence_refs\":[{}]}]}",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: Error(\"missing field `source_id`\", line: 1, column: 663)\n"
+    },
+    {
+      "name": "crlf-input",
+      "document": "{\r\n  \"document_id\": \"demo:ritual-records\",\r\n  \"rites\": [\r\n    {\r\n      \"rite_id\": \"rite:example\",\r\n      \"label\": \"Illustrative obligation record\",\r\n      \"kind\": \"oath\",\r\n      \"obligations\": [\r\n        {\r\n          \"obligation_id\": \"obligation:example\",\r\n          \"category\": \"required_action\",\r\n          \"description\": \"Illustrative supplied action; no prescription.\"\r\n        }\r\n      ],\r\n      \"taboos\": [\r\n        {\r\n          \"taboo_id\": \"taboo:example\",\r\n          \"boundary\": \"Illustrative supplied boundary.\"\r\n        }\r\n      ],\r\n      \"sacred_places\": [\r\n        {\r\n          \"place_id\": \"place:example\",\r\n          \"label\": \"Illustrative place\",\r\n          \"access_note\": \"Supplied access note; not a route rule.\"\r\n        }\r\n      ],\r\n      \"calendar_events\": [\r\n        {\r\n          \"event_id\": \"calendar:example\",\r\n          \"timing\": \"Supplied timing, not a parsed date\",\r\n          \"activates\": \"Supplied description; no runtime effect.\"\r\n        }\r\n      ],\r\n      \"evidence_refs\": [\r\n        {\r\n          \"source_id\": \"synthetic:register\",\r\n          \"path\": \"illustration-only.txt\",\r\n          \"anchor\": \"example\"\r\n        }\r\n      ]\r\n    }\r\n  ]\r\n}",
+      "exit": 0,
+      "stdout": "[]\n",
+      "stderr": ""
+    }
+  ]
+}

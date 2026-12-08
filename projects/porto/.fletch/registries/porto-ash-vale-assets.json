@@ -1,0 +1,42 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "PORTO Ash Vale assets",
+  "registry_id": "porto-ash-vale-assets",
+  "fletches": [
+    {
+      "id": "porto.ash-vale.region-readme",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "regions/ash-vale/README.md"}],
+      "metadata": {"owner_repo": "PORTO", "asset_kind": "region-pack", "fetch_policy": "local_file", "custody_status": "repo_owned", "region": "ash-vale"},
+      "tags": ["porto", "ash-vale", "region", "place", "route"]
+    },
+    {
+      "id": "porto.ash-vale.places",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "regions/ash-vale/places.md"}],
+      "metadata": {"owner_repo": "PORTO", "asset_kind": "place-pack", "fetch_policy": "local_file", "custody_status": "repo_owned", "region": "ash-vale"},
+      "tags": ["porto", "ash-vale", "places", "region", "evidence"]
+    },
+    {
+      "id": "porto.ash-vale.routes",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "regions/ash-vale/routes.md"}],
+      "metadata": {"owner_repo": "PORTO", "asset_kind": "route-pack", "fetch_policy": "local_file", "custody_status": "repo_owned", "region": "ash-vale"},
+      "tags": ["porto", "ash-vale", "routes", "travel-cost", "evidence"]
+    },
+    {
+      "id": "porto.ash-vale.access-profiles",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "regions/ash-vale/access-profiles.md"}],
+      "metadata": {"owner_repo": "PORTO", "asset_kind": "access-profile-pack", "fetch_policy": "local_file", "custody_status": "repo_owned", "region": "ash-vale"},
+      "tags": ["porto", "ash-vale", "access", "routes", "ceres"]
+    },
+    {
+      "id": "porto.ash-vale.ceres-bridge",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "regions/ash-vale/ceres-bridge.md"}],
+      "metadata": {"owner_repo": "PORTO", "asset_kind": "consumer-bridge", "fetch_policy": "local_file", "custody_status": "repo_owned", "region": "ash-vale"},
+      "tags": ["porto", "ash-vale", "ceres", "consumer-bridge", "local-production"]
+    }
+  ]
+}

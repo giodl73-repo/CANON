@@ -1,0 +1,95 @@
+{
+  "document_id": "flora:consumer:banish-panel-loop-gamepack",
+  "plants": [
+    {
+      "plant_id": "plant:ice-bridge-reed-bank",
+      "label": "Ice bridge reed bank",
+      "role": "fiber",
+      "habitats": [{ "habitat_id": "habitat:riverbank-sled-stage", "label": "Riverbank sled stage", "constraint": "Reeds stabilize the crossing bank but are damaged by emergency hauling." }],
+      "cycles": [{ "cycle_id": "cycle:winter-bank-dormancy", "kind": "dormancy", "description": "Dormant reeds protect the bank until cut or crushed during crossing." }],
+      "uses_or_threats": [{ "use_id": "use:bank-stability-vs-crossing", "category": "fiber", "downstream_effect": "Store movement creates future erosion and access debt." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "ice-bridge-tithe" }]
+    },
+    {
+      "plant_id": "plant:mill-field-barley",
+      "label": "Mill field barley",
+      "role": "crop",
+      "habitats": [{ "habitat_id": "habitat:mill-field", "label": "Mill field", "constraint": "Exposed sheaves near the mill are vulnerable to learned crow raids." }],
+      "cycles": [{ "cycle_id": "cycle:appeal-harvest", "kind": "harvest", "description": "Harvest timing collides with tax measurement and public appeal." }],
+      "uses_or_threats": [{ "use_id": "use:seed-vs-tax-grain", "category": "food", "downstream_effect": "Seed reserve and tax grain are both threatened by crop loss." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "miller-crows-appeal" }]
+    },
+    {
+      "plant_id": "plant:bone-ash-orchard",
+      "label": "Bone ash orchard",
+      "role": "orchard",
+      "habitats": [{ "habitat_id": "habitat:blighted-orchard-slope", "label": "Blighted orchard slope", "constraint": "Soil repair and den disturbance shape renewal." }],
+      "cycles": [{ "cycle_id": "cycle:ash-renewal", "kind": "regrowth", "description": "Bone ash may renew the orchard over multiple seasons after blight." }],
+      "uses_or_threats": [{ "use_id": "use:protected-fertilizer", "category": "soil_repair", "downstream_effect": "Agricultural recovery depends on socially protected material." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "bone-ash-orchard" }]
+    },
+    {
+      "plant_id": "plant:salt-road-willow-browse",
+      "label": "Salt road willow browse",
+      "role": "tree",
+      "habitats": [{ "habitat_id": "habitat:thaw-road-browse-corridor", "label": "Thaw road browse corridor", "constraint": "Willow browse supports lambing recovery along the muddy trade route." }],
+      "cycles": [{ "cycle_id": "cycle:spring-browse-regrowth", "kind": "regrowth", "description": "Browse recovers only if trade staging does not strip the corridor." }],
+      "uses_or_threats": [{ "use_id": "use:lambing-browse", "category": "food", "downstream_effect": "Flock recovery competes with caravan access and road damage." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "salt-road-lambing" }]
+    },
+    {
+      "plant_id": "plant:bell-mine-lichen",
+      "label": "Bell mine lichen",
+      "role": "invasive",
+      "habitats": [{ "habitat_id": "habitat:mine-scree-face", "label": "Mine scree face", "constraint": "Sparse slope growth is treated as a warning signal, not a proven mechanism." }],
+      "cycles": [{ "cycle_id": "cycle:scree-exposure", "kind": "succession", "description": "Slow growth makes trampling and route changes visible over time." }],
+      "uses_or_threats": [{ "use_id": "use:warning-growth", "category": "blight_risk", "downstream_effect": "Warning signs affect whether the bell oath stops mining." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "bell-mine-lichen" }]
+    },
+    {
+      "plant_id": "plant:empty-net-river-weeds",
+      "label": "Empty-net river weeds",
+      "role": "fiber",
+      "habitats": [{ "habitat_id": "habitat:weir-channel", "label": "Weir channel", "constraint": "Aquatic growth clogs fish weirs while providing habitat and repair material." }],
+      "cycles": [{ "cycle_id": "cycle:channel-clogging", "kind": "succession", "description": "Weed growth shifts the channel before feast week." }],
+      "uses_or_threats": [{ "use_id": "use:weir-repair-vs-habitat", "category": "fiber", "downstream_effect": "Repair labor, fish habitat, and public feast obligations collide." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "feast-of-empty-nets" }]
+    },
+    {
+      "plant_id": "plant:widow-hill-grave-grass",
+      "label": "Widow Hill grave grass",
+      "role": "fuel",
+      "habitats": [{ "habitat_id": "habitat:dry-widow-hill", "label": "Dry Widow Hill", "constraint": "Dry grass is fire fuel, hay value, habitat, and protected grave cover." }],
+      "cycles": [{ "cycle_id": "cycle:dry-season-fuel-load", "kind": "dormancy", "description": "Fuel load rises as the firebreak window narrows." }],
+      "uses_or_threats": [{ "use_id": "use:firebreak-fuel", "category": "fuel", "downstream_effect": "Emergency cutting protects housing while violating protected grass unless restitution is named." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "widow-hill-firebreak" }]
+    },
+    {
+      "plant_id": "plant:saint-day-turnip",
+      "label": "Saint-day turnip",
+      "role": "crop",
+      "habitats": [{ "habitat_id": "habitat:turnip-commons", "label": "Turnip commons", "constraint": "Fodder must be lifted before rot, but harvest movement undermines quarantine." }],
+      "cycles": [{ "cycle_id": "cycle:late-fodder-harvest", "kind": "harvest", "description": "Turnip harvest window overlaps market closure and saint-day travel." }],
+      "uses_or_threats": [{ "use_id": "use:quarantine-fodder", "category": "food", "downstream_effect": "Fodder survival competes with disease containment and pilgrimage expectations." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "turnip-saint-quarantine" }]
+    },
+    {
+      "plant_id": "plant:charcoal-coppice",
+      "label": "Charcoal coppice",
+      "role": "woodland",
+      "habitats": [{ "habitat_id": "habitat:flowering-coppice-grove", "label": "Flowering coppice grove", "constraint": "The same grove provides fuel wood, bee forage, and ritual contribution." }],
+      "cycles": [{ "cycle_id": "cycle:coppice-bloom-cut", "kind": "coppice", "description": "Cut timing affects regrowth, bloom, smoke exposure, and future fuel." }],
+      "uses_or_threats": [{ "use_id": "use:fuel-forage-bargain", "category": "fuel", "downstream_effect": "Winter heat and honey obligations draw from one plant system." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "charcoal-bee-bargain" }]
+    },
+    {
+      "plant_id": "plant:record-house-alder",
+      "label": "Record house alder",
+      "role": "tree",
+      "habitats": [{ "habitat_id": "habitat:flood-channel-bank", "label": "Flood channel bank", "constraint": "Alder roots hold the bank while blocking quick ledger salvage." }],
+      "cycles": [{ "cycle_id": "cycle:flood-bank-regrowth", "kind": "regrowth", "description": "Cutting roots opens access but increases long-term erosion." }],
+      "uses_or_threats": [{ "use_id": "use:ledger-salvage-bank-damage", "category": "timber", "downstream_effect": "Record custody, witness rules, and bank stability become one dilemma." }],
+      "evidence_refs": [{ "source_id": "banish-panel-loop-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\panel-loop-gamepack.json", "anchor": "flooded-ink-house" }]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "portfolio.project-catalog.v1",
+  "portfolio": "canon",
+  "projects": [
+    {
+      "id": "FAUNA",
+      "label": "Animals and habitat records",
+      "path": "projects/fauna",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/fauna",
+      "workbench": null
+    },
+    {
+      "id": "FLORA",
+      "label": "Plants, crops, and landscape records",
+      "path": "projects/flora",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/flora",
+      "workbench": null
+    },
+    {
+      "id": "GENES",
+      "label": "Kinship and succession records",
+      "path": "projects/genes",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/genes",
+      "workbench": null
+    },
+    {
+      "id": "PORTO",
+      "label": "Places, routes, and travel records",
+      "path": "projects/porto",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/porto",
+      "workbench": null
+    },
+    {
+      "id": "RITE",
+      "label": "Ritual, calendar, and obligation records",
+      "path": "projects/rite",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/rite",
+      "workbench": null
+    },
+    {
+      "id": "STORM",
+      "label": "Weather and hazard scenario records",
+      "path": "projects/storm",
+      "source": "https://github.com/giodl73-repo/CANON/tree/main/projects/storm",
+      "workbench": null
+    }
+  ]
+}
