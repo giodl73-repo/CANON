@@ -1,0 +1,13 @@
+[package]
+name = "genes-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "genes"
+path = "src/main.rs"
+
+[dependencies]
+genes-core = { path = "../genes-core" }
+serde_json.workspace = true

@@ -1,0 +1,95 @@
+{
+  "document_id": "flora:consumer:banish-nature-rite-gamepack",
+  "plants": [
+    {
+      "plant_id": "plant:wake-orchard",
+      "label": "Wake orchard",
+      "role": "orchard",
+      "habitats": [{ "habitat_id": "habitat:orchard-edge", "label": "Orchard edge", "constraint": "Late fruit and windfall attract animals during mourning week." }],
+      "cycles": [{ "cycle_id": "cycle:late-fruiting", "kind": "fruiting", "description": "Fruit must be gathered before frost while the wake limits access." }],
+      "uses_or_threats": [{ "use_id": "use:winter-fruit", "category": "food", "downstream_effect": "Harvest delay trades mourning legitimacy against winter food." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "wolf-orchard-wake" }]
+    },
+    {
+      "plant_id": "plant:sacred-ridge-scrub",
+      "label": "Sacred ridge scrub",
+      "role": "woodland",
+      "habitats": [{ "habitat_id": "habitat:thin-ridge-soil", "label": "Thin ridge soil", "constraint": "Drought pasture recovers slowly after goat pressure." }],
+      "cycles": [{ "cycle_id": "cycle:brush-regrowth", "kind": "regrowth", "description": "Overgrazed scrub needs multi-season rest and restitution planting." }],
+      "uses_or_threats": [{ "use_id": "use:fodder-regrowth-debt", "category": "soil_repair", "downstream_effect": "Milk security creates visible vegetation debt on oath land." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "goats-of-the-sacred-ridge" }]
+    },
+    {
+      "plant_id": "plant:sealed-rye",
+      "label": "Sealed rye",
+      "role": "crop",
+      "habitats": [{ "habitat_id": "habitat:granary-bin", "label": "Granary bin", "constraint": "Damp straw and sealed grain hide spoilage and pests." }],
+      "cycles": [{ "cycle_id": "cycle:winter-storage", "kind": "dormancy", "description": "Stored grain persists only if inspected, dried, and defended from pests." }],
+      "uses_or_threats": [{ "use_id": "use:famine-store", "category": "food", "downstream_effect": "Food security depends on breaking or honoring inspection taboo." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "rat-year-granary-rite" }]
+    },
+    {
+      "plant_id": "plant:late-medicinal-flowers",
+      "label": "Late medicinal flowers",
+      "role": "medicine",
+      "habitats": [{ "habitat_id": "habitat:flower-strip", "label": "Flower strip", "constraint": "Needs the last warm week for forage and medicine harvest." }],
+      "cycles": [{ "cycle_id": "cycle:last-bloom", "kind": "harvest", "description": "Harvest competes with pollinator care and procession preparation." }],
+      "uses_or_threats": [{ "use_id": "use:winter-medicine", "category": "medicine", "downstream_effect": "Medicine, pollination, and ritual legitimacy share one labor window." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "bees-before-the-frost" }]
+    },
+    {
+      "plant_id": "plant:blackthorn-hedge",
+      "label": "Blackthorn hedge",
+      "role": "woodland",
+      "habitats": [{ "habitat_id": "habitat:field-boundary", "label": "Field boundary", "constraint": "Dense thorn growth protects fields but blocks emergency movement." }],
+      "cycles": [{ "cycle_id": "cycle:hedge-coppice", "kind": "coppice", "description": "Cutting opens rescue paths but weakens future crop protection." }],
+      "uses_or_threats": [{ "use_id": "use:living-boundary", "category": "invasive_pressure", "downstream_effect": "Boundary growth is both protection and obstruction." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "blackthorn-boundary" }]
+    },
+    {
+      "plant_id": "plant:fever-reedbed",
+      "label": "Fever reedbed",
+      "role": "fiber",
+      "habitats": [{ "habitat_id": "habitat:standing-water", "label": "Standing water", "constraint": "Warm wet reedbeds concentrate vector habitat." }],
+      "cycles": [{ "cycle_id": "cycle:marsh-succession", "kind": "succession", "description": "Reedbed expansion changes both fiber access and fever exposure." }],
+      "uses_or_threats": [{ "use_id": "use:reed-fiber-vs-fever", "category": "fiber", "downstream_effect": "Useful reeds make boundary walking and harvest medically costly." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "fever-marsh-procession" }]
+    },
+    {
+      "plant_id": "plant:moth-ward-herbs",
+      "label": "Moth-ward herbs",
+      "role": "herb",
+      "habitats": [{ "habitat_id": "habitat:drying-loft", "label": "Drying loft", "constraint": "Aromatic herbs must be harvested and dried before wool storage." }],
+      "cycles": [{ "cycle_id": "cycle:pre-winter-drying", "kind": "harvest", "description": "Delayed drying lets moth pressure overtake protected cloth." }],
+      "uses_or_threats": [{ "use_id": "use:pest-prevention", "category": "medicine", "downstream_effect": "Plant preparation determines whether ritual cloth remains protected or becomes emergency warmth." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "moth-year-cloth-fast" }]
+    },
+    {
+      "plant_id": "plant:elk-browse-saplings",
+      "label": "Elk browse saplings",
+      "role": "tree",
+      "habitats": [{ "habitat_id": "habitat:road-corridor", "label": "Road corridor", "constraint": "Regenerating saplings draw elk across pilgrimage paths." }],
+      "cycles": [{ "cycle_id": "cycle:sapling-regrowth", "kind": "regrowth", "description": "Browse pressure reveals why the herd uses the sacred road." }],
+      "uses_or_threats": [{ "use_id": "use:route-browse", "category": "timber", "downstream_effect": "Future timber and present migration collide on the same corridor." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "elk-road-pilgrimage" }]
+    },
+    {
+      "plant_id": "plant:sacred-ash-grove",
+      "label": "Sacred ash grove",
+      "role": "woodland",
+      "habitats": [{ "habitat_id": "habitat:dry-ash-understory", "label": "Dry ash understory", "constraint": "Dry understory turns sacred protection into fire risk." }],
+      "cycles": [{ "cycle_id": "cycle:ash-decline", "kind": "blight", "description": "Grove decline and dry fuel make firebreak timing urgent." }],
+      "uses_or_threats": [{ "use_id": "use:firebreak-timber", "category": "fuel", "downstream_effect": "Cutting saves the settlement but requires replanting and memory vows." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "ash-grove-fire-vow" }]
+    },
+    {
+      "plant_id": "plant:river-willow-weir",
+      "label": "River willow weir",
+      "role": "tree",
+      "habitats": [{ "habitat_id": "habitat:riverbank", "label": "Riverbank", "constraint": "Willow coppice stabilizes weirs during salmon runs." }],
+      "cycles": [{ "cycle_id": "cycle:weir-pole-coppice", "kind": "coppice", "description": "Cutting poles too early weakens future riverbank repair." }],
+      "uses_or_threats": [{ "use_id": "use:fish-weir-material", "category": "timber", "downstream_effect": "Coppice labor competes with funeral attendance in the same weather window." }],
+      "evidence_refs": [{ "source_id": "banish-nature-rite-gamepack", "path": "..\\..\\..\\games-design\\banish\\data\\nature-rite-gamepack.json", "anchor": "salmon-bell-funeral" }]
+    }
+  ]
+}

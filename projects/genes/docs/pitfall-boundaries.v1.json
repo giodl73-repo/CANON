@@ -1,0 +1,82 @@
+{
+  "schema": "genes.pitfall-boundaries.v1",
+  "owner_repo": "GENES",
+  "authority": {
+    "relationship_shape": "GENES",
+    "succession_claim_shape": "GENES",
+    "evidence_and_status": "GENES",
+    "adjudication": "owning downstream repositories or domain authorities",
+    "consumer_adoption": "owning downstream repositories"
+  },
+  "boundaries": [
+    {
+      "pitfall_id": "GENES-PF-01",
+      "boundary": "biological_tree_not_universal_kinship",
+      "first_class_relationship_forms": [
+        "biological parentage",
+        "adoption",
+        "fosterage",
+        "affinity",
+        "house membership",
+        "clan membership",
+        "ritual kinship",
+        "mentorship",
+        "patronage",
+        "contested parentage"
+      ],
+      "blocked_claims": [
+        "biological descent is the default family model",
+        "non-biological kinship can be reduced to notes",
+        "one family tree covers all inheritance systems"
+      ]
+    },
+    {
+      "pitfall_id": "GENES-PF-02",
+      "boundary": "succession_claim_not_adjudication",
+      "genes_can_claim": [
+        "claimant",
+        "target",
+        "inheritance system",
+        "claim status",
+        "basis relationships",
+        "evidence references",
+        "consequence text"
+      ],
+      "owned_elsewhere": [
+        "legal inheritance",
+        "ritual legitimacy",
+        "narrative truth",
+        "game outcome",
+        "public adjudication"
+      ],
+      "blocked_claims": [
+        "recognized claim is a legal ruling",
+        "contested claim decides rightful heir",
+        "succession consequence decides game outcome",
+        "GENES claim status authorizes ritual legitimacy"
+      ]
+    },
+    {
+      "pitfall_id": "GENES-PF-03",
+      "boundary": "consumer_fixture_not_adoption_contract",
+      "fixture_can_claim": [
+        "shape compatibility",
+        "bounded product-neutral probe",
+        "validator acceptance for the fixture"
+      ],
+      "not_adoption_contract_without": [
+        "consumer-owned import record",
+        "consumer-owned acceptance matrix",
+        "change-impact preview",
+        "owner review",
+        "release note"
+      ],
+      "blocked_claims": [
+        "passing fixture proves downstream adoption",
+        "probe compatibility approves migration",
+        "GENES fixture creates stable dependency contract",
+        "portfolio adoption report can replace consumer validation"
+      ]
+    }
+  ]
+}

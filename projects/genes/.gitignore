@@ -1,0 +1,7 @@
+/target/
+
+browser/kinship-workbench/.cache/
+browser/kinship-workbench/__pycache__/
+browser/kinship-workbench/node_modules/
+browser/kinship-workbench/test-results/
+browser/kinship-workbench/playwright-report/

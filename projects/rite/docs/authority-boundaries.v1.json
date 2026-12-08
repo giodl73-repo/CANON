@@ -1,0 +1,53 @@
+{
+  "schema": "rite.authority-boundaries.v1",
+  "repo": "RITE",
+  "purpose": "Keep RITE records useful to consumers without turning ritual evidence into real-world authority or downstream ownership.",
+  "pitfalls": [
+    {
+      "id": "RITE-PF-02",
+      "status": "mitigated",
+      "boundary": "RITE records ritual, taboo, obligation, place, calendar, and evidence metadata only.",
+      "not_authorized": [
+        "real_world_religious_truth",
+        "theological_prescription",
+        "legal_authority",
+        "adjudication",
+        "cultural_prescription",
+        "historical_interpretation"
+      ],
+      "required_public_claim": "RITE is a product-neutral evidence and validation layer for meaning-under-pressure artifacts."
+    },
+    {
+      "id": "RITE-PF-03",
+      "status": "mitigated",
+      "boundary": "RITE consumer probes prove artifact fit only; they do not transfer product ownership into RITE.",
+      "consumer_ownership": [
+        {
+          "consumer": "BANISH",
+          "owns": "game mechanics, scenario rules, and playable experience evidence"
+        },
+        {
+          "consumer": "LUCIA",
+          "owns": "people-history interpretation, continuity framing, and narrative authority"
+        },
+        {
+          "consumer": "CANON",
+          "owns": "canonical identity, alias handling, and stable identity policy"
+        },
+        {
+          "consumer": "PORTO",
+          "owns": "route geometry, map semantics, access routing, and place graph policy"
+        },
+        {
+          "consumer": "CERES",
+          "owns": "economics, prices, production, offerings-as-costs, and procurement semantics"
+        },
+        {
+          "consumer": "MAXIM",
+          "owns": "reference-guide synthesis, public explanation, and teaching posture"
+        }
+      ],
+      "required_handoff_claim": "A validating RITE consumer fixture is not downstream adoption, release approval, or ownership transfer."
+    }
+  ]
+}

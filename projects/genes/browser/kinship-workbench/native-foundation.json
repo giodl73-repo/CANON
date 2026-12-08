@@ -1,0 +1,171 @@
+{
+  "baseline": "58cc6697850df64041899cc3254e757c6c3fa099",
+  "files": [
+    {
+      "path": ".claude/skills/genes-pulse/SKILL.md",
+      "sha256": "8475e2a312500ab32241d8ea7d5a8579eb94be860dcde24faae1e186c1fd216b",
+      "git_sha256": "8475e2a312500ab32241d8ea7d5a8579eb94be860dcde24faae1e186c1fd216b"
+    },
+    {
+      "path": ".claude/skills/genes-research/SKILL.md",
+      "sha256": "a9c8f3acaed04333feb562011b9c9a5fad5f3f5b7c9dadc2d2cd179ec75f19c8",
+      "git_sha256": "a9c8f3acaed04333feb562011b9c9a5fad5f3f5b7c9dadc2d2cd179ec75f19c8"
+    },
+    {
+      "path": ".claude/skills/genes-wave/SKILL.md",
+      "sha256": "b747eb87d3ba9f8de504217af306a1f94e4e48cfb7fa70359674869be09e3250",
+      "git_sha256": "b747eb87d3ba9f8de504217af306a1f94e4e48cfb7fa70359674869be09e3250"
+    },
+    {
+      "path": ".fletch/registries/genes-foundation-assets.json",
+      "sha256": "9622c1608778131d063bfcd070b6c59dd3684e0b71fb89521d04908396117b3d",
+      "git_sha256": "9622c1608778131d063bfcd070b6c59dd3684e0b71fb89521d04908396117b3d"
+    },
+    {
+      "path": ".pitfall/INVARIANTS.md",
+      "sha256": "39f5793d63b36fb39683ffe888a4245851b5aff3c8d90cca60a6133c12e53076",
+      "git_sha256": "39f5793d63b36fb39683ffe888a4245851b5aff3c8d90cca60a6133c12e53076"
+    },
+    {
+      "path": ".pitfall/PITFALL.md",
+      "sha256": "2d5140330876f33d79cab603170fbb450cbce5c7de7dcf5ac25a0ba8c1b85e5d",
+      "git_sha256": "2d5140330876f33d79cab603170fbb450cbce5c7de7dcf5ac25a0ba8c1b85e5d"
+    },
+    {
+      "path": ".pitfall/PITFALLS.md",
+      "sha256": "f353201e521a55ce0dd3a9cea6f8d9dbb8e6c5c496bbf13f85f968c74528ff98",
+      "git_sha256": "f353201e521a55ce0dd3a9cea6f8d9dbb8e6c5c496bbf13f85f968c74528ff98"
+    },
+    {
+      "path": ".pitfall/PRINCIPLES.md",
+      "sha256": "f325d244f4b46e708616502d549af4bb717c9b60bed37db1733916e53805f674",
+      "git_sha256": "f325d244f4b46e708616502d549af4bb717c9b60bed37db1733916e53805f674"
+    },
+    {
+      "path": ".roles/ROLE.md",
+      "sha256": "a8a433eb342127c9827a6e779c1613dea3dad3376caf3887d09bd9886acb136e",
+      "git_sha256": "a8a433eb342127c9827a6e779c1613dea3dad3376caf3887d09bd9886acb136e"
+    },
+    {
+      "path": ".roles/parliament/claim-conflict-reviewer.md",
+      "sha256": "0b89458cd8ec27ed1284d7a77a9fb9ebb8f7f2d3b3dfbcd422a4df3f42740a3a",
+      "git_sha256": "0b89458cd8ec27ed1284d7a77a9fb9ebb8f7f2d3b3dfbcd422a4df3f42740a3a"
+    },
+    {
+      "path": ".roles/parliament/consumer-boundary-skeptic.md",
+      "sha256": "d03e1629da7b6ef13a0dde6c0f0733dc91c7f478b9b26cf5212b573d83a81f56",
+      "git_sha256": "d03e1629da7b6ef13a0dde6c0f0733dc91c7f478b9b26cf5212b573d83a81f56"
+    },
+    {
+      "path": ".roles/parliament/inheritance-systems-keeper.md",
+      "sha256": "58ab9ce6e51de544af72ae221ae88b2a6935d1aeed86be89c07356ccfec87973",
+      "git_sha256": "58ab9ce6e51de544af72ae221ae88b2a6935d1aeed86be89c07356ccfec87973"
+    },
+    {
+      "path": ".roles/parliament/kinship-steward.md",
+      "sha256": "06be75dbc7f00fd929641a548ad2fe5cedd2a6ca4b68ef85489e5ab1fa8e0948",
+      "git_sha256": "06be75dbc7f00fd929641a548ad2fe5cedd2a6ca4b68ef85489e5ab1fa8e0948"
+    },
+    {
+      "path": ".roles/stakeholders/evidence-custodian.md",
+      "sha256": "4095ffe841b1adaa7310dff5590298273f1b24601ca15db169f24a9d40eb7ffd",
+      "git_sha256": "4095ffe841b1adaa7310dff5590298273f1b24601ca15db169f24a9d40eb7ffd"
+    },
+    {
+      "path": "Cargo.lock",
+      "sha256": "9dd7bf0e7080d15aa3a3081fc8fab298514ec3b8cb60c07d8916f712efd6f062",
+      "git_sha256": "9dd7bf0e7080d15aa3a3081fc8fab298514ec3b8cb60c07d8916f712efd6f062"
+    },
+    {
+      "path": "Cargo.toml",
+      "sha256": "0cd3629b3916da0a4f5e48d6949cc732d657db82f46b8ca9dbd6baeb1b7f4208",
+      "git_sha256": "0cd3629b3916da0a4f5e48d6949cc732d657db82f46b8ca9dbd6baeb1b7f4208"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "e703bc96aa1fc0278c0d2057d432391e3ac7a5dfbf7e3b00987e58ae123ff579",
+      "git_sha256": "f7df08418cb2da18391983d234c03f6ca3bdaeb3fa0d56c47650f630794753a3"
+    },
+    {
+      "path": "PRODUCT_PLAN.md",
+      "sha256": "f636493f24417a30bfb5989be69f814007726c5a7d09ce3363aba3b791ceca3d",
+      "git_sha256": "f636493f24417a30bfb5989be69f814007726c5a7d09ce3363aba3b791ceca3d"
+    },
+    {
+      "path": "QUALITY_RUBRIC.md",
+      "sha256": "5b87ab0546743290bd6164e9b89903aeb4b19644f6e0ca9e92030689310aafd7",
+      "git_sha256": "5b87ab0546743290bd6164e9b89903aeb4b19644f6e0ca9e92030689310aafd7"
+    },
+    {
+      "path": "context/waves/2026-05-17-genes-foundation/WAVE.md",
+      "sha256": "66eb23de61a8b20b8c06429644d65a13cbb743274e7bcf9be345d7ac406728e7",
+      "git_sha256": "66eb23de61a8b20b8c06429644d65a13cbb743274e7bcf9be345d7ac406728e7"
+    },
+    {
+      "path": "context/waves/2026-05-17-genes-foundation/pulses/pulse-01.md",
+      "sha256": "da6183a00086816a045604bd05b8b81253492154928861edd7d5dc0759403b38",
+      "git_sha256": "da6183a00086816a045604bd05b8b81253492154928861edd7d5dc0759403b38"
+    },
+    {
+      "path": "context/waves/2026-05-17-genes-foundation/pulses/pulse-04.md",
+      "sha256": "c3057dfa2fa034ffb87f74ecd72430162012890ecc963b44512b173ac8ba9167",
+      "git_sha256": "c3057dfa2fa034ffb87f74ecd72430162012890ecc963b44512b173ac8ba9167"
+    },
+    {
+      "path": "context/waves/2026-05-17-genes-foundation/pulses/pulse-05.md",
+      "sha256": "3683f8c5484e24f14bcedcde89ea81682ab67592075af6a488387f02e96efe85",
+      "git_sha256": "3683f8c5484e24f14bcedcde89ea81682ab67592075af6a488387f02e96efe85"
+    },
+    {
+      "path": "context/waves/PHASES.md",
+      "sha256": "38e06885cb9874f05c0e9b6acd90ce26786b803381e0f1860d65b77ff0f75096",
+      "git_sha256": "38e06885cb9874f05c0e9b6acd90ce26786b803381e0f1860d65b77ff0f75096"
+    },
+    {
+      "path": "crates/genes-cli/Cargo.toml",
+      "sha256": "5d4de06fe5a5f87abd7715459e415d89cb8e73dba52483a0870d77b1e3ac586d",
+      "git_sha256": "5d4de06fe5a5f87abd7715459e415d89cb8e73dba52483a0870d77b1e3ac586d"
+    },
+    {
+      "path": "crates/genes-cli/src/main.rs",
+      "sha256": "a37c693bbf80fe702706f427697f738fc163420c6aca390351d0eb7fdd29adf9",
+      "git_sha256": "a37c693bbf80fe702706f427697f738fc163420c6aca390351d0eb7fdd29adf9"
+    },
+    {
+      "path": "crates/genes-core/Cargo.toml",
+      "sha256": "b651b7ed88c2b29165512ef8bbca6cd1af29d8eb56d5292659e8bd56b40f99a6",
+      "git_sha256": "b651b7ed88c2b29165512ef8bbca6cd1af29d8eb56d5292659e8bd56b40f99a6"
+    },
+    {
+      "path": "crates/genes-core/src/lib.rs",
+      "sha256": "a18ee1592f8028599e9e1ba934da1bb3ac8cff7f69dbcce4c323e908416849dc",
+      "git_sha256": "a18ee1592f8028599e9e1ba934da1bb3ac8cff7f69dbcce4c323e908416849dc"
+    },
+    {
+      "path": "docs/community-lineage-expansion.md",
+      "sha256": "fa1927d21650cc3153e57bfc2c7928919fa9d1f0e6ec6a81216d09d78647803d",
+      "git_sha256": "fa1927d21650cc3153e57bfc2c7928919fa9d1f0e6ec6a81216d09d78647803d"
+    },
+    {
+      "path": "docs/pitfall-boundaries.v1.json",
+      "sha256": "f8d4708f38beb27a6fd4a05b7eab0bb23fb32e083bc2ef9e343bc53d3e2a0d7e",
+      "git_sha256": "f8d4708f38beb27a6fd4a05b7eab0bb23fb32e083bc2ef9e343bc53d3e2a0d7e"
+    },
+    {
+      "path": "fixtures/bad-genes.json",
+      "sha256": "3ea5c375721b6f108f20db388bfdd2347cbf229cc48d3d4fddd4f78fd608bc38",
+      "git_sha256": "3ea5c375721b6f108f20db388bfdd2347cbf229cc48d3d4fddd4f78fd608bc38"
+    },
+    {
+      "path": "fixtures/seed-genes.json",
+      "sha256": "fb2c4cba17d13331dff23a5ff44b6a9ed993b68cee6ddedebc94ccb8532af17a",
+      "git_sha256": "fb2c4cba17d13331dff23a5ff44b6a9ed993b68cee6ddedebc94ccb8532af17a"
+    },
+    {
+      "path": "tests/test_genes_pitfall_policy.ps1",
+      "sha256": "2ac2b839121002275328724254b2f404b09b40d343081d98b518f25dff198097",
+      "git_sha256": "2ac2b839121002275328724254b2f404b09b40d343081d98b518f25dff198097"
+    }
+  ],
+  "frozen_cli_sha256": "b1da0119858add54dbc6867b633a4bb815e2f67767f9e84a70498bac27e7aaa6"
+}

@@ -1,0 +1,7 @@
+/target/
+
+browser/hazard-workbench/.cache/
+browser/hazard-workbench/node_modules/
+browser/hazard-workbench/test-results/
+browser/hazard-workbench/playwright-report/
+**/__pycache__/

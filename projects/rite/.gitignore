@@ -1,0 +1,7 @@
+target/
+
+browser/ritual-workbench/.cache/
+browser/ritual-workbench/node_modules/
+browser/ritual-workbench/test-results/
+browser/ritual-workbench/playwright-report/
+**/__pycache__/

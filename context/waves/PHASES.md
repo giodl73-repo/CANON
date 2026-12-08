@@ -18,3 +18,7 @@ Exit criteria:
 - Consumer probes for LUCIA, PORTO, CERES, MAXIM, and TRACKER.
 - Publisher artifacts for CROP, PEBBLE, FLETCH, and PROOF.
 - Extraction decision for any repeated RLINE history/context primitives.
+
+## Domain project intake
+
+- [Domain project intake](2026-12-08-domain-projects/WAVE.md)

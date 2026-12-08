@@ -1,0 +1,77 @@
+{
+  "schema": "flora.pitfall-boundaries.v1",
+  "owner_repo": "FLORA",
+  "authority": {
+    "plant_evidence": "FLORA",
+    "habitat_and_lifecycle_pressure": "FLORA",
+    "consumer_outcomes": "owning downstream repositories",
+    "runtime_simulation": "deferred until repeated product-neutral need"
+  },
+  "boundaries": [
+    {
+      "pitfall_id": "FLORA-PF-01",
+      "boundary": "plant_record_not_generic_yield",
+      "required_promotion_evidence": [
+        "habitat constraints",
+        "growth cycle",
+        "use or threat category",
+        "downstream pressure note",
+        "evidence references",
+        "quality rubric score"
+      ],
+      "blocked_claims": [
+        "plant value is generic yield",
+        "resource label is enough for promotion",
+        "consumer-friendly simplification can drop lifecycle pressure"
+      ]
+    },
+    {
+      "pitfall_id": "FLORA-PF-02",
+      "boundary": "plant_pressure_not_consumer_outcome",
+      "flora_can_claim": [
+        "plant habitat pressure",
+        "growth or succession timing pressure",
+        "use or threat pressure",
+        "evidence-backed plant-life constraint"
+      ],
+      "owned_elsewhere": [
+        "BANISH mechanics",
+        "CERES price or production math",
+        "PORTO geography",
+        "LUCIA interpretation",
+        "CANON identity",
+        "RITE legitimacy",
+        "TRACKER policy"
+      ],
+      "blocked_claims": [
+        "downstream effect is a game rule",
+        "plant pressure sets economic price",
+        "plant pressure decides route geometry",
+        "plant pressure authorizes adoption approval"
+      ]
+    },
+    {
+      "pitfall_id": "FLORA-PF-03",
+      "boundary": "capability_expansion_not_simulator",
+      "allowed_expansion": [
+        "repeated rubric gap",
+        "bounded plant evidence artifact",
+        "consumer probe that preserves downstream ownership",
+        "reviewed capability map"
+      ],
+      "deferred_until_repeated_need": [
+        "full botany engine",
+        "farming simulator",
+        "forest simulator",
+        "medicine guidance",
+        "disease simulation",
+        "shared runtime ecology primitive"
+      ],
+      "blocked_claims": [
+        "adjacent plant gap authorizes full simulator scope",
+        "one expansion idea creates a rubric axis",
+        "FLORA can own consumer runtime behavior before repeated need"
+      ]
+    }
+  ]
+}

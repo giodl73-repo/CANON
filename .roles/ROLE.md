@@ -34,3 +34,7 @@ failure fixtures without erasing uncertainty to make validation deterministic.
 2. Use the Consumer Boundary Skeptic before adding interpretation, kinship,
    ritual, economy, map, or gameplay fields.
 3. Use the Validation Editor before promoting a canon artifact downstream.
+
+## Workspace review
+
+Domain stewards validate their project's records and fixtures. The workspace maintainer checks catalog coverage and consumer handoffs. A browser reviewer verifies startup and a representative interaction before a public route is registered. The evidence custodian reviews each release's source selection, notices, and access boundary.

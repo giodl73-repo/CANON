@@ -1,0 +1,9 @@
+[package]
+name = "flora-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+flora-core = { path = "../flora-core" }
+serde_json.workspace = true

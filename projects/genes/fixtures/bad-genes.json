@@ -1,0 +1,42 @@
+{
+  "document_id": "genes:broken:proof",
+  "subjects": [
+    {
+      "subject_id": "person:mara",
+      "label": "Mara",
+      "kind": "person",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\bad-genes.json", "anchor": "person:mara" }]
+    }
+  ],
+  "inheritance_systems": [
+    {
+      "system_id": "system:house-adoption",
+      "label": "House adoption",
+      "kind": "adoption",
+      "rules": [{ "rule_id": "rule:adoption-house-membership", "description": "House adoption creates succession for house duties and property." }],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\bad-genes.json", "anchor": "system:house-adoption" }]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "relationship:broken:unknown-subject",
+      "from_subject": "person:mara",
+      "to_subject": "person:ilan",
+      "kind": "adoptive_parent",
+      "active_under": ["system:house-adoption"],
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\bad-genes.json", "anchor": "relationship:broken:unknown-subject" }]
+    }
+  ],
+  "succession_claims": [
+    {
+      "claim_id": "claim:broken:unknown-system",
+      "claimant_subject": "person:mara",
+      "target_subject": "person:mara",
+      "system_id": "system:missing",
+      "status": "contested",
+      "basis_relationships": ["relationship:broken:unknown-subject"],
+      "consequence": "This claim is intentionally invalid for proof packaging.",
+      "evidence_refs": [{ "source_id": "seed", "path": "fixtures\\bad-genes.json", "anchor": "claim:broken:unknown-system" }]
+    }
+  ]
+}

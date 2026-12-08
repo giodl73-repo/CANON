@@ -1,0 +1,92 @@
+name: Private rite workbench artifact qualification
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CARGO_TARGET_DIR: ${{ github.workspace }}/target/cargo
+    steps:
+      - name: Require private repository boundary
+        env:
+          REPO_PRIVATE: ${{ github.event.repository.private }}
+        run: test "$REPO_PRIVATE" = true
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: browser/ritual-workbench/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            . -> target/cargo
+            browser/ritual-workbench -> ../../target/cargo
+      - name: Original native and adapter gates
+        run: |
+          cargo fmt --all --check
+          cargo test --workspace --locked
+          cargo fmt --manifest-path browser/ritual-workbench/Cargo.toml -- --check
+          cargo test --manifest-path browser/ritual-workbench/Cargo.toml --all-targets --locked
+          cargo clippy --manifest-path browser/ritual-workbench/Cargo.toml --all-targets --locked --no-deps -- -D warnings
+      - name: Install pinned WASM tool
+        run: cargo install wasm-bindgen-cli --version 0.2.127 --locked
+      - name: Build preview and complete native/WASM parity
+        run: python browser/ritual-workbench/build-preview.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Install browser tools
+        working-directory: browser/ritual-workbench
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+      - name: Browser input custody, native results and recovery
+        working-directory: browser/ritual-workbench
+        run: npm run test:browser
+      - name: Package exact source and original notices
+        run: |
+          python browser/ritual-workbench/package-private.py
+          python browser/ritual-workbench/verify-package.py
+      - name: Rebuild delivered source outside Git
+        run: python browser/ritual-workbench/verify-source.py --bindgen "$HOME/.cargo/bin/wasm-bindgen"
+      - name: Browser checks against final private package
+        working-directory: browser/ritual-workbench
+        env:
+          RITE_SITE_DIR: ../../target/ritual-release
+        run: npm run test:browser
+      - name: Recheck live private access before artifact uploads
+        if: always()
+        id: delivery_guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY" --jq '.private')" = true
+          echo "allowed=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ritual-workbench-private-demo
+          path: target/ritual-release/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        if: always() && github.event.repository.private && steps.delivery_guard.outputs.allowed == 'true'
+        with:
+          name: ritual-workbench-qualification
+          include-hidden-files: true
+          path: |
+            browser/ritual-workbench/.cache/
+            browser/ritual-workbench/test-results/
+            target/ritual-prototype/RITE/

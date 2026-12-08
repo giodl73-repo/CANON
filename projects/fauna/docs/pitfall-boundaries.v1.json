@@ -1,0 +1,45 @@
+{
+  "schema": "pitfall-boundaries.v1",
+  "repo": "FAUNA",
+  "updated": "2026-09-02",
+  "boundaries": [
+    {
+      "id": "FAUNA-PB-01",
+      "pitfalls": ["FAUNA-PF-03"],
+      "name": "consumer-probes-do-not-transfer-ownership",
+      "rule": "FAUNA consumer probes may validate animal evidence, behavior, pressure, and source readiness, but BANISH, PORTO, CERES, LUCIA, CANON, and future consumers retain game mechanics, route geometry, prices, ritual interpretation, canonical identity, release evidence, and product fit.",
+      "required_reviewers": [
+        "Consumer Adapter",
+        "Evidence Custodian",
+        "Boundary Skeptic"
+      ],
+      "required_evidence": [
+        "README.md",
+        "PRODUCT_PLAN.md",
+        "QUALITY_RUBRIC.md",
+        "fixtures/consumers/",
+        "crates/fauna-core/tests/pitfall_policy.rs"
+      ]
+    },
+    {
+      "id": "FAUNA-PB-02",
+      "pitfalls": ["FAUNA-PF-04"],
+      "name": "capability-expansion-is-not-supported-coverage",
+      "rule": "Candidate capability lists remain proposal sets until each promoted capability has a validated fixture, evidence references, consumer-fit proof, and rubric review. Candidate count alone does not authorize public support, coverage, readiness, or downstream adoption claims.",
+      "required_reviewers": [
+        "Species Steward",
+        "Behavior Ecologist",
+        "Consumer Adapter",
+        "Evidence Custodian",
+        "Boundary Skeptic"
+      ],
+      "required_evidence": [
+        "docs/agent-expansion-experiment.md",
+        "docs/capability-expansion.md",
+        "QUALITY_RUBRIC.md",
+        "PRODUCT_PLAN.md",
+        "crates/fauna-core/tests/pitfall_policy.rs"
+      ]
+    }
+  ]
+}

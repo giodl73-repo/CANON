@@ -1,0 +1,35 @@
+{
+  "schema_version": "fletch.registry.v1",
+  "generated_by": "FLORA foundation assets",
+  "registry_id": "flora-foundation-assets",
+  "fletches": [
+    {
+      "id": "flora.foundation.seed-flora",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "fixtures/seed-flora.json"}],
+      "metadata": {"owner_repo": "FLORA", "asset_kind": "seed-fixture", "fetch_policy": "local_file", "custody_status": "repo_owned", "authority_boundary": "registry row is generated availability, not plant authority", "source_truth": "FLORA source file remains authoritative", "adoption_boundary": "no downstream consumer adoption approval"},
+      "tags": ["flora", "plants", "habitat", "fixture", "seed"]
+    },
+    {
+      "id": "flora.consumer.banish-nature-rite-gamepack",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "fixtures/consumers/banish-nature-rite-gamepack.json"}],
+      "metadata": {"owner_repo": "FLORA", "asset_kind": "consumer-probe", "fetch_policy": "local_file", "custody_status": "repo_owned", "authority_boundary": "registry row is generated availability, not plant authority", "source_truth": "FLORA source file remains authoritative", "adoption_boundary": "no downstream consumer adoption approval"},
+      "tags": ["flora", "banish", "consumer-probe", "plants", "nature-rite"]
+    },
+    {
+      "id": "flora.foundation.quality-rubric",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "QUALITY_RUBRIC.md"}],
+      "metadata": {"owner_repo": "FLORA", "asset_kind": "quality-rubric", "fetch_policy": "local_file", "custody_status": "repo_owned", "authority_boundary": "registry row is generated availability, not plant authority", "source_truth": "FLORA source file remains authoritative", "adoption_boundary": "no downstream consumer adoption approval"},
+      "tags": ["flora", "rubric", "evidence", "growth", "quality"]
+    },
+    {
+      "id": "flora.foundation.capability-expansion",
+      "node_kind": "document",
+      "shafts": [{"kind": "file", "url": "docs/capability-expansion.md"}],
+      "metadata": {"owner_repo": "FLORA", "asset_kind": "capability-map", "fetch_policy": "local_file", "custody_status": "repo_owned", "authority_boundary": "registry row is generated availability, not plant authority", "source_truth": "FLORA source file remains authoritative", "adoption_boundary": "no downstream consumer adoption approval"},
+      "tags": ["flora", "capabilities", "plant-life", "expansion", "planning"]
+    }
+  ]
+}
