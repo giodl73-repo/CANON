@@ -1,0 +1,47 @@
+name: Public CANON workbenches
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: canon-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@1.95.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rust-docs
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: cargo install wasm-bindgen-cli --version 0.2.127 --locked
+      - run: python scripts/build-public-workbenches.py --bindgen "$HOME/.cargo/bin/wasm-bindgen" --output target/public
+      - name: Verify browser startup and validation
+        working-directory: browser/identity-workbench
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          node ../../scripts/check-public-workbenches.cjs ../../target/public ./node_modules/playwright
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: target/public
+      - uses: actions/deploy-pages@v4
+        id: deployment
