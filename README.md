@@ -2,7 +2,7 @@
 
 Canonical identity and domain records for portfolio knowledge.
 
-Start with the [project catalog](projects/README.md) for FAUNA, FLORA, GENES, PORTO, RITE, and STORM. CANON owns identity and continuity at the root. Each domain project owns its records, fixtures, and validation.
+Open the [CANON workbenches](https://giodl73-repo.github.io/CANON/) or start with the [project catalog](projects/README.md) for FAUNA, FLORA, GENES, PORTO, RITE, and STORM. CANON owns identity and continuity at the root. Each domain project owns its records, fixtures, and validation.
 
 [Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE)
 
