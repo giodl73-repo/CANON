@@ -7,3 +7,11 @@ CANON, FAUNA, FLORA, GENES, RITE, and STORM passed 29 Rust tests with `cargo +1.
 The browser projects still use their original private build and delivery procedures. Public routing requires qualifying the public source, licenses, and representative browser interactions. The existing private artifact inventory also requires a disposition before the hosted repository can change visibility.
 
 The six existing WASM adapters (CANON, FAUNA, FLORA, GENES, RITE, STORM) compiled from their own locked manifests with `cargo +1.95.0 build --target wasm32-unknown-unknown --locked`. Public browser startup and deployment remain unverified.
+
+## Catalog membership validation
+
+On base 16b61d6b28ca56fb0b32b1e4f000e2b76ce3bd10, the host enabled CHARTER structural membership
+validation. The Rust CLI reported passing membership for all
+6 projects. The host-owned acceptance entries point
+to the project entry points and carry task and recovery expectations.
+Project runtime and readiness evidence remain pending in the new records.
