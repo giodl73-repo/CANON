@@ -10,3 +10,5 @@
 | [STORM](../projects/storm/) | Weather and hazard scenario records · [Workbench](https://giodl73-repo.github.io/CANON/storm/) | `ae8d8185e514c27396880b2df605232aeaef7aef` |
 
 Each project retains its standalone entry points and original license. See the [catalog data](catalog.json) and [integration contract](../PROJECT_INTEGRATION.md).
+
+[Open the CANON workflow](https://giodl73-repo.github.io/NETWORK/journeys.html#canon). Validate two synthetic ledgers and trace an unknown participant to the source record.
