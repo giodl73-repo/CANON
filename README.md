@@ -37,6 +37,21 @@ and here is the boundary between canonical identity and product-specific policy.
 | TRACKER | Record durable repo, pulse, decision, and dependency-chain continuity. |
 | BANISH | Preserve stable scenario, place, facility, and design-concept ids across playable iterations. |
 
+## Trace a FONTES claim to an institution
+
+Open the [MIT course fixture](fixtures/consumers/fontes-mit-course.json).
+Follow the Spring 2013 event's participant to the institution record, then
+follow the alias evidence to the pinned FONTES registry and search for
+`fontes.anth.mit-21a-00.course`. FONTES records the source URL and reuse
+conditions. CANON supplies the stable institution ID.
+
+From this checkout, validate the fixture:
+
+    cargo run --locked -p canon-cli -- validate fixtures/consumers/fontes-mit-course.json
+
+Expect `[]` and exit code zero. Validation checks the record and its local
+references. Readers can follow the source pointer to review the claim.
+
 ## BANISH gamepack probes
 
 CANON validates BANISH's ten-game knowledge-system pack through

@@ -1,0 +1,44 @@
+{
+  "document_id": "fontes-mit-course-provenance",
+  "entities": [
+    {
+      "canon_id": "institution:mit",
+      "kind": "institution",
+      "label": "Massachusetts Institute of Technology",
+      "aliases": [
+        {
+          "value": "MIT",
+          "scope": "abbreviation",
+          "evidence_refs": [
+            {
+              "source_id": "fontes.anth.mit-21a-00.course",
+              "path": "https://github.com/giodl73-repo/ANNALS/blob/1c6a2f770c920f36761680bfdaad88cd2fbe1310/projects/fontes/.fletch/registries/fontes-anthropology-core-surfaces.json"
+            }
+          ]
+        }
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "fontes.anth.mit-21a-00.course",
+          "path": "https://ocw.mit.edu/courses/21a-00-introduction-to-anthropology-spring-2013/"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "event_id": "mit-21a-00-spring-2013",
+      "title": "MIT 21A.00 Introduction to Anthropology, Spring 2013",
+      "event_kind": "historical_event",
+      "time_label": "Spring 2013",
+      "participants": ["institution:mit"],
+      "evidence_refs": [
+        {
+          "source_id": "fontes.anth.mit-21a-00.course",
+          "path": "https://github.com/giodl73-repo/ANNALS/blob/1c6a2f770c920f36761680bfdaad88cd2fbe1310/projects/fontes/.fletch/registries/fontes-anthropology-core-surfaces.json"
+        }
+      ],
+      "consequence": "The course reference uses the persistent institution ID. The example preserves the source pointer and does not redistribute course material."
+    }
+  ]
+}
