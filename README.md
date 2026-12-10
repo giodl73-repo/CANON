@@ -1,14 +1,29 @@
 # CANON
 
-Canonical identity and domain records for portfolio knowledge.
+The same institution can turn up under several names, and one name can refer
+to more than one entity. CANON gives a record a stable identity and a way to
+show what evidence connects an alias, event, or continuity claim to it.
 
-Open the [CANON workbenches](https://giodl73-repo.github.io/CANON/) or start with the [project catalog](projects/README.md) for FAUNA, FLORA, GENES, PORTO, RITE, and STORM. CANON owns identity and continuity at the root. Each domain project owns its records, fixtures, and validation.
+<a href="https://giodl73-repo.github.io/CANON/canon/"><img src="docs/images/unknown-participant.png" alt="CANON identity workbench findings for a synthetic ledger whose event references an unknown participant" width="700"></a>
+
+*In the identity workbench, load **Unknown participant** and choose **Check
+current JSON**. The native finding points back to the event that refers to a
+missing entity.*
+
+## Try an identity check
+
+[Open the identity workbench](https://giodl73-repo.github.io/CANON/canon/) and
+compare the **Synthetic ledger** with **Unknown participant**. A valid
+reference can lead a reader from the event back to its entity record.
+An unresolved reference shows which connection needs evidence or correction.
+For a source-backed example, [follow a FONTES claim to an institution](#trace-a-fontes-claim-to-an-institution).
+
+The [project catalog](projects/README.md) includes animal and plant records,
+kinship and succession, places and travel, ritual calendars, and weather
+scenarios. CANON owns the identity and continuity model. Each project owns
+its domain records, fixtures, and validation.
 
 [Project integration](PROJECT_INTEGRATION.md) · [Review roles](.roles/ROLE.md) · [License and source rights](LICENSE)
-
-CANON is a Knowledge Systems repo. It resolves "same thing under many names" and
-records continuity over time: people, places, works, concepts, institutions,
-events, decisions, aliases, provenance, and source-backed identity claims.
 
 ## Product thesis
 
