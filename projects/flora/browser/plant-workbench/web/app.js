@@ -3,6 +3,12 @@ const encoder=new TextEncoder(),decoder=new TextDecoder('utf-8',{fatal:true,igno
 const MAX_BYTES=262144;
 let source='',label='synthetic example',undo=null,opened=null,rejected=null,reading=false,sourceEpoch=0;
 let worker,ready=false,busy=false,job=0,workerTimer,rawReport='',findingsRaw='';
+let launcherState;
+function reportLauncherState(state){
+  if(window.parent===window||launcherState===state)return;
+  launcherState=state;
+  window.parent.postMessage({type:'portfolio.workbench.status.v1',project:'FLORA',state},location.origin);
+}
 function update(){
   $('check').disabled=!ready||busy||reading;$('cancel').disabled=!busy;
   $('undo').disabled=undo===null;$('restore').disabled=!opened;
@@ -15,14 +21,14 @@ function clearResults(message='Input changed. Check the current JSON to refresh 
   $('raw').textContent='No report yet.';$('result-status').textContent=message;update();
 }
 function stopWorker(message){job++;clearTimeout(workerTimer);worker?.terminate();ready=busy=false;$('engine-status').textContent=message;update();}
-function engineFailure(message){stopWorker('Rust engine unavailable. Restart to retry.');clearResults(message);}
+function engineFailure(message){stopWorker('Rust engine unavailable. Restart to retry.');clearResults(message);reportLauncherState('error');}
 function restart(){
   stopWorker('Loading Rust engine…');const current=new Worker(new URL('./worker.js',import.meta.url),{type:'module'});worker=current;
   workerTimer=setTimeout(()=>{if(worker===current)engineFailure('Engine startup timed out. Current/original input and source downloads remain available.');},15000);
   current.onerror=()=>{if(worker===current)engineFailure('Rust worker failed. Inputs are retained; restart or use the native CLI.');};
   current.onmessage=({data})=>{
     if(worker!==current)return;
-    if(data.type==='ready'){clearTimeout(workerTimer);ready=true;$('engine-status').textContent='Rust engine ready · input stays in this tab';update();return;}
+    if(data.type==='ready'){clearTimeout(workerTimer);ready=true;$('engine-status').textContent='Rust engine ready · input stays in this tab';update();reportLauncherState('ready');return;}
     if(data.type==='failed'&&(data.id===undefined||data.id===job)){engineFailure(data.message||'Rust worker failed.');return;}
     if(data.type==='result'&&data.id===job){clearTimeout(workerTimer);busy=false;render(data.report);update();}
   };
