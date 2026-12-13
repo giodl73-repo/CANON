@@ -15,3 +15,12 @@ validation. The Rust CLI reported passing membership for all
 6 projects. The host-owned acceptance entries point
 to the project entry points and carry task and recovery expectations.
 Project runtime and readiness evidence remain pending in the new records.
+
+## CHARTER workbench acceptance pilot
+
+On CANON base `f4f36e4`, the [integration contract](../../../PROJECT_INTEGRATION.md#workbench-acceptance)
+now requires a real project fixture, failure and recovery, and native output
+evidence for browser workbenches. The [FLORA record](../../../projects/acceptance/flora.md)
+retains the locked CLI and live browser observations. The live receipt
+matched the tested FLORA tree. All six projects passed native CHARTER
+membership validation and launcher catalog parity.

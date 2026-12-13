@@ -22,3 +22,22 @@ The public Pages workflow serves the staged files only after the browser check
 loads each engine, validates its example, verifies download links and compares
 the downloaded report with the displayed result. Use separate private delivery
 for owner-only artifacts.
+
+### Workbench acceptance
+
+Apply [CHARTER's workbench contract](https://github.com/giodl73-repo/CHARTER/blob/main/contracts/workbenches.md)
+to CANON and its domain workbenches. Record the public entry points, fixture,
+expected native findings, source tree, build receipt, commands, observed
+results, and remaining checks in the project's acceptance record.
+
+- Open the launcher and standalone route at mobile width. Reach the check
+  by keyboard, observe that the engine starts, and validate a public fixture.
+- Change the input to a known failure fixture. Verify stale report controls
+  disable, inspect the expected native finding, and restore the valid input.
+- Compare the downloaded report with the displayed native result. Keep
+  structural findings within the owning record schema and preserve the
+  project's custody and interpretation boundaries.
+
+[FLORA's acceptance record](projects/acceptance/flora.md) demonstrates the
+workflow. For a source-only project, record the equivalent validation or
+artifact inspection using its documented fixture and entry point.
