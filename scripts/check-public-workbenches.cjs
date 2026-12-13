@@ -53,6 +53,57 @@ async function check(browser, base, name) {
   }
 }
 
+async function checkFloraReadiness(browser, base) {
+  const page = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true });
+  try {
+    await page.route(base + "/readiness-test", route => route.fulfill({
+      contentType: "text/html",
+      body: `<script>
+        window.states = [];
+        addEventListener("message", event => {
+          if (event.origin === location.origin && event.source === document.querySelector("iframe").contentWindow &&
+              event.data?.type === "portfolio.workbench.status.v1" && event.data.project === "FLORA") {
+            window.states.push(event.data.state);
+          }
+        });
+      </script><iframe title="FLORA" src="/flora/"></iframe>`,
+    }));
+    const wasm = "**/*.wasm";
+    await page.route(wasm, route => route.fulfill({ status: 503, body: "unavailable" }));
+    await page.goto(base + "/readiness-test");
+    await page.waitForFunction(() => window.states.at(-1) === "error");
+    const flora = page.frameLocator("iframe");
+    assert.ok(await flora.locator("#save-report").isDisabled());
+    await page.unroute(wasm);
+    await flora.locator("#restart").press("Enter");
+    await page.waitForFunction(() => window.states.at(-1) === "ready");
+    assert.ok(await flora.locator("#save-report").isDisabled());
+    const run = async () => {
+      await flora.locator("#check:enabled").press("Enter");
+      await flora.locator("#save-report:enabled").waitFor();
+      const raw = await flora.locator("#raw").textContent();
+      const pending = page.waitForEvent("download");
+      await flora.locator("#save-report").press("Enter");
+      assert.equal(await fs.readFile(await (await pending).path(), "utf8"), raw);
+      return raw;
+    };
+    const original = await run();
+    const example = flora.locator("#example");
+    const originalExample = await example.inputValue();
+    await example.selectOption("duplicate");
+    await flora.locator("#load-example").press("Enter");
+    assert.ok(await flora.locator("#save-report").isDisabled());
+    assert.match(await run(), /duplicate_plant_id/);
+    await example.selectOption(originalExample);
+    await flora.locator("#load-example").press("Enter");
+    assert.equal(await run(), original);
+    assert.deepEqual(await page.evaluate(() => window.states), ["error", "ready"]);
+    console.log("FLORA embedded readiness, duplicate recovery, and exact downloads passed");
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   const server = http.createServer(serve);
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
@@ -68,6 +119,7 @@ async function main() {
       await check(browser, base, name);
     }
     await home.close();
+    await checkFloraReadiness(browser, base);
   } finally {
     if (browser) await browser.close();
     server.close();

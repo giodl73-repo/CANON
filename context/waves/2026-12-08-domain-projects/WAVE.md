@@ -24,3 +24,11 @@ evidence for browser workbenches. The [FLORA record](../../../projects/acceptanc
 retains the locked CLI and live browser observations. The live receipt
 matched the tested FLORA tree. All six projects passed native CHARTER
 membership validation and launcher catalog parity.
+
+## FLORA launcher readiness
+
+The worker evaluates a fixed synthetic plant document before reporting ready.
+The check leaves the editor and its report controls available for the reader's
+own validation. The embedded browser gate forces a worker startup failure,
+restarts it, and verifies that a duplicate-record finding remains a domain
+result. Restoring the original example reproduces the exact report download.
