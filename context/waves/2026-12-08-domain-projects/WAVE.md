@@ -32,3 +32,11 @@ The check leaves the editor and its report controls available for the reader's
 own validation. The embedded browser gate forces a worker startup failure,
 restarts it, and verifies that a duplicate-record finding remains a domain
 result. Restoring the original example reproduces the exact report download.
+
+## Native archive fixture replays
+
+At CANON `3258368b`, [FAUNA](../../../projects/acceptance/fauna.md),
+[GENES](../../../projects/acceptance/genes.md), [RITE](../../../projects/acceptance/rite.md),
+[STORM](../../../projects/acceptance/storm.md), and [PORTO](../../../projects/acceptance/porto.md)
+passed the documented seeds or defaults. Each negative fixture failed with
+its expected diagnostic and each restored input reproduced the baseline.
