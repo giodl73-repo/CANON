@@ -1,5 +1,7 @@
 ---
 name: game-systems-adapter
+slug: game-systems-adapter
+tier: panel
 version: "1.0"
 role: panel
 scope: local

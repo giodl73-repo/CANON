@@ -1,5 +1,7 @@
 ---
 name: terrain-climatologist
+slug: terrain-climatologist
+tier: panel
 version: "1.0"
 role: panel
 scope: local

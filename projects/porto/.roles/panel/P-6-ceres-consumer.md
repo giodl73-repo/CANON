@@ -1,5 +1,7 @@
 ---
 name: ceres-consumer
+slug: ceres-consumer
+tier: panel
 version: "1.0"
 role: panel
 scope: cross-artifact

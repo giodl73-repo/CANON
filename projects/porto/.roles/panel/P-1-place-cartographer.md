@@ -1,5 +1,7 @@
 ---
 name: place-cartographer
+slug: place-cartographer
+tier: panel
 version: "1.0"
 role: panel
 scope: local

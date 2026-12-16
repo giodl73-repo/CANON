@@ -1,5 +1,7 @@
 ---
 name: scope-keeper
+slug: scope-keeper
+tier: editorial
 version: "1.0"
 role: editorial
 scope: local
