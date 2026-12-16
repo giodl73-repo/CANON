@@ -40,3 +40,12 @@ At CANON `3258368b`, [FAUNA](../../../projects/acceptance/fauna.md),
 [STORM](../../../projects/acceptance/storm.md), and [PORTO](../../../projects/acceptance/porto.md)
 passed the documented seeds or defaults. Each negative fixture failed with
 its expected diagnostic and each restored input reproduced the baseline.
+
+## PORTO review role metadata
+
+Against `d7df54a`, eight PORTO review cards received slugs based on
+their existing role names and tiers matching their folders.
+CHARTER reports zero findings across CANON's six registered projects.
+The PORTO default custody fixture accepted 12 records. The invalid
+fixture returned exit 1 and four findings, including missing custody.
+Rerunning the default reproduced the original JSON.

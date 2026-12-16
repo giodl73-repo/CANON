@@ -1,5 +1,7 @@
 ---
 name: validation-editor
+slug: validation-editor
+tier: editorial
 version: "1.0"
 role: editorial
 scope: local

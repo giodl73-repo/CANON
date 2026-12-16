@@ -1,5 +1,7 @@
 ---
 name: route-logistician
+slug: route-logistician
+tier: panel
 version: "1.0"
 role: panel
 scope: local
