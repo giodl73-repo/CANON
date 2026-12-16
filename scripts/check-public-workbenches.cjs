@@ -47,6 +47,12 @@ async function check(browser, base, name) {
     const provenance = JSON.parse(await fs.readFile(path.join(site, name, "build.json"), "utf8"));
     const zip = await fs.readFile(path.join(site, name, "source.zip"));
     assert.equal(crypto.createHash("sha256").update(zip).digest("hex"), provenance.source_zip_sha256);
+    assert.deepEqual(Object.keys(provenance.runtime_sha256).sort(), [...provenance.runtime_files].sort());
+    for (const [file, expected] of Object.entries(provenance.runtime_sha256)) {
+      const response = await page.request.get(new URL(file, page.url()).href);
+      assert.ok(response.ok(), name + " " + file);
+      assert.equal(crypto.createHash("sha256").update(await response.body()).digest("hex"), expected, file);
+    }
     console.log(name + " loaded WASM, validated its example, and exported the exact report");
   } finally {
     await page.close();
