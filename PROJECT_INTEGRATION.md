@@ -41,3 +41,8 @@ results, and remaining checks in the project's acceptance record.
 [FLORA's acceptance record](projects/acceptance/flora.md) demonstrates the
 workflow. For a source-only project, record the equivalent validation or
 artifact inspection using its documented fixture and entry point.
+
+The public build receipt at each workbench's `build.json` pins its CANON
+commit and source tree and records SHA-256 hashes for the source ZIP and
+every declared runtime file. The release browser check compares the served
+bytes against those hashes.

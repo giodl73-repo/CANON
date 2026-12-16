@@ -119,6 +119,13 @@ def public_copy(source, dest, name, revision, source_zip, source_tree):
     record = json.loads((source / "build.json").read_text(encoding="utf-8"))
     for key in ("full_git_archive", "repository", "source_zip_sha256", "source_files", "access", "commit"):
         record.pop(key, None)
+    runtime_hashes = {
+        path: hashlib.sha256((dest / path).read_bytes()).hexdigest()
+        for path in record["runtime_files"]
+    }
+    wasm_hashes = [value for path, value in runtime_hashes.items() if path.endswith(".wasm")]
+    if wasm_hashes != [record["wasm_sha256"]]:
+        raise ValueError(f"Public {name} WASM differs from the qualified build")
     record.update(
         commit=revision,
         source_tree=source_tree,
@@ -126,6 +133,7 @@ def public_copy(source, dest, name, revision, source_zip, source_tree):
         source=repo_link,
         access="Public Pages; local browser processing",
         source_zip_sha256=hashlib.sha256(source_zip).hexdigest(),
+        runtime_sha256=runtime_hashes,
     )
     (dest / "build.json").write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
 
