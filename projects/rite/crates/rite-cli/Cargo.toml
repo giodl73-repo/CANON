@@ -7,3 +7,6 @@ license.workspace = true
 [dependencies]
 rite-core = { path = "../rite-core" }
 serde_json.workspace = true
+
+[package.metadata.bick]
+role = "binary"
