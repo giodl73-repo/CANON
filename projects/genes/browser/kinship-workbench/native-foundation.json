@@ -124,7 +124,8 @@
     {
       "path": "crates/genes-cli/Cargo.toml",
       "sha256": "5d4de06fe5a5f87abd7715459e415d89cb8e73dba52483a0870d77b1e3ac586d",
-      "git_sha256": "5d4de06fe5a5f87abd7715459e415d89cb8e73dba52483a0870d77b1e3ac586d"
+      "git_sha256": "5d4de06fe5a5f87abd7715459e415d89cb8e73dba52483a0870d77b1e3ac586d",
+      "bick_metadata_sha256": "06e4214104072c4f17392c3de55cf1ef39e1ea68a0dc9204c633082a95ce3a31"
     },
     {
       "path": "crates/genes-cli/src/main.rs",
@@ -134,7 +135,8 @@
     {
       "path": "crates/genes-core/Cargo.toml",
       "sha256": "b651b7ed88c2b29165512ef8bbca6cd1af29d8eb56d5292659e8bd56b40f99a6",
-      "git_sha256": "b651b7ed88c2b29165512ef8bbca6cd1af29d8eb56d5292659e8bd56b40f99a6"
+      "git_sha256": "b651b7ed88c2b29165512ef8bbca6cd1af29d8eb56d5292659e8bd56b40f99a6",
+      "bick_metadata_sha256": "c0baece5b23a607a6fa862ae5ee32bc0ca953284659b68539bb54c2ec859269e"
     },
     {
       "path": "crates/genes-core/src/lib.rs",

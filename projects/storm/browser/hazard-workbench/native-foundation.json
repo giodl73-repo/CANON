@@ -124,7 +124,8 @@
     {
       "path": "crates/storm-cli/Cargo.toml",
       "sha256": "ba8cb99945a5094c612ac8178a09accca03281a4d6fb5bce728e7f321b8aee0b",
-      "git_sha256": "ba8cb99945a5094c612ac8178a09accca03281a4d6fb5bce728e7f321b8aee0b"
+      "git_sha256": "ba8cb99945a5094c612ac8178a09accca03281a4d6fb5bce728e7f321b8aee0b",
+      "bick_metadata_sha256": "7ca70a2f3e6069eaa1ba9d92b39ac686c42652ef909c6dd2ea23cd133fc7e756"
     },
     {
       "path": "crates/storm-cli/src/main.rs",
@@ -134,7 +135,8 @@
     {
       "path": "crates/storm-core/Cargo.toml",
       "sha256": "37b16b405fc7b3eb9c72534118a7024c6f0faa4d7de288a7a3aa48e2be096ad8",
-      "git_sha256": "37b16b405fc7b3eb9c72534118a7024c6f0faa4d7de288a7a3aa48e2be096ad8"
+      "git_sha256": "37b16b405fc7b3eb9c72534118a7024c6f0faa4d7de288a7a3aa48e2be096ad8",
+      "bick_metadata_sha256": "ecf1a005617deb2780934ff736087c44a51272fbbfcfc6ab7a718cb172b2f6ed"
     },
     {
       "path": "crates/storm-core/src/lib.rs",

@@ -134,7 +134,8 @@
     {
       "path": "crates/flora-cli/Cargo.toml",
       "sha256": "a5cd649cb401c4da38a0970fc8fdefee937ec3f58b1af77f0b265c70e67e7050",
-      "git_sha256": "a5cd649cb401c4da38a0970fc8fdefee937ec3f58b1af77f0b265c70e67e7050"
+      "git_sha256": "a5cd649cb401c4da38a0970fc8fdefee937ec3f58b1af77f0b265c70e67e7050",
+      "bick_metadata_sha256": "559c63a55695b5183f608e0c57bb87e915bc03beb024d869c7b611173a92f6d2"
     },
     {
       "path": "crates/flora-cli/src/main.rs",
@@ -149,7 +150,8 @@
     {
       "path": "crates/flora-core/Cargo.toml",
       "sha256": "b540b7fed98aaba7ab42fa6c3e11c70c9a1e8b5f443ee3e5c1d997404ae85a66",
-      "git_sha256": "b540b7fed98aaba7ab42fa6c3e11c70c9a1e8b5f443ee3e5c1d997404ae85a66"
+      "git_sha256": "b540b7fed98aaba7ab42fa6c3e11c70c9a1e8b5f443ee3e5c1d997404ae85a66",
+      "bick_metadata_sha256": "cbb2c8b4986c368536152346b595adf00641c09cd21422e0faee765bd95315fc"
     },
     {
       "path": "crates/flora-core/src/lib.rs",

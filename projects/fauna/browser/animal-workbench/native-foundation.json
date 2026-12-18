@@ -99,7 +99,8 @@
     {
       "path": "crates/fauna-cli/Cargo.toml",
       "sha256": "837e69f3e5f6e2b8c5fa4172c348b56f1cd23d7df029c88e680865e4d406b254",
-      "git_sha256": "837e69f3e5f6e2b8c5fa4172c348b56f1cd23d7df029c88e680865e4d406b254"
+      "git_sha256": "837e69f3e5f6e2b8c5fa4172c348b56f1cd23d7df029c88e680865e4d406b254",
+      "bick_metadata_sha256": "10c278168af08694be5ee57995dae2121a8e8c3fae2f28bb5a96f660c1e9517d"
     },
     {
       "path": "crates/fauna-cli/src/main.rs",
@@ -109,7 +110,8 @@
     {
       "path": "crates/fauna-core/Cargo.toml",
       "sha256": "16fafe19a9f1c0d6d6f9220ca245476558e623bf0de6da7b9e8b85cd1ce4283f",
-      "git_sha256": "16fafe19a9f1c0d6d6f9220ca245476558e623bf0de6da7b9e8b85cd1ce4283f"
+      "git_sha256": "16fafe19a9f1c0d6d6f9220ca245476558e623bf0de6da7b9e8b85cd1ce4283f",
+      "bick_metadata_sha256": "e2608926852a655cedf46e728cfa90417622576b3156c8d070bed8def74e3a75"
     },
     {
       "path": "crates/fauna-core/src/lib.rs",
