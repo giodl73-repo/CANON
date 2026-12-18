@@ -7,3 +7,6 @@ license.workspace = true
 [dependencies]
 flora-core = { path = "../flora-core" }
 serde_json.workspace = true
+
+[package.metadata.bick]
+role = "binary"

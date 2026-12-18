@@ -49,3 +49,15 @@ CHARTER reports zero findings across CANON's six registered projects.
 The PORTO default custody fixture accepted 12 records. The invalid
 fixture returned exit 1 and four findings, including missing custody.
 Rerunning the default reproduced the original JSON.
+
+## BICK crate-role verification
+
+On CANON 7710bac, declare the six domain libraries as implementations and
+the six native CLIs and six browser workbenches as binaries. The browser
+packages own the WASM application entry point and its native control binary.
+Keep domain behavior in the libraries and preserve the existing Cargo graph.
+
+BICK enforcement passed in all 12 Rust workspaces. The six native workspace
+test runs and the six browser wasm32 build checks passed with locked
+dependencies. The mixed native control and browser library targets remain
+visible as advisory findings. Hosted verification is pending.

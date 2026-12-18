@@ -11,3 +11,6 @@ path = "src/main.rs"
 [dependencies]
 genes-core = { path = "../genes-core" }
 serde_json.workspace = true
+
+[package.metadata.bick]
+role = "binary"
