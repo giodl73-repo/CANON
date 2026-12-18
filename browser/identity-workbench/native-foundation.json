@@ -19,7 +19,8 @@
     {
       "path": "crates/canon-cli/Cargo.toml",
       "sha256": "a2c95085747f36eccbe577fbf42e21508a30fe19149a09b67c88fbf85fc02aa1",
-      "git_sha256": "a2c95085747f36eccbe577fbf42e21508a30fe19149a09b67c88fbf85fc02aa1"
+      "git_sha256": "a2c95085747f36eccbe577fbf42e21508a30fe19149a09b67c88fbf85fc02aa1",
+      "bick_metadata_sha256": "4e063db2599fa52e58674a4f3213374bd25cf865e26602c918e4003cee76f3d9"
     },
     {
       "path": "crates/canon-cli/src/main.rs",
@@ -34,7 +35,8 @@
     {
       "path": "crates/canon-core/Cargo.toml",
       "sha256": "ee383e0c809a3ea7d8a25c4e28cbfeca218a6d43510ceb23e49c276c436ec2ab",
-      "git_sha256": "ee383e0c809a3ea7d8a25c4e28cbfeca218a6d43510ceb23e49c276c436ec2ab"
+      "git_sha256": "ee383e0c809a3ea7d8a25c4e28cbfeca218a6d43510ceb23e49c276c436ec2ab",
+      "bick_metadata_sha256": "1cde9592f803885eee09d30b5d4bf56caf989767654490a3bdb5c6a8a41d80e0"
     },
     {
       "path": "crates/canon-core/src/lib.rs",

@@ -61,3 +61,13 @@ BICK enforcement passed in all 12 Rust workspaces. The six native workspace
 test runs and the six browser wasm32 build checks passed with locked
 dependencies. The mixed native control and browser library targets remain
 visible as advisory findings. Hosted verification is pending.
+
+### Foundation verification after role declarations
+
+The hosted deployment at 888a132 rejected the native Cargo manifests after
+BICK metadata was appended. Each workbench now checks the exact digest of
+its two approved manifests, then removes only the expected role block and
+checks the original foundation digest. All six deploy-format Git snapshots
+passed. An unapproved change to a protected manifest was rejected in each
+snapshot, and the original fixture, pin, grant, and CLI digests remain in
+force.

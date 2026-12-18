@@ -94,7 +94,8 @@
     {
       "path": "crates/rite-cli/Cargo.toml",
       "sha256": "3ec880dab1a4f484b30b5bffc5b4ab6567ae38156972018c6adbb59479515ca0",
-      "git_sha256": "3ec880dab1a4f484b30b5bffc5b4ab6567ae38156972018c6adbb59479515ca0"
+      "git_sha256": "3ec880dab1a4f484b30b5bffc5b4ab6567ae38156972018c6adbb59479515ca0",
+      "bick_metadata_sha256": "d80fd2da1e70232c0b09574f3baf0a77f94dd464eb1cfbb653ec26d0b5a287f1"
     },
     {
       "path": "crates/rite-cli/src/main.rs",
@@ -104,7 +105,8 @@
     {
       "path": "crates/rite-core/Cargo.toml",
       "sha256": "423b282e4240374d80ff94d1359e64488657bb87a67c85678d99b9d63e60be87",
-      "git_sha256": "423b282e4240374d80ff94d1359e64488657bb87a67c85678d99b9d63e60be87"
+      "git_sha256": "423b282e4240374d80ff94d1359e64488657bb87a67c85678d99b9d63e60be87",
+      "bick_metadata_sha256": "82232982edc718a1ae48c252c1df9359adf565ef6622dc8f9b9d85c074ef9b78"
     },
     {
       "path": "crates/rite-core/src/lib.rs",
